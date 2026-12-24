@@ -20,11 +20,12 @@ def government(m):
 
 def site():
     """What the fair viewer and the public export need: the south half's ground (the 1902 survey reads 5-8 ft low there; grade.py), its land
-    out of the drawn lake, and the draft walks. North of n 692650 the survey already agrees with the Government group."""
+    out of the drawn lake, and the draft walks. North of n 692650 the survey already agrees with the Government group, but for the totem poles' lawn: level in JWpic-000146, a 2-4 ft dip in the survey."""
     import layout as K
-    o = np.array([7630000., 690000.]); land = G.LAND.intersection(shapely.box(4000, 1500, 6500, 2650)); land = max(shapely.get_parts(land), key=lambda g: g.area)
-    X, N = np.meshgrid(np.arange(4500, 5800, 26.), np.arange(1900, 2650, 26.)); q = np.c_[X.ravel(), N.ravel()]; q = q[shapely.contains_xy(land.buffer(-5), q[:, 0], q[:, 1])]
+    o = np.array([7630000., 690000.]); lawn = shapely.Polygon([(5500, 2640), (5500, 2814), (5626, 2886), (5674, 2890), (5702, 2790), (5760, 2745), (5760, 2640)]); land = G.LAND.intersection(shapely.union(shapely.box(4000, 1500, 6500, 2650), lawn)); land = max(shapely.get_parts(land), key=lambda g: g.area)
+    X, N = np.meshgrid(np.arange(4500, 5800, 26.), np.arange(1900, 2890, 26.)); q = np.c_[X.ravel(), N.ravel()]; q = q[shapely.contains_xy(land.buffer(-5), q[:, 0], q[:, 1])]
     e = shapely.get_coordinates(shapely.segmentize(land.exterior, 20.)); e = e[:-1]; q = np.vstack([q, e]); q = q[shapely.contains_xy(land.buffer(.5), q[:, 0], q[:, 1])]; h = G.height(q[:, 0], q[:, 1])
+    side = shapely.LineString([(5500, 2650), (5500, 2814), (5626, 2886), (5674, 2890)]); bank = shapely.LineString([(5674, 2890), (5702, 2790), (5740, 2760)]); up = q[:, 1] > 2650; h[up] -= 1.2 * np.clip(1 - shapely.distance(side, shapely.points(q[up])) / 45, 0, 1); h[up] = np.minimum(h[up], 18.15 + .42 * shapely.distance(bank, shapely.points(q[up])))      # the totem poles' level lawn runs out to the survey's ground and shore
     F = G.footprints(); near = [(np.stack(np.meshgrid(np.arange(-14, np.hypot(b[0] - a[0], b[1] - a[1]) + 15, 9.), np.arange(-12, r + 5, 9.)), -1).reshape(-1, 2), np.array(a), (np.array(b) - a) / np.hypot(b[0] - a[0], b[1] - a[1])) for (a, b), _, r in K.JOINS]
     x = np.vstack([a + c[:, :1] * t + c[:, 1:] * (-t[1], t[0]) for c, a, t in near]); x = x[shapely.contains_xy(land.buffer(-4), x[:, 0], x[:, 1])]; q = np.vstack([q, x]); h = np.r_[h, G.height(x[:, 0], x[:, 1])]      # closer spots where the ground comes to a deck
     ring = lambda r: [[round(float(x), 2), round(float(y), 2)] for x, y in np.array(r.coords)[:, :2] + o]      # noqa: E731

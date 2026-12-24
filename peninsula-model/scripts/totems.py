@@ -10,7 +10,7 @@ POLES = [(137, 836, [(28, 92, 120), (60, 80, 120), (85, 62, 150), (180, 62, 150)
          (1434, 691, [(30, 88, 172), (120, 84, 174), (370, 80, 176), (700, 72, 184), (1000, 66, 182), (1160, 62, 186), (1255, 60, 188)]), (1626, 790, [(22, 56, 152), (140, 56, 160), (370, 48, 168), (600, 44, 185), (700, 48, 192), (960, 40, 208), (1068, 38, 210)]), (1835, 811, [(28, 116, 144), (80, 98, 166), (158, 94, 168), (165, 102, 158), (370, 90, 170), (560, 82, 170), (800, 78, 176), (900, 74, 180), (1028, 72, 182)]),
          (2030, 869, [(24, 112, 122), (90, 72, 172), (200, 62, 174), (500, 56, 184), (800, 56, 192), (895, 52, 206)]), (2244, 865, [(28, 97, 147), (85, 86, 155), (130, 84, 160), (215, 76, 166), (560, 74, 176), (800, 68, 180), (885, 74, 178)]), (2469, 891, [(28, 97, 150), (85, 88, 152), (135, 74, 172), (215, 84, 164), (235, 66, 182), (330, 68, 174), (640, 64, 170), (800, 72, 168), (838, 76, 158)]), (2697, 895, [(28, 104, 140), (80, 86, 164), (180, 84, 162), (185, 94, 150), (830, 86, 158)])]
 GAP = {6: [(28, 150, 118, 143)], 7: [(20, 52, 80, 130)]}; HID = {5: 1125, 6: 1160, 7: 960, 8: 885, 4: 1030}      # daylight between hats or ears; rows hidden by the canoe (tone 2 below)
-VIEW = 145.; DV = np.array([math.sin(math.radians(VIEW)), math.cos(math.radians(VIEW))]); RT = np.array([DV[1], -DV[0]]); MID = np.array([5606., 2682.])      # look direction, viewer's right, row's middle (author's camera point for the photo)
+VIEW = 89.; DV = np.array([math.sin(math.radians(VIEW)), math.cos(math.radians(VIEW))]); RT = np.array([DV[1], -DV[0]]); MID = np.array([5608., 2737.])      # look direction, viewer's right, row's middle: from the poles seen in MCL JWpic-000171 and lantern slide 49-3 (2026-12-24)
 
 
 TEX = {}
@@ -33,7 +33,7 @@ def build(m, Y):
                 else: P_ += [V[q] for q in k]; N_ += [nn[q[1]] for q in k]; T_ += [uv[q] for q in k]
             if not g_: m.poly('t2', [V[a, 0], V[a + 1, 0], V[a + 1, nc], V[a, nc]], two_sided=True)      # plain back
         if not gap: m.poly('t2', list(V[0]), two_sided=True)
-    print('totem heights ft', info); a = MID + RT * ((1486 - 1434) / PX) - DV * 13; y = Y(*a) + .7      # canoe before poles 5 to 9, high prow to the right: rim and bottom traced, photo on the near side
+    print('totem heights ft', info); a = MID + RT * ((1486 - 1434) / PX) - DV * 13; y = Y(*a) + 1.3      # canoe before poles 5 to 9, high prow to the right: rim and bottom traced, photo on the near side
     TOP = [(1052, 1269), (1090, 1276), (1130, 1288), (1190, 1296), (1250, 1300), (1350, 1304), (1490, 1312), (1580, 1311), (1690, 1307), (1750, 1305), (1790, 1301), (1850, 1290), (1870, 1282), (1890, 1274), (1910, 1260), (1930, 1242)]
     BOT = [(1052, 1284), (1070, 1294), (1090, 1305), (1110, 1315), (1135, 1325), (1143, 1337), (1150, 1358), (1200, 1358), (1400, 1356), (1490, 1354), (1690, 1348), (1750, 1345), (1810, 1341), (1852, 1337), (1860, 1330), (1870, 1321), (1890, 1310), (1910, 1299), (1924, 1288), (1930, 1272)]
     xs = np.unique(np.r_[np.linspace(1052, 1930, 45), [q[0] for q in TOP + BOT]]); tp, bt = (np.interp(xs, *np.array(q, float).T) for q in (TOP, BOT)); base = np.interp(xs, [1150, 1860], [1359, 1337]); s_ = np.abs((xs - 1491) / 439); w_ = 3.1 * (1 - s_ ** 2.4) + .07; X0, Y0 = 1040, 1226
@@ -47,7 +47,7 @@ def build(m, Y):
         for j, k in ((0, 3), (3, 4)): m.poly('t0', [W(R[i][j]), W(R[i + 1][j]), W(R[i + 1][k]), W(R[i][k])], two_sided=True)      # far side, not seen in the photo
     A = np.vstack([np.hstack(tiles_), cv2.copyMakeBorder(img[Y0:Y0 + 176, X0:X0 + 904], 0, 0, 0, 13 * SW - 904, cv2.BORDER_REPLICATE)]); A = cv2.resize(A, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4); A = cv2.convertScaleAbs(A, alpha=1.12, beta=-8); TEX.update(P=np.array(P_, np.float32), N=np.array(N_, np.float32), T=np.array(T_, np.float32), jpg=cv2.imencode('.jpg', A, [1, 88])[1].tobytes())
     for s in (-13, 0, 13): c0 = W((s, 0, 0)); m.box('timber', c0[0] - .5, c0[0] + .5, y - 1.2, y + .4, c0[2] - 2, c0[2] + 2)
-    q = MID + RT * ((745 - 1434) / PX) - DV * 6; yy = Y(*q); part = Mesh(m.mats); part.box('white', -.12, .12, 0, 2.2, -.1, .1); part.box('dark', -1.5, 1.5, 2.2, 3.4, -.05, .1); text(Wall(part, 'z', .1, 1), 'TOTEM POLES', 0, 3.15, .3, 0, 'white', wide=2.3, dirn=1); place(m, part, tuple(q), tuple(RT), yy)      # its sign
+    q = MID + RT * ((745 - 1434) / PX) - DV * 6; yy = Y(*q) + .6; part = Mesh(m.mats); part.box('white', -.12, .12, 0, 2.2, -.1, .1); part.box('dark', -1.5, 1.5, 2.2, 3.4, -.05, .1); text(Wall(part, 'z', .1, 1), 'TOTEM POLES', 0, 3.15, .3, 0, 'white', wide=2.3, dirn=1); place(m, part, tuple(q), tuple(RT), yy)      # its sign
 
 
 def attach(path):
