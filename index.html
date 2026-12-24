@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The 1905 Lewis and Clark Exposition in 3D</title>
+<meta name="description" content="Explore Portland's 1905 world's fair: a measured 3D model of the buildings, lake, gardens and lights at Guild's Lake, built from period photographs, surveys and maps.">
+<link rel="canonical" href="https://anthonyblackham.com/lewis-clark-1905-model/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231d3557'/%3E%3Cellipse cx='16' cy='13' rx='12' ry='6' fill='%23e8eef5'/%3E%3Cpath d='M9 22h14l-2 3H11zM11 18v4M21 18v4' fill='%23e8eef5' stroke='%23e8eef5'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1d3557">
+<meta property="og:type" content="website"><meta property="og:title" content="The 1905 Lewis and Clark Exposition in 3D"><meta property="og:description" content="Explore Portland's 1905 world's fair: a measured 3D model of the buildings, lake, gardens and lights at Guild's Lake, built from period photographs, surveys and maps.">
+<meta property="og:url" content="https://anthonyblackham.com/lewis-clark-1905-model/"><meta property="og:image" content="https://anthonyblackham.com/lewis-clark-1905-model/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The model by day: an airship over Guild's Lake, the Government Building across the water">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600&display=swap">
+<style>
+/* layout: the model fills the screen like a sheet on the drafting table; one blueprint-label panel floats in a corner */
+:root {
+  --sheet: #1d3557;      /* cyanotype ground, as the Huber & Maxwell print */
+  --sheet-deep: #142640;
+  --chalk: #e8eef5;      /* blueprint line white */
+  --chalk-dim: #a9bdd3;
+  --wall: #5a5d62;       /* building colours (dark gray reads on every basemap; 2026-11-09), applied in load() */
+  --roof: #3b3e44;
+  --skirt: #8c877d;      /* sides of the raised hill terrain */
+  --pin: #ff6b3d;        /* accents */
+  --water: #1b3f73;      /* lake */
+  --rule: rgba(232, 238, 245, .28);
+  --f-label: "Courier Prime", "Courier New", ui-monospace, monospace;
+  --f-body: "Libre Franklin", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+html, body { height: 100%; margin: 0; }
+body { background: var(--sheet); color: var(--chalk); font-family: var(--f-body); overflow: hidden; }
+#view { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
+.panel {
+  position: fixed; z-index: 2;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: max(16px, env(safe-area-inset-left, 0px));
+  width: min(330px, calc(100% - 32px));
+  max-height: calc(100% - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); overflow-y: auto;
+  background: color-mix(in srgb, var(--sheet-deep) 88%, transparent);
+  border: 1px solid var(--rule); padding: 12px 14px; display: grid; gap: 10px;
+}
+h1 { margin: 0; font: 700 1.05rem/1.2 var(--f-label); letter-spacing: .06em; text-transform: uppercase; text-wrap: balance; }
+.sub { margin: 0; font-size: .8rem; line-height: 1.45; color: var(--chalk-dim); }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lab { font: .72rem var(--f-label); letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-dim); width: 100%; }
+button {
+  font: .78rem var(--f-label); color: var(--chalk); background: transparent;
+  border: 1px solid var(--rule); padding: 5px 9px; cursor: pointer; font-variant-numeric: tabular-nums;
+}
+button[aria-pressed="true"] { background: var(--chalk); color: var(--sheet-deep); border-color: var(--chalk); }
+button:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+.key { display: flex; gap: 12px; flex-wrap: wrap; font-size: .76rem; color: var(--chalk-dim); }
+.sw { display: inline-block; width: 10px; height: 10px; margin-right: 5px; vertical-align: -1px; border: 1px solid var(--rule); }
+.card { position: fixed; z-index: 2; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+  width: min(340px, calc(100% - 32px)); max-height: 45%; overflow-y: auto; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start;
+  background: color-mix(in srgb, var(--sheet-deep) 92%, transparent); border: 1px solid var(--rule); padding: 12px 14px; }
+.card[hidden] { display: none; }
+.pick { font-size: .82rem; line-height: 1.45; }
+.pick b { font-family: var(--f-label); font-weight: 700; display: block; }
+.pick span { color: var(--chalk-dim); font-variant-numeric: tabular-nums; }
+.golink { display: block; margin-top: 6px; color: var(--chalk); font: .78rem var(--f-label); }
+.credit { margin: 0; font-size: .7rem; line-height: 1.4; color: var(--chalk-dim); }
+.legend .bar { height: 10px; border-radius: 2px; background: linear-gradient(90deg, rgb(8,48,107) 0%, rgb(33,113,181) 25%, rgb(107,174,214) 43.75%, rgb(222,235,247) 48.75%, rgb(250,250,248) 50%, rgb(254,237,222) 51.25%, rgb(253,174,107) 56.25%, rgb(230,85,13) 75%, rgb(127,39,4) 100%); }
+.legend .ends { display: flex; justify-content: space-between; font-size: 12px; opacity: .85; margin-top: 3px; }
+.legend p { font-size: 12.5px; margin: 6px 0 0; line-height: 1.4; }
+.panel.min > :not(header) { display: none; }
+.panel header { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+summary { cursor: pointer; }
+summary:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+details p { margin: 6px 0 0; }
+.status[hidden], .more[hidden] { display: none; }
+.more { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); padding: 5px 10px; font: .8rem var(--f-label); color: var(--chalk);
+  background: color-mix(in srgb, var(--sheet-deep) 85%, transparent); pointer-events: none; width: max-content; max-width: calc(100% - 32px); text-align: center; }
+.status { position: fixed; inset: 0; display: grid; place-items: center; font: .9rem var(--f-label); color: var(--chalk-dim); pointer-events: none; }
+.north { position: fixed; z-index: 1; right: max(16px, env(safe-area-inset-right, 0px)); top: calc(env(safe-area-inset-top, 0px) + 20px);
+  font: 700 .8rem var(--f-label); color: var(--chalk); text-align: center; line-height: 1; }
+.north svg { display: block; margin: 0 auto 3px; }
+.tag { position: fixed; z-index: 1; left: 0; top: 0; pointer-events: none; white-space: nowrap;
+  font: 700 .74rem var(--f-label); letter-spacing: .04em; color: var(--chalk);
+  background: color-mix(in srgb, var(--sheet-deep) 85%, transparent); border-left: 3px solid var(--pin); padding: 3px 7px; }
+.tag[hidden] { display: none; }
+.tag.hover { border-left-color: var(--chalk); transform: none; }  /* the building under the pointer */
+@media (max-width: 640px) {        /* phones: a small bar on top, the building's card along the bottom */
+  .panel { width: calc(100% - 76px); box-sizing: border-box; max-height: 70%; padding: 10px 12px; }
+  .panel header { align-items: center; }
+  h1 { font-size: .92rem; }
+  .card { left: 16px; right: 16px; width: auto; }
+  .tag.hover { display: none; }      /* the card names it */
+  .more { top: calc(env(safe-area-inset-top, 0px) + 76px); bottom: auto; z-index: 3; }
+}
+@media (pointer: coarse) { button { min-height: 40px; padding-inline: 12px; } summary, .golink { padding-block: 9px; } .golink { margin-top: 0; } }
+.panel.fair { width: min(350px, calc(100% - 32px)); box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; }
+.sheet { overflow-y: auto; min-height: 0; display: grid; gap: 10px; align-content: start; border-top: 1px dashed var(--rule); padding-top: 10px; font-size: .84rem; line-height: 1.5; }
+.sheet[hidden], .item[hidden], .group[hidden] { display: none; }
+.sheet p { margin: 0; } .sheet details p { margin-top: 6px; color: var(--chalk-dim); }
+#find { font: 16px var(--f-body); color: var(--chalk); background: transparent; border: 1px solid var(--rule); padding: 7px 9px; box-sizing: border-box; width: 100%; }
+#find:focus-visible { outline: 2px solid var(--chalk); outline-offset: -2px; }
+.group h2 { margin: 12px 0 4px; font: 700 .74rem var(--f-label); letter-spacing: .06em; text-transform: uppercase; color: var(--chalk-dim); }
+.group:first-child h2 { margin-top: 0; }
+.item { display: grid; grid-template-columns: 2.4em 1fr; width: 100%; text-align: left; border: 0; padding: 4px 0; font: .86rem/1.35 var(--f-body); align-items: center; }
+.item i { font: .8rem var(--f-label); font-style: normal; color: var(--chalk-dim); }
+.item:hover span { text-decoration: underline; }
+.item:focus-visible { outline-offset: -2px; }
+.card { max-height: 60%; }
+.pick .line { display: block; }
+.card { display: block; } #unpick { position: absolute; top: 10px; right: 12px; } .pick b { padding-right: 76px; }
+.pick b + .line { padding-right: 84px; }      /* clear of Close */
+.pick figure { margin: 8px 0 0; }
+.pick img { display: block; max-width: 100%; width: auto; height: auto; max-height: 230px; background: var(--sheet); }
+.pick figcaption { margin-top: 5px; font-size: .72rem; line-height: 1.4; color: var(--chalk-dim); }
+.pick figcaption a { color: inherit; }
+@media (max-width: 640px) { .pick img { max-height: 170px; } .pick figcaption a { padding-block: 0; } .panel.fair { width: auto; right: 16px; max-height: 62%; } .panel.fair button:not(.item) { padding-inline: 10px; } .north { top: calc(env(safe-area-inset-top, 0px) + 124px); } .more { top: calc(env(safe-area-inset-top, 0px) + 124px); } }
+</style>
+
+<canvas id="view" aria-label="3D model of the 1905 fairgrounds terrain and buildings"></canvas>
+<div class="status" id="status">Loading the ground…</div>
+<div class="more" id="more" role="status" hidden></div>
+
+<section class="panel fair" id="panel" aria-label="The fair">
+  <h1>Lewis &amp; Clark Fair, 1905</h1>
+  <div class="row">
+    <button type="button" id="listbtn" aria-expanded="false" aria-controls="list">Buildings</button>
+    <button type="button" data-time="night" aria-pressed="false">Night</button>
+    <button type="button" id="reset">Reset</button>
+    <button type="button" id="aboutbtn" aria-expanded="false" aria-controls="about">About</button>
+  </div>
+  <div class="sheet" id="list" hidden>
+    <input type="search" id="find" placeholder="Find a building" aria-label="Find a building" autocomplete="off">
+    <div id="names"></div>
+    <p class="credit">Numbers are from the printed ground plans. They changed between printings, so another copy may differ.</p>
+  </div>
+  <div class="sheet" id="about" hidden>
+    <p>A 3D model of the grounds of the Lewis and Clark Centennial Exposition, Portland, Oregon, as they stood in June 1905.</p>
+    <p>Tap a building or statue to name it. Scroll, pinch or double-tap to zoom to a spot; drag to turn; drag with two fingers or the right button to move.</p>
+    <details><summary>Where the buildings come from</summary><p>Footprints are from the 1905 Sanborn fire insurance map. The main buildings were modelled from its printed heights and storey counts, surviving plans and 1905 photos. Sides no picture shows are assumed to match the ones that do. Buildings with little or no evidence are plain shapes with estimated heights. The photographs are the archive's public copies, each with its credit.</p></details>
+    <details><summary>Where the ground comes from</summary><p>Inside the fair, the ground follows surveys made in 1902–03, before it was built, with the lake bed from soundings of the time. Beyond the fence and the lake the land is only a simple backdrop. Most of it is today's ground, smoothed from 2019 lidar (DOGAMI). The hills to the south are shown as they were before they were cut down where old maps record them (1906 and 1917), and the river shore round Swan Island is from an 1885 chart.</p></details>
+    <details><summary>How the lights were placed</summary><p id="nightnote">Lit from the 1905 night pictures: the Government Building group, the Bridge of Nations, the lake front, the bandstand, the main entrance, the garden fountain, the Bismarck Cafe, the Blue Grotto, the top of the Chutes, the Foreign, Agricultural, Forestry, Oriental, Washington and Idaho Buildings, the roofs of the Mining and New York Buildings, the gate booths on Thurman Street, and the tall wall in the lake to the east. Also lit, from bulbs that show unlit in daytime photos: the Manufactures and Machinery Buildings, the walls of the Mining and New York Buildings, Festival Hall, the Oregon, Massachusetts, Missouri and Colorado Buildings, the National Cash Register pavilion, the Y.W.C.A., the police row, the press offices, the Administration Restaurant, the Trail roast beef stand and the Peninsular Restaurant. Sides no picture shows are assumed to match. Lamps already modelled elsewhere are lit too. Wide night views were held back and used to check the result. The buildings still dark show no bulbs we can be sure of in the photos checked.</p></details>
+    <p class="credit">Model by Anthony Blackham, free to use with credit (<a class="golink" style="display:inline" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).
+      <a class="golink" href="https://github.com/anthonyblackham/lewis-clark-1905-model" target="_blank" rel="noopener">Files, sources and known gaps on GitHub</a>
+      <a class="golink" href="https://anthonyblackham.com/guilds-lake-archive/" target="_blank" rel="noopener">The Guild's Lake Archive</a></p>
+  </div>
+</section>
+
+<div class="north" aria-hidden="true"><svg width="16" height="22" viewBox="0 0 16 22"><path d="M8 0 L15 22 L8 16 L1 22 Z" fill="currentColor"/></svg>N</div>
+<section class="card" id="card" aria-label="Selected building" hidden>
+  <div class="pick" id="pick" aria-live="polite"></div>
+  <button type="button" id="unpick">Close</button>
+</section>
+
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const css = getComputedStyle(document.documentElement);
+const canvas = document.getElementById("view");
+const status = document.getElementById("status");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(css.getPropertyValue("--sheet").trim());
+const camera = new THREE.PerspectiveCamera(40, 1, 5, 30000);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.maxPolarAngle = Math.PI * 0.49; controls.maxDistance = 6000; controls.minDistance = 2;
+controls.enableZoom = false; controls.screenSpacePanning = false;      // zooming is done below, toward the pointer; dragging slides over the ground
+const dayLights = [new THREE.HemisphereLight(0xeef3ff, 0x3a4250, 1.4)]; scene.add(dayLights[0]);
+const sun = new THREE.DirectionalLight(0xfff4e0, 2.0); sun.position.set(-600, 900, -400); scene.add(sun); dayLights.push(sun);
+
+const zoom = { left: 0, at: new THREE.Vector3(), x: 0, y: 0, t: 0 };       // see "getting around" below
+const START = { pos: new THREE.Vector3(0, 650, 850), target: new THREE.Vector3(0, 10, 0) };  // replaced by info.start once loaded
+function resetView() {            // a tall, narrow screen stands farther back, so the whole fair fits across it
+  const back = Math.min(2, Math.max(1, 1.1 * innerHeight / innerWidth));
+  zoom.left = 0; controls.target.copy(START.target); camera.position.copy(START.pos).sub(START.target).multiplyScalar(back).add(START.target); controls.update();
+}
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener("resize", resize); resize(); resetView();
+
+let model, terrain, bmesh, table, water, today, info, era = "1902", blds = [], starts = [], ex = 1, ground = "plain";
+const hill = {};  // M/1698 hill terrains, "1906" and "today", loaded on first use
+const isOn = (id, without = false) => { const b = document.getElementById(id); return b ? b.getAttribute("aria-pressed") === "true" : without; };     // a page without the button has it always so
+const hillOn = () => isOn("hill");
+const tex = {}, texWait = {};
+function getTex(k) {             // a ground map, fetched the first time it is asked for
+  return texWait[k] ||= new THREE.TextureLoader().loadAsync(info.basemaps[k].file).then(t => {
+    t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return tex[k] = t;
+  }, err => { delete texWait[k]; throw err; });
+}
+const more = document.getElementById("more");
+const say = text => { more.textContent = text; more.hidden = !text; };
+const card = document.getElementById("card"), pick = document.getElementById("pick"), credit = document.getElementById("credit");
+
+function setGround(mode) {
+  ground = mode;
+  for (const b of document.querySelectorAll("[data-ground]")) b.setAttribute("aria-pressed", String(b.dataset.ground === mode));
+  if (!model) return;
+  const need = mode === "elev" && table.visible ? "osm" : mode;
+  if (need !== "elev" && !tex[need]) {              // the ground keeps its last map until this one is here
+    say("Loading the ground map…");
+    getTex(need).then(() => { if (ground === mode) { progress(); setGround(mode); } }, () => { if (ground === mode) say("That ground map could not be loaded. Pick it again to retry."); });
+    return;
+  }
+  progress(); showAround();
+  const plain = mode === "plain";
+  for (const t of [terrain, today, hill["1906"], ctx.main, backdrop]) {
+    if (!t || (t === backdrop && !plain)) continue;
+    t.material.map = mode === "elev" ? null : tex[mode];
+    t.material.vertexColors = mode === "elev";
+    t.material.transparent = t === backdrop;   // the backdrop fades out at the far border; drawn before the lake
+    t.renderOrder = t.material.transparent ? -1 : 0;
+    t.material.needsUpdate = true;
+  }
+  if (table.visible) { table.material.map = tex[mode === "elev" ? "osm" : mode]; table.material.needsUpdate = true; }
+  night.dirty = true;
+  showWater();
+}
+
+// a model's parts are one gzipped file, as base64 text split into pieces under the size limit
+// Turns a file packed by scripts/pack_glb.py back into an ordinary GLB (glTF 2.0 with KHR_mesh_quantization), for GLTFLoader.
+// Takes and gives a Uint8Array; anything else than a packed file comes back untouched.
+function unpackGlb(src) {
+  if (src.length < 8 || String.fromCharCode(...src.subarray(0, 4)) !== "FPK1") return src;
+  const view = new DataView(src.buffer, src.byteOffset), headLen = view.getUint32(4, true);
+  const { gltf, blocks } = JSON.parse(new TextDecoder().decode(src.subarray(8, 8 + headLen)));
+  let json = new TextEncoder().encode(JSON.stringify(gltf)); const pad = -json.length & 3;
+  const size = gltf.buffers[0].byteLength, at = 28 + json.length + pad, out = new Uint8Array(at + size), dv = new DataView(out.buffer);
+  dv.setUint32(0, 0x46546c67, true); dv.setUint32(4, 2, true); dv.setUint32(8, out.length, true);
+  dv.setUint32(12, json.length + pad, true); dv.setUint32(16, 0x4e4f534a, true); out.set(json, 20); out.fill(32, 20 + json.length, at - 8);
+  dv.setUint32(at - 8, size, true); dv.setUint32(at - 4, 0x004e4942, true);
+  let p = 8 + headLen;                                  // reading place
+  const u16 = new Uint16Array(out.buffer, at, size >> 1), u32 = new Uint32Array(out.buffer, at, size >> 2), f32 = new Float32Array(out.buffer, at, size >> 2);
+  for (const b of blocks) {
+    const n = b.n;
+    if (b.k === "r") { out.set(src.subarray(p, p + n), at + b.o); p += n; }
+    else if (b.k === "q") {                             // points: 3 x 16 bits, 2 spare bytes
+      for (let c = 0; c < 3; c++, p += 2 * n) for (let i = 0, v = 0, w = (b.o >> 1) + c; i < n; i++, w += 4) {
+        const z = src[p + i] | src[p + n + i] << 8; v = v + ((z >>> 1) ^ -(z & 1)) & 0xffff; u16[w] = v;
+      }
+    } else if (b.k === "g") {                           // points of a large piece: floats, on the same grid
+      for (let c = 0; c < 3; c++, p += 4 * n) for (let i = 0, v = 0, w = (b.o >> 2) + c; i < n; i++, w += 3) {
+        const z = src[p + i] | src[p + n + i] << 8 | src[p + 2 * n + i] << 16 | src[p + 3 * n + i] << 24; v = v + ((z >>> 1) ^ -(z & 1)) | 0; f32[w] = v * b.s;
+      }
+    } else if (b.k === "n") {                           // normals: 3 x 8 bits, 1 spare byte
+      for (let c = 0; c < 3; c++, p += n) for (let i = 0, v = 0, w = at + b.o + c; i < n; i++, w += 4) {
+        const z = src[p + i]; v = v + ((z >>> 1) ^ -(z & 1)) & 0xff; out[w] = v;
+      }
+    } else if (b.k === "f") {                           // plain floats, bit for bit
+      for (let c = 0; c < b.c; c++, p += 4 * n) for (let i = 0, v = 0, w = (b.o >> 2) + c; i < n; i++, w += b.c) {
+        const z = src[p + i] | src[p + n + i] << 8 | src[p + 2 * n + i] << 16 | src[p + 3 * n + i] << 24; v = v + ((z >>> 1) ^ -(z & 1)) | 0; u32[w] = v;
+      }
+    } else {                                            // triangles: distance back from the next unused point
+      const to = b.b === 2 ? u16 : u32; let top = 0, w = b.o / b.b;
+      for (let i = 0; i < n; i++) {
+        const z = (src[p + i] | src[p + n + i] << 8 | src[p + 2 * n + i] << 16 | src[p + 3 * n + i] << 24) >>> 0, v = top - ((z & 1) ? -((z + 1) / 2) : z / 2);
+        to[w++] = v; if (v >= top) top = v + 1;
+      }
+      p += 4 * n;
+    }
+  }
+  return out;
+}
+
+const unpack = async files => {
+  const text = (await Promise.all(files.map(async f => (await (await fetch(f)).text()).trim()))).join("");
+  const bytes = Uint8Array.from(atob(text), c => c.charCodeAt(0));
+  if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return bytes;   // not gzipped
+  return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+};
+
+async function load() {
+  info = await (await fetch("model_info.json")).json();
+  for (const b of document.querySelectorAll("[data-ground]")) b.hidden = b.dataset.ground !== "elev" && !info.basemaps[b.dataset.ground];   // maps this copy does not have
+  for (const b of document.querySelectorAll('[data-terrain="today"]')) b.hidden = !info.lidar_parts;
+  fillList();
+  if (info.start) { START.target.fromArray(info.start.target); START.pos.fromArray(info.start.pos); resetView(); }
+  blds = info.buildings; let acc = 0; for (const b of blds) { starts.push(acc); acc += b.t; }
+  // first the ground, its map, the plain blocks and the surroundings, fetched together
+  if (!info.basemaps[ground] || !info.backdrop) ground = "osm";
+  const first = [unpack(info.glb_parts), getTex(ground), info.backdrop && loadParts(info.backdrop.parts)];
+  first.forEach(p => p && p.catch(() => {}));                 // reported where each is awaited
+  // the model ships as base64 text
+  const bin = unpackGlb(await first[0]);
+  const gltf = await new GLTFLoader().parseAsync(bin.buffer, "");
+  await first[1]; const around = await first[2];
+  model = gltf.scene;
+  const meshes = [];
+  model.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); meshes.push(o); } });
+  [terrain, bmesh, table] = meshes;
+  bmesh.material.vertexColors = true; table.material.vertexColors = false;
+  {  // the model bakes two building colours (walls lighter than roofs); repaint them in the page's --wall / --roof
+    const c = bmesh.geometry.attributes.color, a = c.array;
+    let lo = Infinity, hi = -Infinity; for (let i = 0; i < a.length; i += 3) { lo = Math.min(lo, a[i]); hi = Math.max(hi, a[i]); }
+    const W = new THREE.Color(css.getPropertyValue("--wall").trim()), R = new THREE.Color(css.getPropertyValue("--roof").trim());
+    for (let i = 0; i < a.length; i += 3) { const k = a[i] > (lo + hi) / 2 ? W : R; a[i] = k.r; a[i + 1] = k.g; a[i + 2] = k.b; }
+    c.needsUpdate = true;
+  }
+  scene.add(model);
+  if (info.lake) {  // flat fair-time water (1905, level 18); a child of the model so it follows the exaggeration
+    const V = ([x, y]) => new THREE.Vector2(x, y);
+    const shapes = (info.lake.polys || [{ ring: info.lake.ring, holes: [] }]).map(p => {
+      const sh = new THREE.Shape(p.ring.map(V));
+      for (const h of p.holes || []) sh.holes.push(new THREE.Path(h.map(V)));
+      return sh;
+    });
+    const geo = new THREE.ShapeGeometry(shapes); geo.rotateX(-Math.PI / 2);  // shape y = north -> model -z
+    water = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: css.getPropertyValue("--water").trim(), roughness: .35, metalness: 0,
+      transparent: true, opacity: .9, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }));
+    water.position.y = info.lake.y; model.add(water);
+  }
+  showFlume(false);
+  if (around) addBackdrop(around);
+  table.visible = !info.context;
+  setGround(ground); status.hidden = true;
+  addDetails();
+  routeHash();
+}
+// then the detailed models, several at a time; each plain block stands until its model is here
+const PARALLEL = 6, coming = { n: 0, of: 0, lost: 0 };
+let allIn = () => {}; const everything = new Promise(ok => { allIn = ok; });
+function progress() { say(coming.n + coming.lost < coming.of ? `Adding detail: ${coming.n} of ${coming.of}` : coming.lost ? `${coming.lost} of ${coming.of} detailed models could not be loaded: plain blocks stand there. Reload to retry.` : ""); }
+async function addDetails() {
+  const queue = (info.detail || []).map((d, order) => ({ d, order }));
+  queue.sort((a, b) => (b.d.name === "Walkways") - (a.d.name === "Walkways"));      // the walks and lawns first: they are the ground's surface
+  coming.of = queue.length; progress();
+  await Promise.all(Array.from({ length: PARALLEL }, async () => {
+    for (let q; (q = queue.shift());) {
+      try { await addDetail(q.d, q.order).catch(() => addDetail(q.d, q.order)); coming.n++; }   // once more before giving up
+      catch (err) { coming.lost++; console.warn(q.d.name, err); }
+      progress();
+      await new Promise(ok => setTimeout(ok));                 // let the page draw and answer the mouse in between
+    }
+  }));
+  allIn();
+}
+load().catch(err => { status.textContent = "The model could not be loaded: " + err.message; });
+
+// detailed models that replace a Sanborn block: collapse the block's triangles (keeping the count, so the
+// triangle -> building lookup for picking still holds) and draw the GLB in its place
+const details = [];
+// ---- what moves: a camel walks the Streets of Cairo's court, the captive balloon goes up and down its cable (build_viewer.py, "move")
+const movers = [], still = matchMedia("(prefers-reduced-motion: reduce)"), soft = t => t * t * (3 - 2 * t);
+function rigWalk(s, v) {         // parts are named by material, <part>_<colour>, each drawn about its own joint
+  const part = {}, all = []; s.updateMatrixWorld(true); s.traverse(o => { if (o.isMesh) all.push(o); });
+  for (const o of all) { const k = o.material.name.split("_")[0]; (part[k] ||= s.add(new THREE.Group()).children.at(-1)).attach(o); }
+  for (const k in part) { part[k].position.fromArray(v.pivots[k[0] === "l" ? "l" : k]); if (k[0] === "l") part["u" + k[1]].add(part[k]); }
+  const way = new THREE.CatmullRomCurve3(v.path.map(p => new THREE.Vector3(p[0], v.y, p[1])), true, "centripetal"), len = way.getLength(), step = 1.65, at = new THREE.Vector3(), to = new THREE.Vector3();
+  return t => {
+    const go = still.matches ? 0 : t * v.speed, u = (go / len) % 1, a = go / step;
+    way.getPointAt(u, at); way.getPointAt((u + .8 / len) % 1, to);
+    s.position.copy(at); s.rotation.y = Math.atan2(at.z - to.z, to.x - at.x);
+    for (let i = 0; i < 4; i++) {        // a camel paces: both legs of one side go together, the hind one a little ahead
+      const p = (((a + (i % 2) * .5 + (i > 1 ? .1 : 0)) % 1) + 1) % 1, lift = p > .55 ? Math.sin((p - .55) / .45 * Math.PI) : 0;
+      const w = still.matches ? 0 : p < .55 ? .33 - .66 * p / .55 : -.33 + .66 * soft((p - .55) / .45);   // on the ground it swings back evenly, then forward
+      part["u" + i].rotation.z = w + lift * .12; part["l" + i].rotation.z = -lift * .85;
+    }
+    const n = still.matches ? 0 : Math.sin(a * 4 * Math.PI);
+    s.position.y += .02 * n; part.neck.rotation.z = .05 * n; part.tail.rotation.x = .25 * Math.sin(a * Math.PI); s.rotation.x = still.matches ? 0 : .025 * Math.sin(a * 2 * Math.PI);
+  };
+}
+function rigLift(s, v) {         // a minute and a quarter up, a wait, a minute down, a wait; a little drift on the wind when high
+  const g = new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute([v.at[0], v.winch, v.at[1], v.at[0], v.low, v.at[1]], 3));
+  const rope = new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0x4a4844 })), P = g.attributes.position; rope.frustumCulled = false; rope.raycast = () => {};
+  s.userData.with = rope; model.add(rope);
+  return t => {
+    const c = (still.matches ? 45 : t + 10) % 190, h = c < 20 ? 0 : c < 95 ? soft((c - 20) / 75) : c < 120 ? 1 : c < 180 ? 1 - soft((c - 120) / 60) : 0;
+    const q = still.matches ? 0 : t; s.position.set(v.at[0] + h * (5 + 2.5 * Math.sin(q * .11)), v.low + h * v.rise, v.at[1] + h * 3 * Math.sin(q * .083 + 1));
+    s.rotation.y = .25 * Math.sin(q * .06) * h; P.setXYZ(1, s.position.x, s.position.y + .15, s.position.z); P.needsUpdate = true; rope.visible = s.visible;
+  };
+}
+const moveThings = t => { for (const f of movers) f(t); };
+async function addDetail(d, order) {
+  const s = await loadParts(d.parts);
+  const g = bmesh.geometry, names = new Set([d.name, ...(d.also || [])]);   // also: other blocks the model stands for
+  let i = blds.findIndex(b => b.n === d.name);     // -1: a model with no Sanborn block of its own (the Sunken Gardens)
+  if (i < 0) i = blds.findIndex(b => names.has(b.n) || names.has(b.id));   // named differently: its first 'also' block (Coos)
+  blds.forEach((b, j) => {
+    if (!names.has(b.n) && !names.has(b.id)) return;                       // by name, or by feature id (fNNN) for unnamed blocks
+    const s0 = starts[j], n = b.t;
+    if (g.index) { const ix = g.index.array, v = ix[3 * s0]; for (let k = 3 * s0; k < 3 * (s0 + n); k++) ix[k] = v; }
+    else { const p = g.attributes.position.array; for (let k = 9 * s0 + 3; k < 9 * (s0 + n); k++) p[k] = p[9 * s0 + (k % 3)]; }
+  });
+  if (g.index) g.index.needsUpdate = true; else g.attributes.position.needsUpdate = true;
+  const pad = []; s.traverse(o => { if (o.isMesh && o.material.name.startsWith("ground")) pad.push(o); });  // its own ground pad (and ground_* review-only parts): the terrain is here
+  for (const o of pad) o.parent.remove(o);
+  s.position.fromArray(d.pos); s.rotation.y = d.rot_y;
+  s.userData.pieces = (d.pieces || [{ b: i < 0 ? null : blds[i].id, bld: i, n: d.name }]).map(p => {      // what lights under the pointer (scripts/pieces.py)
+    const bld = p.bld ?? (p.b ? blds.findIndex(b => b.id === p.b) : -1);
+    return { ...p, bld, model: s, n: p.n === "-" ? "" : p.n || (bld >= 0 ? bname(blds[bld]) : ""), box: (p.rings || []).map(r => [Math.min(...r.map(q => q[0])), Math.max(...r.map(q => q[0])), Math.min(...r.map(q => q[1])), Math.max(...r.map(q => q[1]))]) };
+  });
+  s.traverse(o => { if (o.isMesh) o.raycast = raycastRuns; });
+  s.userData.order = order; s.visible = isOn("bldg", true);
+  showHover(-1); ptrMoved = !!ptr;                             // the block under the pointer may just have become a model
+  if (d.move) movers.push((d.move.kind === "walk" ? rigWalk : rigLift)(s, d.move));
+  model.add(s); details.push(s); details.sort((a, b) => a.userData.order - b.userData.order); night.dirty = true;
+}
+// the 1906-07 spoil flume ran over the Trail and the bridge after the fair: hidden unless asked for
+let flumeIx = null;
+function showFlume(on) {
+  const ix = bmesh && bmesh.geometry.index; if (!ix) return;
+  flumeIx ||= ix.array.slice();
+  blds.forEach((b, j) => { if (b.k === "flume") for (let k = 3 * starts[j]; k < 3 * (starts[j] + b.t); k++) ix.array[k] = on ? flumeIx[k] : flumeIx[3 * starts[j]]; });
+  ix.needsUpdate = true;
+}
+// water shows on the 1902-03 terrain only, and not over the cut & fill colours (blue there means removed)
+function showWater() {
+  if (!water) return;
+  const on = era === "1902" && ground !== "change" && isOn("lake", true);
+  water.visible = on && !(night.on && night.lake); if (night.lake) night.lake.visible = on && night.on;
+}
+// 1902-03 survey terrain or today's ground (2019 lidar, on the same city datum); the lidar loads on first use
+async function loadParts(files) {
+  return (await new GLTFLoader().parseAsync(unpackGlb(await unpack(files)).buffer, "")).scene;
+}
+// walls from a terrain sheet's open edges down to the map table: the hill stands ~90-170 m above the table,
+// so without them a low view looks under the sheet
+function skirt(geo, floor, want) {
+  const idx = geo.index.array, p = geo.attributes.position.array, seen = new Map();
+  for (let t = 0; t < idx.length; t += 3)
+    for (let k = 0; k < 3; k++) {
+      const a = idx[t + k], b = idx[t + (k + 1) % 3], key = a < b ? a * 4294967296 + b : b * 4294967296 + a;
+      seen.set(key, seen.has(key) ? null : [a, b]);
+    }
+  const v = [];
+  for (const e of seen.values()) {
+    if (!e) continue;
+    const [a, b] = e, A = [p[3 * a], p[3 * a + 1], p[3 * a + 2]], B = [p[3 * b], p[3 * b + 1], p[3 * b + 2]];
+    if (want && !want([A[0], A[2]], [B[0], B[2]])) continue;
+    v.push(...A, ...B, B[0], floor, B[2], ...A, B[0], floor, B[2], A[0], floor, A[2]);
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(v, 3)); g.computeVertexNormals();
+  return new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: css.getPropertyValue("--skirt").trim(), roughness: .9, side: THREE.DoubleSide }));
+}
+// today's ground over the whole footprint (2019 lidar, 12 ft cells), meshed here from a compact heightfield:
+// it replaces the flat map table. Classes: 1 always shown, 2 the M/1698 patch (hidden while the 1906 hill shows),
+// 3 under the 1902-03 terrain (left out; a quad is dropped only when all four corners are 3, so the edges overlap
+// a little and nothing shows a gap). Its open edges get walls down below the lowest ground, so a step between
+// today's ground and a historical piece shows as a wall.
+const ctx = {};
+let backdrop = null, ctxWait = null;
+// the page opens on a light mesh of the surroundings (scripts/backdrop.py) in plain colours; every other view uses the full cells below
+const bare = () => !!backdrop && ground === "plain" && era === "1902" && !hillOn();
+function addBackdrop(s) {
+  s.updateMatrixWorld(true); s.traverse(o => { if (o.isMesh) backdrop = o; });
+  const c = info.context, g = backdrop.geometry, p = g.attributes.position, uv = new Float32Array(2 * p.count);
+  for (let i = 0; i < p.count; i++) { uv[2 * i] = c.u0 + (p.getX(i) - c.x0) / c.step * c.du; uv[2 * i + 1] = c.v0 + (p.getZ(i) - c.z0) / c.step * c.dv; }
+  g.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); g.computeVertexNormals();
+  backdrop.material = terrain.material.clone(); backdrop.material.side = THREE.FrontSide;      // the far slopes showed as dark dashes along the ridges
+  backdrop.material.polygonOffset = true; backdrop.material.polygonOffsetFactor = backdrop.material.polygonOffsetUnits = 1;
+  const W = (c.W - 1) * c.step, H = (c.H - 1) * c.step, rim = (x, z) => x < c.x0 + .1 || z < c.z0 + .1 || x > c.x0 + W - .1 || z > c.z0 + H - .1;
+  backdrop.add(skirt(g, 0, (a, b) => !(rim(...a) && rim(...b))));       // walls where it meets the 1902-03 terrain on a step
+  model.add(backdrop);
+}
+function showAround() {
+  const b = bare(); if (backdrop) backdrop.visible = b || !ctx.main;      // it stands until the full cells are in
+  if (ctx.main) { ctx.main.visible = !b; ctx.patch.visible = !b && !(hill["1906"] && hill["1906"].visible); }
+}
+document.getElementById("reset").addEventListener("click", resetView);
+const small = matchMedia("(max-width: 640px)"), SHEETS = [["listbtn", "list"], ["aboutbtn", "about"]];
+function openSheet(id) {          // the list or the notes, one at a time; null closes both
+  for (const [b, d] of SHEETS) { document.getElementById(d).hidden = d !== id; document.getElementById(b).setAttribute("aria-expanded", String(d === id)); }
+  if (id && small.matches) card.hidden = true;
+}
+const setPanel = open => { if (!open) openSheet(null); };
+for (const [b, d] of SHEETS) document.getElementById(b).addEventListener("click", () => openSheet(document.getElementById(d).hidden ? d : null));
+function fillList() {            // the ground plan's key: pick a name to fly there
+  const box = document.getElementById("names"); let group, was;
+  for (const e of info.list) {
+    if (e.s !== was) { group = document.createElement("div"); group.className = "group"; const h = document.createElement("h2"); h.textContent = was = e.s; group.append(h); box.append(group); }
+    const b = document.createElement("button"), i = document.createElement("i"), t = document.createElement("span");
+    b.type = "button"; b.className = "item"; i.textContent = e.no; t.textContent = e.n; b.append(i, t); group.append(b);
+    b.addEventListener("click", () => goTo(e));
+  }
+  document.getElementById("find").addEventListener("input", ev => {
+    const q = ev.target.value.trim().toLowerCase();
+    for (const g of box.children) { let any = false; for (const b of g.querySelectorAll(".item")) { const on = b.textContent.toLowerCase().includes(q); b.hidden = !on; any ||= on; } g.hidden = !any; }
+  });
+}
+function middle(p) {             // the middle and rough size of a piece with no Sanborn block, from its own triangles
+  const box = new THREE.Box3(), v = new THREE.Vector3(), id = p.model.userData.pieces.indexOf(p), up = model.matrixWorld.clone().invert();
+  scene.updateMatrixWorld();
+  p.model.traverse(o => {
+    if (!o.isMesh || SKIN[o.material.side] === o.material) return;
+    const map = pieceMap(o, p.model), ix = o.geometry.index, P = o.geometry.attributes.position, M = new THREE.Matrix4().multiplyMatrices(up, o.matrixWorld);
+    for (let t = 0; t < map.length; t++) if (map[t] === id) for (let k = 3 * t; k < 3 * t + 3; k++) box.expandByPoint(v.fromBufferAttribute(P, ix ? ix.getX(k) : k).applyMatrix4(M));
+  });
+  if (box.isEmpty()) return null;
+  const c = box.getCenter(new THREE.Vector3()), w = Math.max(box.max.x - box.min.x, box.max.z - box.min.z);
+  return { at: [c.x, c.y, c.z], a: Math.min(w, 400) ** 2 * 10.76 / 3 };
+}
+function goTo(e) {
+  if (!model) return;
+  const j = e.b ? blds.findIndex(b => b.id === e.b) : -1, p = details.flatMap(d => d.userData.pieces).find(p => e.b ? p.b === e.b : p.n === e.n);
+  if (j >= 0) flyIn(blds[j].c, blds[j].a); else { const m = p && middle(p); flyIn(m ? m.at : e.at, m ? m.a : e.a); }
+  if (p || j >= 0) { showPick(p || j, e); setHot(p || j); } else card.hidden = true;
+  if (small.matches) openSheet(null);
+}
+document.getElementById("unpick").addEventListener("click", () => { card.hidden = true; showHover(-1); });
+
+// pick a building: a short tap or click (not a drag); hovering lights the building and names it
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+const NEAR = 3;                  // m: eaves, steps and awnings this close to a Sanborn outline belong to it
+function pieceOf(ps, x, y, z) {  // the piece of a model a point belongs to: the smallest shape round it, else the nearest outline, else the rest (-1: none)
+  let best = -1, dist = NEAR * NEAR, rest = -1;
+  for (let i = 0; i < ps.length; i++) {
+    const p = ps[i];
+    if (y < p.low || y > p.high) continue;
+    if (!p.rings) { rest = i; continue; }
+    for (let k = 0; k < p.rings.length; k++) {
+      const q = p.box[k], r = p.rings[k]; let inside = false;
+      if (x < q[0] || x > q[1] || z < q[2] || z > q[3]) continue;
+      for (let a = 0, b = r.length - 1; a < r.length; b = a++) if ((r[a][1] > z) !== (r[b][1] > z) && x < (r[b][0] - r[a][0]) * (z - r[a][1]) / (r[b][1] - r[a][1]) + r[a][0]) inside = !inside;
+      if (inside) return i;
+    }
+  }
+  for (let i = 0; i < ps.length; i++) {
+    const p = ps[i];
+    if (!p.near || y < p.low || y > p.high) continue;
+    for (let k = 0; k < p.rings.length; k++) {
+      const q = p.box[k], r = p.rings[k];
+      if (x < q[0] - NEAR || x > q[1] + NEAR || z < q[2] - NEAR || z > q[3] + NEAR) continue;
+      for (let a = 0, b = r.length - 1; a < r.length; b = a++) {
+        const x1 = r[a][0], z1 = r[a][1], dx = r[b][0] - x1, dz = r[b][1] - z1, t = Math.max(0, Math.min(1, ((x - x1) * dx + (z - z1) * dz) / (dx * dx + dz * dz || 1)));
+        const u = x - x1 - t * dx, w = z - z1 - t * dz, d = u * u + w * w;
+        if (d < dist) { dist = d; best = i; }
+      }
+    }
+  }
+  return best >= 0 ? best : rest;
+}
+function pieceMap(o, s) {        // which piece each triangle of a mesh belongs to, worked out in quiet moments after loading, or when the pointer gets there first
+  if (o.userData.map) return o.userData.map;
+  const mat = o.material.name, all = s.userData.pieces, use = all.map((p, i) => i).filter(i => !(all[i].not || []).includes(mat) && (!all[i].mat || all[i].mat.includes(mat)));
+  const ps = use.map(i => all[i]), P = o.geometry.attributes.position, ix = o.geometry.index, n = (ix ? ix.count : P.count) / 3, map = new Int16Array(n).fill(-1);
+  if (ps.length === 1 && !ps[0].rings && ps[0].low === undefined && ps[0].high === undefined) return o.userData.map = map.fill(use[0]);
+  s.updateMatrix(); const M = new THREE.Matrix4(); for (let q = o; q !== s; q = q.parent) { q.updateMatrix(); M.premultiply(q.matrix); } M.premultiply(s.matrix);
+  const c = new THREE.Vector3(), v = new THREE.Vector3();
+  for (let t = 0; t < n; t++) {
+    c.set(0, 0, 0); for (let k = 3 * t; k < 3 * t + 3; k++) c.add(v.fromBufferAttribute(P, ix ? ix.getX(k) : k));
+    c.divideScalar(3).applyMatrix4(M); const i = pieceOf(ps, c.x, c.y, c.z); if (i >= 0) map[t] = use[i];
+  }
+  return o.userData.map = map;
+}
+// the pointer's ray tests only the runs of 512 triangles whose box it passes through (neighbours sit together in the files), not every triangle
+const RUN = 512, inv = new THREE.Matrix4(), lray = new THREE.Ray(), runHit = new THREE.Vector3();
+function runs(o) {
+  if (o.userData.runs) return o.userData.runs;
+  const P = o.geometry.attributes.position, ix = o.geometry.index, n = ix ? ix.count : P.count, v = new THREE.Vector3(), out = [];
+  for (let a = 0; a < n; a += 3 * RUN) {
+    const b = new THREE.Box3(); for (let k = a; k < Math.min(n, a + 3 * RUN); k++) b.expandByPoint(v.fromBufferAttribute(P, ix ? ix.getX(k) : k));
+    out.push(b.expandByScalar(b.getSize(v).length() * 1e-4 + 1e-6));
+  }
+  return o.userData.runs = out;
+}
+function raycastRuns(rc, hits) {
+  const g = this.geometry, s0 = g.drawRange.start, c0 = g.drawRange.count;
+  if (!g.boundingSphere) g.computeBoundingSphere();
+  if (!g.boundingBox) g.computeBoundingBox();
+  lray.copy(rc.ray).applyMatrix4(inv.copy(this.matrixWorld).invert());
+  if (!lray.intersectsBox(g.boundingBox)) return;
+  runs(this).forEach((b, i) => { if (lray.intersectBox(b, runHit)) { g.setDrawRange(3 * RUN * i, 3 * RUN); THREE.Mesh.prototype.raycast.call(this, rc, hits); } });
+  g.setDrawRange(s0, c0);
+}
+everything.then(async () => {    // both worked out ahead, a few ms at a time, so the page never stalls
+  let t = performance.now();
+  for (const s of details.slice()) {
+    const l = []; s.traverse(o => { if (o.isMesh) l.push(o); });
+    for (const o of l) { runs(o); pieceMap(o, s); if (performance.now() - t > 12) { await new Promise(ok => setTimeout(ok)); t = performance.now(); } }
+  }
+});
+function bldAt(x, y) {           // what is under a screen point: a plain block's index, a detailed model's piece, or -1
+  if (!bmesh || !bmesh.visible) return -1;
+  ndc.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const hit = ray.intersectObjects([bmesh, ...details.filter(d => d.visible)], true)[0];   // buildings only: cheap enough per frame
+  if (!hit) return -1;
+  for (let o = hit.object; o; o = o.parent) {
+    if (!o.userData.pieces) continue;
+    const p = o.userData.pieces[pieceMap(hit.object, o)[hit.faceIndex]];
+    return p && p.n ? p : -1;
+  }
+  if (hit.object !== bmesh) return -1;
+  let lo = 0, hi = starts.length - 1;
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (starts[mid] <= hit.faceIndex) lo = mid; else hi = mid - 1; }
+  return lo;
+}
+const bname = b => b.n || (b.k.charAt(0).toUpperCase() + b.k.slice(1) + " (unnamed)");
+const hoverTag = document.createElement("div"); hoverTag.className = "tag hover"; hoverTag.hidden = true; document.body.append(hoverTag);
+const HOT = new THREE.Color(css.getPropertyValue("--pin").trim());
+const SKIN = {};
+let hot = -1, hotUndo = null, ptr = null, ptrMoved = false, dragging = false;
+function setHot(i) {
+  if (i === hot) return;
+  if (hotUndo) { hotUndo(); hotUndo = null; }
+  hot = i;
+  if (i === -1) return;
+  if (i.model) {                 // a piece of a detailed model: its triangles drawn once more, tinted, over themselves
+    const id = i.model.userData.pieces.indexOf(i), skins = i.skins ||= []; let on = [];
+    if (!skins.length) i.model.traverse(o => {
+      if (!o.isMesh) return;
+      const map = pieceMap(o, i.model), ix = o.geometry.index, tri = []; let n = 0;
+      for (let t = 0; t < map.length; t++) if (map[t] === id) n++;
+      if (!n) return;
+      const a = new (o.geometry.attributes.position.count > 65535 ? Uint32Array : Uint16Array)(3 * n);
+      for (let t = 0, k = 0; t < map.length; t++) if (map[t] === id) for (let q = 3 * t; q < 3 * t + 3; q++) a[k++] = ix ? ix.getX(q) : q;
+      const g = new THREE.BufferGeometry(); g.setAttribute("position", o.geometry.attributes.position); g.setIndex(new THREE.BufferAttribute(a, 1));
+      const m = new THREE.Mesh(g, SKIN[o.material.side] ||= new THREE.MeshBasicMaterial({ color: HOT, transparent: true, opacity: .42, depthWrite: false, side: o.material.side, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 }));
+      m.raycast = () => {}; m.frustumCulled = false; skins.push([o, m]);
+    });
+    for (const [o, m] of skins) { o.add(m); on.push([o, m]); }
+    hotUndo = () => { for (const [o, m] of on) o.remove(m); };
+    return;
+  }
+  const g = bmesh.geometry, c = g.attributes.color, s0 = starts[i], n = blds[i].t;   // a block: tint its triangles' colours
+  const vs = new Set();
+  for (let k = 3 * s0; k < 3 * (s0 + n); k++) vs.add(g.index ? g.index.array[k] : k);
+  const saved = [...vs].map(v => [v, c.getX(v), c.getY(v), c.getZ(v)]);
+  const t = new THREE.Color();
+  for (const [v, r, gg, bb] of saved) { t.setRGB(r, gg, bb).lerp(HOT, .6); c.setXYZ(v, t.r, t.g, t.b); }
+  c.needsUpdate = true;
+  hotUndo = () => { for (const [v, r, gg, bb] of saved) c.setXYZ(v, r, gg, bb); c.needsUpdate = true; };
+}
+function showHover(i, x, y) {
+  setHot(i);
+  hoverTag.hidden = i === -1;
+  if (i !== -1) { hoverTag.textContent = i.model ? i.n : bname(blds[i]); hoverTag.style.transform = `translate(${x + 14}px, ${y + 14}px)`; }
+}
+let down = null;
+canvas.addEventListener("pointerdown", e => { down = [e.clientX, e.clientY]; dragging = true; showHover(-1); if (small.matches) setPanel(false); });
+canvas.addEventListener("pointermove", e => { if (e.pointerType === "mouse") { ptr = [e.clientX, e.clientY]; ptrMoved = true; } });
+canvas.addEventListener("pointerleave", () => { ptr = null; showHover(-1); });
+addEventListener("pointerup", () => { dragging = false; });
+canvas.addEventListener("pointerup", e => {
+  if (!down || !bmesh || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  const i = bldAt(e.clientX, e.clientY);
+  if (i === -1) { card.hidden = true; showHover(-1); return; }
+  showPick(i);
+  showHover(i, e.clientX, e.clientY);        // touch has no hover: a tap lights and names it the same way
+});
+function hoverFrame() {          // once a frame at most, and only after the mouse moved
+  if (!ptrMoved || dragging) return;
+  ptrMoved = false;
+  showHover(ptr ? bldAt(ptr[0], ptr[1]) : -1, ...(ptr || [0, 0]));
+}
+function showPick(lo, item) {     // the quick look: a name, a photo and the way to the catalogue, which keeps the rest
+  const p = lo.model ? lo : null, b = p ? blds[p.bld] : blds[lo], id = p ? p.b : b.id;
+  const e = item || info.list.find(e => e.b ? e.b === id : p && e.n === p.n), el = (tag, text, cls) => { const x = document.createElement(tag); x.textContent = text; if (cls) x.className = cls; pick.append(x); return x; };
+  pick.innerHTML = ""; card.hidden = false; card.scrollTop = 0; openSheetSmall();
+  el("b", e ? e.n : p ? p.n : bname(b));
+  if (e && e.no) el("span", `No. ${e.no} on the ground plan`, "line");
+  if (p && p.note && !(e && e.ph)) el("span", p.note, "line");
+  const key = e ? e.key : b && b.key, ph = e && e.ph || p && p.statue && (info.statues || {})[p.statue], page = p && p.statue ? STATUES + "#s" + p.statue : key && GROUNDS + "#b-" + key;
+  if (ph) {
+    const f = document.createElement("figure"), a = document.createElement(page ? "a" : "div"), im = new Image(ph.w, ph.h), c = document.createElement("figcaption"), s = document.createElement(ph.s ? "a" : "span");
+    if (page) { a.href = page; a.target = "_blank"; a.rel = "noopener"; }
+    im.alt = `${e ? e.n : p.n} in a photograph from the time of the fair`; im.onerror = () => f.remove(); im.src = ph.f; a.append(im);
+    if (ph.t) c.append(ph.t + ". ");
+    s.textContent = ph.c; if (ph.s) { s.href = ph.s; s.target = "_blank"; s.rel = "noopener"; }
+    c.append(s); f.append(a, c); pick.append(f);
+  }
+  if (!p && !b.b) el("span", "A plain shape in the model: its height is an estimate.", "line");
+  if (p && p.statue) { const a = el("a", "Open in the statue catalog", "golink"); a.href = STATUES + "#s" + p.statue; a.target = "_blank"; a.rel = "noopener"; }
+  if (key) pageLink(key);
+}
+const openSheetSmall = () => { if (small.matches) openSheet(null); };
+function pageLink(key) {
+  const a = document.createElement("a");
+  a.href = GROUNDS + "#b-" + key; a.target = "_blank"; a.rel = "noopener"; a.className = "golink page";
+  a.textContent = "More about this place";
+  pick.append(a);
+}
+
+// ---- night mode: every lamp and bulb is a point (night-lights/scripts/build_lights.py), loaded on first use. Drawn three ways:
+// a glowing sprite each; a coarse 3D grid of their summed light that every surface samples (the wash on the walls); and the
+// lake as a mirror whose image is smeared toward the viewer, as in the 1905 time exposures.
+const night = { on: false, u: { nGrid: { value: null }, nLo: { value: new THREE.Vector3() }, nSize: { value: new THREE.Vector3(1, 1, 1) }, nOn: { value: 0 }, nEx: { value: 1 } } };
+const nightHemi = new THREE.HemisphereLight(0x8fa6d8, 0x20242c, .11), moon = new THREE.DirectionalLight(0x9db4e6, .07);
+moon.position.set(500, 900, 300); nightHemi.visible = moon.visible = false; scene.add(nightHemi, moon);
+const daySky = scene.background, nightSky = new THREE.Color(0x05080f);
+function nightPatch(mat) {
+  if (!mat || !mat.isMeshStandardMaterial || mat.userData.night) return;
+  mat.userData.night = true;
+  if (/^(globe|bulb)/.test(mat.name)) night.globes.add(mat);
+  mat.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, night.u);
+    sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vNW;")
+      .replace("#include <project_vertex>", "#include <project_vertex>\nvNW = (modelMatrix * vec4(transformed, 1.)).xyz;");
+    sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>
+      varying vec3 vNW; precision highp sampler3D; uniform sampler3D nGrid; uniform vec3 nLo, nSize; uniform float nOn, nEx;
+      float nAt(vec3 p) { vec3 q = (p - nLo) / nSize; return any(lessThan(q, vec3(0.))) || any(greaterThan(q, vec3(1.))) ? 0. : texture(nGrid, q).r; }`)
+      .replace("#include <opaque_fragment>", `if (nOn > .5) {
+        vec3 wn = inverseTransformDirection(normal, viewMatrix), p = vNW / vec3(1., nEx, 1.);
+        float e = nAt(p + wn * 1.);
+        if (e > .002) {                                                       // lit when there is no more light behind the surface than in front of it
+          float b = nAt(p - wn * 4.);
+          outgoingLight += diffuseColor.rgb * vec3(1., .60, .24) * .85 * (1. - exp(-e * smoothstep(-.4, .2, (e - b) / (e + b))));
+        } }
+      #include <opaque_fragment>`);
+  };
+  mat.customProgramCacheKey = () => "night";
+  mat.needsUpdate = true;
+}
+const nightSync = () => { if (night.pts) scene.traverse(o => { if (o.isMesh) [].concat(o.material).forEach(nightPatch); }); };
+async function nightLoad() {
+  const b = await unpack(info.lights.parts), a = new Float32Array(b.buffer, 0, b.byteLength / 4), n = a.length / 5;   // x y z cp size, metres
+  night.globes = new Set();
+  const pos = new Float32Array(3 * n), cp = new Float32Array(n), size = new Float32Array(n), lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+  for (let i = 0; i < n; i++) {
+    for (let k = 0; k < 3; k++) { const v = pos[3 * i + k] = a[5 * i + k]; lo[k] = Math.min(lo[k], v); hi[k] = Math.max(hi[k], v); }
+    cp[i] = a[5 * i + 3]; size[i] = a[5 * i + 4];
+  }
+  // the summed light, on a 3 m grid: candlepower over distance squared, softened, to 21 m
+  const st = 3, R = 7, L = lo.map(v => v - 21), N = hi.map((v, k) => Math.ceil((v + 21 - L[k]) / st) + 1), [X, Y, Z] = N, g = new Float32Array(X * Y * Z);
+  for (let i = 0; i < n; i++) {
+    const x = (pos[3 * i] - L[0]) / st, y = (pos[3 * i + 1] - L[1]) / st, z = (pos[3 * i + 2] - L[2]) / st, xi = Math.round(x), yi = Math.round(y), zi = Math.round(z);
+    for (let c = Math.max(0, zi - R); c <= Math.min(Z - 1, zi + R); c++) for (let v = Math.max(0, yi - R); v <= Math.min(Y - 1, yi + R); v++) {
+      const q = (c - z) ** 2 + (v - y) ** 2; if (q > R * R) continue;
+      for (let u = Math.max(0, xi - R); u <= Math.min(X - 1, xi + R); u++) { const d = q + (u - x) ** 2; if (d < R * R) g[u + X * (v + Y * c)] += cp[i] / (st * st * d + 2) * (1 - d / (R * R)); }
+    }
+  }
+  const h = new Uint16Array(g.length); for (let i = 0; i < g.length; i++) if (g[i]) h[i] = THREE.DataUtils.toHalfFloat(g[i] * .012);
+  const t = new THREE.Data3DTexture(h, X, Y, Z); t.format = THREE.RedFormat; t.type = THREE.HalfFloatType; t.minFilter = t.magFilter = THREE.LinearFilter; t.unpackAlignment = 1; t.needsUpdate = true;
+  night.u.nGrid.value = t; night.u.nLo.value.set(...L).subScalar(st / 2); night.u.nSize.value.set(X * st, Y * st, Z * st);
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3)); geo.setAttribute("cp", new THREE.BufferAttribute(cp, 1)); geo.setAttribute("size", new THREE.BufferAttribute(size, 1));
+  const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { H: { value: 900 }, dpr: { value: 1 }, gain: { value: 1 } },
+    vertexShader: `attribute float cp, size; uniform float H, dpr; varying float core, amp, size2, glow;
+      void main() {
+        size2 = cp; vec4 m = modelViewMatrix * vec4(position, 1.); float d = max(.5, -m.z), px = projectionMatrix[1][1] * H * .5 / d;   // pixels per metre
+        float bulb = size * px, halo = (.9 + .22 * sqrt(cp)) * px;                                // the globe itself, and its glow
+        float s = clamp(max(bulb * 1.6, halo), 2.2 * dpr, 150. * dpr);
+        core = size < .001 ? -1. : clamp(max(bulb, 1.5 * dpr) / s, .02, .9);   // size 0: a bulb hidden behind a rim, glow only
+        amp = clamp(pow(halo / (2.2 * dpr), .8), .10, 1.) * (.75 + .012 * cp);                    // small and far: dimmer, never gone
+        m.xyz *= 1. - min(.6, d * .1) / d; gl_Position = projectionMatrix * m; gl_PointSize = s; glow = clamp(14. * dpr / s, .3, 1.); }`,
+    fragmentShader: `uniform float gain; varying float core, amp, size2, glow;
+      void main() {
+        float r = length(gl_PointCoord - .5) * 2.; if (r > 1.) discard;
+        float c = core < 0. ? 0. : 1. - smoothstep(core * .75, core * 1.15 + .08, r), q = 1. - r, g = q * q * q * glow * mix(.15, .12, clamp(size2 / 24., 0., 1.));
+        gl_FragColor = vec4((vec3(1., .90, .66) * c * 1.5 + vec3(1., .56, .20) * g) * amp * gain, 1.);
+        #include <colorspace_fragment>
+      }` });
+  night.pts = new THREE.Points(geo, mat); night.pts.frustumCulled = false; night.pts.renderOrder = 5;
+  const size2 = new THREE.Vector2();
+  night.pts.onBeforeRender = r => { const rt = r.getRenderTarget(); mat.uniforms.H.value = rt ? rt.height : r.getDrawingBufferSize(size2).y; mat.uniforms.dpr.value = rt ? 1.6 : r.getPixelRatio(); mat.uniforms.gain.value = rt ? 1.6 : 1; mat.uniformsNeedUpdate = true; };
+  model.add(night.pts);
+  if (water) {
+    const { Reflector } = await import("three/addons/objects/Reflector.js");
+    const flat = water.geometry.clone().rotateX(Math.PI / 2);                                       // the mirror wants its plane facing +z
+    const m = night.lake = new Reflector(flat, { textureWidth: 1024, textureHeight: 1024, clipBias: .02, multisample: 0, shader: {
+      name: "NightLake", uniforms: { color: { value: null }, tDiffuse: { value: null }, textureMatrix: { value: null }, len: { value: .12 } },
+      vertexShader: `uniform mat4 textureMatrix; varying vec4 vUv; varying vec3 w; void main() { vUv = textureMatrix * vec4(position, 1.); w = (modelMatrix * vec4(position, 1.)).xyz; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`,
+      fragmentShader: `uniform sampler2D tDiffuse; uniform float len; varying vec4 vUv; varying vec3 w;
+        float rnd(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+        void main() {
+          vec2 uv = vUv.xy / vUv.w; float up = dFdy(uv.y) < 0. ? -1. : 1.; vec3 s = vec3(0.); float W = 0., j = rnd(gl_FragCoord.xy);
+          float graze = clamp(1. - abs(normalize(cameraPosition - w).y), 0., 1.), L = len * (.25 + .75 * graze * graze);
+          for (int i = 0; i < 56; i++) {                                                             // light from above the mirror point, stretched down toward the viewer
+            float t = (float(i) + .2 + .6 * j) / 56., o = mix(-.03, 1., t), k = exp(-3.2 * max(o, 0.));
+            float x = (rnd(vec2(float(i), floor(gl_FragCoord.y / 3.))) - .5) * .0016 * (1. + 2. * t);
+            s += min(textureLod(tDiffuse, uv + vec2(x, up * o * L), 1.5).rgb, vec3(6.)) * k; W += k;
+          }
+          vec3 c = s / W; float f = mix(.30, 1., pow(graze, 3.));
+          gl_FragColor = vec4(vec3(.004, .007, .014) + c * f * vec3(1.6, 1.2, .74), 1.);
+          #include <colorspace_fragment>
+        }` } });
+    const rt = m.getRenderTarget().texture; rt.generateMipmaps = true; rt.minFilter = THREE.LinearMipmapLinearFilter;      // sampled a little blurred, or a thin level line of bulbs breaks into specks
+    m.rotation.x = -Math.PI / 2; m.position.y = info.lake.y; m.material.polygonOffset = true; m.material.polygonOffsetFactor = m.material.polygonOffsetUnits = -2;
+    const draw = m.onBeforeRender, was = new THREE.Matrix4(), now = new THREE.Matrix4(); let frame = -1;
+    m.onBeforeRender = (r, s, c) => {                                                                // redraw the mirror only when the view changed
+      now.multiplyMatrices(c.projectionMatrix, c.matrixWorldInverse);
+      if (now.equals(was) && !night.dirty) return;
+      was.copy(now); night.dirty = false;
+      const hide = [terrain, today, backdrop, ctx.main, ctx.patch, hill["1906"], table].filter(o => o && o.visible); hide.forEach(o => { o.visible = false; });
+      draw.call(m, r, s, c); hide.forEach(o => { o.visible = true; });
+    };
+    model.add(m);
+  }
+}
+let nightAsk = 0, nightWait = null;
+async function setNight(on) {
+  if (!model || (on && !info.lights)) return;
+  const ask = ++nightAsk;
+  for (const b of document.querySelectorAll("[data-time]")) b.setAttribute("aria-pressed", String((b.dataset.time === "night") === on));
+  if (on) await everything;                                    // the light falls on the finished models
+  if (ask !== nightAsk) return;
+  if (on && !night.pts) { status.hidden = false; status.textContent = "Lighting the lamps…"; await (nightWait ||= nightLoad()); status.hidden = true; if (ask !== nightAsk) return; }
+  night.on = on; night.dirty = true;
+  scene.background = on ? nightSky : daySky; dayLights.forEach(l => { l.visible = !on; }); nightHemi.visible = moon.visible = on;
+  if (on) nightSync();
+  scene.traverse(o => { if (o.isMesh && /_day$/.test(o.material.name)) o.visible = !on; });           // awnings rolled up at night
+  if (night.pts) { night.u.nOn.value = on ? 1 : 0; night.pts.visible = on; for (const m of night.globes) { m.emissive.setRGB(1, .72, .38); m.emissiveIntensity = on ? 1 : 0; } }
+  showWater();
+}
+for (const b of document.querySelectorAll("[data-time]")) b.addEventListener("click", () => setNight(b.dataset.time === "night" && (!!document.querySelector("[data-time=day]") || b.getAttribute("aria-pressed") !== "true")).catch(err => { status.hidden = false; status.textContent = "The lights could not be loaded: " + err.message; }));
+
+// links in: #night; #b-<key> (the grounds page's building id) flies to that building and names it
+const STATUES = "https://anthonyblackham.com/guilds-lake-archive/fair/statues/";
+const GROUNDS = "https://anthonyblackham.com/guilds-lake-archive/fair/grounds/";
+function flyTo(key) {
+  let i = -1;  // the largest footprint with this key (e.g. the Government hall, not its colonnades)
+  blds.forEach((b, j) => { if (b.key === key && b.c && (i < 0 || b.a > blds[i].a)) i = j; });
+  if (i < 0) return;
+  flyIn(blds[i].c, blds[i].a);
+  showPick(i);
+}
+function flyIn(at, area) {
+  const tgt = new THREE.Vector3(...at);
+  const r = Math.max(120, Math.sqrt(area) * 0.3048 * 2.2);
+  zoom.left = 0; controls.target.copy(tgt); camera.position.set(tgt.x, tgt.y + r * 0.9, tgt.z + r * 1.3); controls.update();
+}
+function routeHash() { if (location.hash === "#night" && model) setNight(true); const m = location.hash.match(/^#b-(.+)$/); if (m && model) flyTo(m[1]); }
+addEventListener("hashchange", routeHash);
+
+// ---- getting around: the wheel, a pinch, a double click or tap and the + and - keys zoom toward the spot pointed at. The camera and
+// the point it turns round both close in on that spot, so the view keeps its angle and never slows to a stop short of it.
+const NOTCH = .0025, CLOSE = 2.5, EYE = 1.6;       // zoom per pixel of wheel (a notch is about 100: 22% nearer); m
+const around = () => [terrain, today, backdrop, ctx.main, ctx.patch, hill["1906"]].filter(o => o && o.visible);
+function surface(list) {          // the nearest thing the ray meets; the big ground sheets are tested in runs, like the models
+  for (const o of list) if (o.isMesh && o.raycast === THREE.Mesh.prototype.raycast) o.raycast = raycastRuns;
+  return ray.intersectObjects(list, false)[0];
+}
+function spot(x, y) {
+  scene.updateMatrixWorld();      // a model that only just arrived is not in its place until the next frame
+  ndc.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(ndc, camera);
+  const hits = [surface([...around(), ...(water ? [water] : [])]), bmesh && bmesh.visible && ray.intersectObjects([bmesh, ...details.filter(d => d.visible)], true)[0]].filter(Boolean);
+  if (hits.length) return zoom.at.copy(hits.sort((a, b) => a.distance - b.distance)[0].point);
+  return zoom.at.copy(ray.ray.direction).multiplyScalar(Math.min(1500, camera.position.distanceTo(controls.target))).add(camera.position);   // the sky
+}
+function zoomNow(k) {             // k below 1: nearer
+  const d = camera.position.distanceTo(zoom.at), far = camera.position.distanceTo(controls.target);
+  if (k < 1) k = Math.min(1, Math.max(k, CLOSE / d)); else k = Math.min(k, Math.max(1, controls.maxDistance / far));
+  for (const v of [camera.position, controls.target]) v.sub(zoom.at).multiplyScalar(k).add(zoom.at);
+  if (k < 1 && camera.position.distanceTo(controls.target) < 4) controls.target.copy(camera.position).addScaledVector(camera.getWorldDirection(new THREE.Vector3()), 4);   // something to turn round
+}
+function zoomTo(x, y, amount) {   // eased over a few frames; the spot is looked up again once the pointer moves or the wheel rests
+  if (!model) return;
+  const now = performance.now();
+  if (now - zoom.t > 250 || Math.hypot(x - zoom.x, y - zoom.y) > 4) { spot(x, y); zoom.x = x; zoom.y = y; }
+  zoom.t = now; zoom.left = Math.max(-2.5, Math.min(2.5, zoom.left + amount));
+}
+canvas.addEventListener("wheel", e => {
+  e.preventDefault(); showHover(-1);
+  const px = e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? innerHeight : 1);
+  zoomTo(e.clientX, e.clientY, Math.max(-300, Math.min(300, px)) * NOTCH * (e.ctrlKey ? 4 : 1));      // ctrl: a pinch on a trackpad, in small steps
+}, { passive: false });
+const fingers = new Map(); let pinch = null, tap = null;
+canvas.addEventListener("pointerdown", e => { zoom.left = 0; if (e.pointerType === "touch") { fingers.set(e.pointerId, [e.clientX, e.clientY]); pinch = null; } });
+canvas.addEventListener("pointermove", e => {
+  if (!fingers.has(e.pointerId)) return;
+  fingers.set(e.pointerId, [e.clientX, e.clientY]);
+  if (fingers.size !== 2 || !model) return;
+  const [a, b] = [...fingers.values()], d = Math.max(20, Math.hypot(a[0] - b[0], a[1] - b[1]));
+  if (!pinch) spot((a[0] + b[0]) / 2, (a[1] + b[1]) / 2); else zoomNow(pinch / d);
+  pinch = d; tap = null;
+});
+for (const n of ["pointerup", "pointercancel"]) addEventListener(n, e => { fingers.delete(e.pointerId); pinch = null; });
+canvas.addEventListener("pointerup", e => {      // two quick clicks or taps in one place
+  if (!down || e.button > 0 || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) { tap = null; return; }
+  const now = performance.now();
+  if (tap && now - tap[2] < 350 && Math.hypot(e.clientX - tap[0], e.clientY - tap[1]) < 25) { tap = null; zoom.t = 0; zoomTo(e.clientX, e.clientY, -1); }
+  else tap = [e.clientX, e.clientY, now];
+});
+addEventListener("keydown", e => {
+  const k = { "+": -.4, "=": -.4, "-": .4, "_": .4 }[e.key];
+  if (k && !e.ctrlKey && !e.metaKey && !e.altKey) zoomTo(innerWidth / 2, innerHeight / 2, k);
+});
+const last = new THREE.Vector3(), DOWN = new THREE.Vector3(0, -1, 0);
+// the north arrow turns with the view: north is the model's -z; looking steeply down, the top of the screen is the heading
+const northArrow = document.querySelector('.north svg'); let northAt = null;
+function turnNorth() {
+  const e = camera.matrixWorld.elements, down = Math.abs(e[9]) > .98;                 // columns: 4-6 up, 8-10 backward
+  const x = down ? e[4] : -e[8], z = down ? e[6] : -e[10], turn = -Math.atan2(x, -z) * 180 / Math.PI;
+  if (northArrow && (northAt === null || Math.abs(turn - northAt) > .1)) northArrow.style.transform = `rotate(${(northAt = turn).toFixed(1)}deg)`;
+}
+
+function moveFrame() {
+  turnNorth();
+  if (zoom.left) { const s = Math.abs(zoom.left) < .002 ? zoom.left : zoom.left * .22; zoom.left -= s; zoomNow(Math.exp(s)); }
+  controls.update();
+  if (!model || camera.position.distanceToSquared(last) < 1e-6) return;
+  const c = camera.position;
+  if (c.y < 420 * ex) {           // never under the ground
+    ray.ray.origin.set(c.x, 3000, c.z); ray.ray.direction.copy(DOWN); ray.camera = camera;
+    const g = surface(around()); if (g && c.y < g.point.y + EYE) { c.y = g.point.y + EYE; camera.lookAt(controls.target); }
+  }
+  last.copy(c);
+  const near = Math.min(5, Math.max(.5, c.distanceTo(controls.target) * .03));
+  if (Math.abs(near / camera.near - 1) > .1) { camera.near = near; camera.updateProjectionMatrix(); }
+}
+renderer.setAnimationLoop(() => { moveThings(performance.now() / 1000); moveFrame(); hoverFrame(); renderer.render(scene, camera); });
+</script>
