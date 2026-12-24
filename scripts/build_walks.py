@@ -427,7 +427,10 @@ def main():
     pt, pa = drape(m, 'walk', p_poly, gy, e0, n0, mask, height=lawns.ground)
     print(f'ground cover ({gsrc.name}): grass {gt:,} triangles / {ga:,.0f} sq ft, path {pt:,} / {pa:,.0f} sq ft')
     # the rest of the fenced grounds
-    H = FR.Ground(gy); over = lambda p: H(p) + COVER_LIFT
+    import joins, terrain_cuts as TC      # noqa: E401
+    J = [(j['edge'], j['level_ft'], j['reach_ft']) for j in TC.placed('joins_2913')]      # flush with the landings and the bridge's deck (author, 2026-12-24)
+    H = FR.Ground(gy); over = lambda p: joins.meet(p, H(p) + COVER_LIFT, J)
+    decks = shapely.union_all([Polygon(r) for r in TC.placed('covered_2913')]); r_grass, r_draft = r_grass.difference(decks), r_draft.difference(decks)
     # open underneath (the pergola f237, the Swiss Chalet's deck f322): turf right across, 2026-12-22
     opened = shapely.union_all([q for q in shapely.get_parts(r_bld) if q.intersects(shapely.points([(7635521, 689613), (7635128, 690097)])).any()])
     r_grass, r_bld = r_grass.union(opened), r_bld.difference(opened)

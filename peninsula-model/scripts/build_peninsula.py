@@ -24,12 +24,14 @@ def site():
     import layout as K
     o = np.array([7630000., 690000.]); land = G.LAND.intersection(shapely.box(4000, 1500, 6500, 2650)); land = max(shapely.get_parts(land), key=lambda g: g.area)
     X, N = np.meshgrid(np.arange(4500, 5800, 26.), np.arange(1900, 2650, 26.)); q = np.c_[X.ravel(), N.ravel()]; q = q[shapely.contains_xy(land.buffer(-5), q[:, 0], q[:, 1])]
-    e = shapely.get_coordinates(shapely.segmentize(land.exterior, 20.)); e = e[:-1]; q = np.vstack([q, e]); h = G.height(q[:, 0], q[:, 1])
-    F = G.footprints()
+    e = shapely.get_coordinates(shapely.segmentize(land.exterior, 20.)); e = e[:-1]; q = np.vstack([q, e]); q = q[shapely.contains_xy(land.buffer(.5), q[:, 0], q[:, 1])]; h = G.height(q[:, 0], q[:, 1])
+    F = G.footprints(); near = [(np.stack(np.meshgrid(np.arange(-14, np.hypot(b[0] - a[0], b[1] - a[1]) + 15, 9.), np.arange(-12, r + 5, 9.)), -1).reshape(-1, 2), np.array(a), (np.array(b) - a) / np.hypot(b[0] - a[0], b[1] - a[1])) for (a, b), _, r in K.JOINS]
+    x = np.vstack([a + c[:, :1] * t + c[:, 1:] * (-t[1], t[0]) for c, a, t in near]); x = x[shapely.contains_xy(land.buffer(-4), x[:, 0], x[:, 1])]; q = np.vstack([q, x]); h = np.r_[h, G.height(x[:, 0], x[:, 1])]      # closer spots where the ground comes to a deck
     ring = lambda r: [[round(float(x), 2), round(float(y), 2)] for x, y in np.array(r.coords)[:, :2] + o]      # noqa: E731
     walks = [w for w in shapely.get_parts(K.gravel().intersection(G.LAND)) if w.geom_type == 'Polygon' and w.area > 60]
     return {'spot_surfaces_2913': [{'ring': ring(land.exterior), 'spots': [[round(a + o[0], 2), round(b + o[1], 2), round(float(z), 2)] for (a, b), z in zip(q, h)], 'pins': [], 'feather_ft': 14}],
-            'grade_order': 1, 'land_polygons_2913': [ring(land.exterior)], 'open_below_2913': [ring(q.buffer(1.0).exterior) for k in ('360', '358', '355', '363') if k in F for q in shapely.get_parts(F[k]) if q.geom_type == 'Polygon'],      # ramps, seats and stands over the lawn
+            'grade_order': 1, 'land_polygons_2913': [ring(land.exterior)], 'open_below_2913': [ring(q.buffer(1.0).exterior) for k in ('360', '358', '355', '363', '362', '364') if k in F for q in shapely.get_parts(F[k]) if q.geom_type == 'Polygon'],      # ramps, seats and stands over the lawn
+            'joins_2913': [{'edge': [[a + o[0], b + o[1]] for a, b in l], 'level_ft': y, 'reach_ft': 16.} for l, y, r in K.JOINS], 'covered_2913': [[[a + o[0], b + o[1]] for a, b in p] for p in K.UNDER],
             'draft_walks_2913': [[ring(w.exterior), *[ring(i) for i in w.interiors]] for w in walks]}
 
 

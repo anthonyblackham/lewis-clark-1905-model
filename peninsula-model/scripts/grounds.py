@@ -8,7 +8,7 @@ NORTH = [(5694, 2732), (5712, 2830), (5718, 2924), (5740, 3040), (5760, 3180), (
 WEST = [(4542, 2504), (4566, 2468), (4574, 2420), (4578, 2372), (4568, 2300), (4574, 2240), (4579, 2216), (4590, 2170), (4612, 2150), (4622, 2100), (4650, 2020), (4717, 1958), (4790, 1932), (4862, 1922), (4942, 1950), (5007, 1978), (5060, 1986), (5100, 2000), (5150, 2025), (5200, 2048)]      # Sanborn, then the slide at lake level
 EAST = K.SHORE[K.SHORE.index((5248, 2067)):-2] + [(5558, 2476), (5615, 2575), (5650, 2640)]
 def smooth(p): r = np.array(p, float); [r := np.vstack([r[:1], np.stack([.75 * r[:-1] + .25 * r[1:], .25 * r[:-1] + .75 * r[1:]], 1).reshape(-1, 2), r[-1:]]) for _ in range(2)]; return [tuple(v) for v in r]      # noqa: E302,E702
-LAND = Polygon(smooth(WEST) + smooth(EAST) + smooth(NORTH)).buffer(0); EDGE = LAND.exterior
+LAND = unary_union([Polygon(smooth(WEST) + smooth(EAST) + smooth(NORTH)).buffer(0)] + [Polygon(p).buffer(-5).buffer(5) for p in K.SHOREFILL]).buffer(3).buffer(-3); EDGE = LAND.exterior
 ax = lambda a, b: (lambda d: d / np.linalg.norm(d))(np.subtract(b, a))      # noqa: E731
 
 SF = LineString([(4573, 2481), (4581, 2448), (4590, 2410), (4586, 2361), (4583, 2348), (4574, 2316), (4566, 2286)]); SB = LineString([(4622, 2499), (4632, 2473), (4646, 2417), (4645, 2397), (4644, 2360), (4637, 2336), (4624, 2297)]); SEATS = Polygon(list(SF.coords) + list(SB.coords)[::-1]).buffer(3)
@@ -19,7 +19,8 @@ def height(e, n):
     e, n = np.atleast_1d(np.asarray(e, float)), np.atleast_1d(np.asarray(n, float)); p = shapely.points(e, n); d = shapely.distance(p, EDGE) * np.where(shapely.contains(LAND.buffer(.01), p), 1, -1)
     h = np.minimum(grade.surface(e + 7630000, n + 690000), LAKE + .15 + d * .42); s = shapely.contains(SEATS, p)      # the bank is cut to a slope under the raised seats
     if s.any(): a, b = shapely.distance(p[s], SF), shapely.distance(p[s], SB); h[s] = np.minimum(h[s], 18.7 + 6.3 * a / (a + b + 1e-6))
-    return h
+    import sys; sys.path.append(str(LC / 'scripts')); import joins      # noqa: E401,E702
+    return joins.meet(np.c_[e, n], h, K.JOINS, -1.)      # the fair's cover lies 1 ft over this ground
 Y = lambda e, n: float(height(e, n)[0])      # noqa: E731,E305
 
 
@@ -86,9 +87,10 @@ def grandstand():
     slope(m, 'canvas', [(-1.5, 13, 1.5), (s + 1.5, 13, 1.5), (s + 1.5, 17, -25), (-1.5, 17, -25)], .2); slope(m, 'shake', [(s + 1.5, 13, -51.5), (-1.5, 13, -51.5), (-1.5, 17, -25), (s + 1.5, 17, -25)], .2); return m
 
 
-def landing(m, ring, y, wallh=0.):
+def landing(m, ring, y, shore=0):
     P = [(e - E0, n - N0) for e, n in ring]; pts = [(x, y, -z) for x, z in P]; m.poly('plank', pts, two_sided=True); m.poly('timber', [(x, y - .8, z) for x, _, z in pts], two_sided=True); g = Polygon(P)
-    for (a, _, b), (c, _, d) in zip(pts, pts[1:] + pts[:1]): m.poly('timber', [(a, y + .5, b), (c, y + .5, d), (c, y - 1.4, d), (a, y - 1.4, b)], two_sided=True)
+    for i, ((a, _, b), (c, _, d)) in enumerate(zip(pts, pts[1:] + pts[:1])):
+        if i != shore: m.poly('timber', [(a, y + .5, b), (c, y + .5, d), (c, y - 1.4, d), (a, y - 1.4, b)], two_sided=True)
     for x in np.arange(g.bounds[0] + 3, g.bounds[2], 9):
         for z in np.arange(g.bounds[1] + 3, g.bounds[3], 9):
             if g.contains(Point(x, z)): m.cyl('timber', (x, 14, -z), (x, y - .8, -z), .4, seg=6, cap=None)
@@ -103,9 +105,11 @@ def build(m):
     F = footprints()
     lakeside_seats(m); a, b = (4694.8, 2410.9), (4667.4, 2463.8); place(m, hatchery(), b, ax(b, a), Y(4694, 2444) + .1)
     a, b = (4781., 2079.7), (4802.9, 2033.9); place(m, grandstand(), a, ax(a, b), Y(4815, 2068))
-    lands = [[(x, y) for x, y in np.array(F[k].geoms[0].exterior.coords if hasattr(F[k], 'geoms') else F[k].exterior.coords)[:-1, :2]] for k in ('364', '362')]; landing(m, lands[0], 19.4); landing(m, [(5564, 2482), (5593, 2430), (5668, 2470), (5640, 2522)], 20.)
-    q = np.array([(5557, 2497), (5633, 2537), (5640, 2522), (5564, 2482)], float)
+    landing(m, K.SMALL, 19.4); landing(m, K.UNDER[1], 20., 3)
+    q = np.array(K.STAIR, float)
     for i in range(6): t0, t1 = i / 6, (i + 1) / 6; y = 25.6 - i * .95; P = [q[0] + (q[3] - q[0]) * t0, q[1] + (q[2] - q[1]) * t0, q[1] + (q[2] - q[1]) * t1, q[0] + (q[3] - q[0]) * t1]; m.poly('plank', [(p[0] - E0, y, -(p[1] - N0)) for p in P], two_sided=True); m.poly('timber', [(p[0] - E0, h, -(p[1] - N0)) for p, h in ((P[3], y), (P[2], y), (P[2], y - 1), (P[3], y - 1))], two_sided=True)
+    for i, j in ((0, 3), (1, 2)):      # the steps' closed sides
+        a, b = q[i], q[j]; m.poly('timber', [(a[0] - E0, 25.6, -(a[1] - N0)), (b[0] - E0, 20., -(b[1] - N0)), (b[0] - E0, 17., -(b[1] - N0)), (a[0] - E0, 17., -(a[1] - N0))], two_sided=True)
     m.box('white', 5312 - E0, 5317 - E0, 19.4, 26.6, -(2282 - N0), -(2277 - N0)); m.box('canvas', 5310.6 - E0, 5318.4 - E0, 26.6, 27., -(2283.4 - N0), -(2275.6 - N0)); m.box('dark', 5317 - E0, 5317.1 - E0, 22., 25., -(2281.4 - N0), -(2278 - N0))      # the landing's ticket booth (JWpic-000170)
     import totems; totems.build(m, Y)
     for i, (e, n, h, r) in enumerate(TREES): big_tree(m, e - E0, Y(e, n) - .2, -(n - N0), h, r, i + 1)

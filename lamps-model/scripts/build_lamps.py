@@ -21,12 +21,12 @@ def off_road(e, n, clear=12.):
     if _road is None:
         sys.path.append(str(LC / 'lakefront-model/scripts')); import hillside, frame      # noqa: E401
         _road = hillside.road_line(), hillside.ROAD_W / 2, frame
-    if n > 692300:      # G3, by the Fisheries Building: in the peninsula's drive, so to its outer edge
+    if n > 692300:      # G3, by the Fisheries Building: in the peninsula's drive, so to its nearer edge
         import importlib.util
         q = importlib.util.spec_from_file_location('pen_layout', LC / 'peninsula-model/scripts/layout.py'); K = importlib.util.module_from_spec(q); q.loader.exec_module(K)
         p = Point(e - 7630000, n - 690000); d = K.drive()
         if not d.contains(p): return e, n
-        edge = LineString(K._smooth(K.DRIVE)); b = edge.interpolate(edge.project(p)); k = 1 + 3. / max(p.distance(b), .1); return 7630000 + p.x + (b.x - p.x) * k, 690000 + p.y + (b.y - p.y) * k
+        edge = d.exterior; b = edge.interpolate(edge.project(p)); k = 1 + 3. / max(p.distance(b), .1); return 7630000 + p.x + (b.x - p.x) * k, 690000 + p.y + (b.y - p.y) * k
     P, h, F = _road; x, z = F.to_local(e, n); l = LineString(P)
     if l.distance(Point(x, z)) > h + 2: return e, n
     k = int(np.argmin(np.hypot(P[:, 0] - x, P[:, 1] - z))); t = P[min(k + 2, len(P) - 1)] - P[max(k - 2, 0)]; v = np.array([-t[1], t[0]]) / np.hypot(*t); v = v if v[1] > 0 else -v

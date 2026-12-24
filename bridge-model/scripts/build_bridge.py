@@ -135,7 +135,8 @@ def awning(m, u, v, l, w, hi=9.2, lo=7.4):
 
 
 def build(m, ends=True):
-    DK = [(END_N, VE + 1), (END_S, VE + 1), (END_S, VW - 1), (-1622, VW - 1), (-1684, 15.5), (-1697, -28)]; flat(m, 'plank', DK, DECK); m.poly('timber', [(u, 28.7, v) for u, v in ((U0, VE + 1), (END_S, VE + 1), (END_S, VW - 1), (U0, VW - 1))])
+    DK = [(END_N, VE + 1), (END_S, VE + 1), (END_S, VW - 1), (-1622, VW - 1), (-1684, 15.5)]      # straight across from post to post, flush with the plaza
+    flat(m, 'plank', DK, DECK); m.poly('timber', [(u, 28.7, v) for u, v in ((U0, VE + 1), (END_S, VE + 1), (END_S, VW - 1), (U0, VW - 1))])
     for u in np.arange(-1500., END_S, 74.56): m.box('plank2', u, u + 1.1, DECK, DECK + .03, VE + 1.7, VW - 1.7)
     for v, s in ((VW, 1), (VE, -1)): arcade(m, v, s)
     for k in range(NB + 1):                                          # piers run right across, planked above the springing
