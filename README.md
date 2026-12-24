@@ -1,5 +1,7 @@
 # The 1905 Lewis and Clark Exposition, in 3D
 
+**[Open the model in your browser](https://anthonyblackham.com/lewis-clark-1905-model/)**: turn it, tap a building, switch on the night lights. About 18 MB to load; works on a phone.
+
 [![The 1905 photograph: an airship over Guild's Lake, the Government Building across the water](render/jwpic-000168.jpg)](https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cbce37449-ee8f-4249-bb9b-a6fc6e16def7)
 
 ![The model by day: an airship over Guild's Lake, the Government Building across the water](render/fair_1905_day.jpg)
@@ -21,7 +23,7 @@ In the notes, "author" means Anthony Blackham, who traced the maps, tagged the p
 python scripts/build_all.py
 ```
 
-About five minutes on a 16-thread desktop. The web viewer lands in `dist/viewer`, and the fair viewer (the model alone, with a list of buildings from `data/fair_list.csv`) in `dist/fair`; serve either folder with any web server. `--only NAME` rebuilds one model, `--from 2` starts at the ground.
+About five minutes on a 16-thread desktop. The web viewer lands in `dist/viewer`, and the fair viewer (the model alone, with a list of buildings from `data/fair_list.csv`) in `dist/fair`; serve either folder with any web server. `python scripts/build_page.py` turns `dist/fair` into the public page (`dist/page`, kept on the `gh-pages` branch). `--only NAME` rebuilds one model, `--from 2` starts at the ground.
 Needs Python 3 (built with 3.14) with numpy, scipy, opencv-python, shapely, pyogrio, Pillow and matplotlib.
 
 | Step | What | Why in this order |
