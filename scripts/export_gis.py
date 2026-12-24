@@ -3,8 +3,8 @@ r"""The fair as map data: gis/lewis_clark_fair_1905.gpkg, then its map gis/fair-
     python scripts/export_gis.py          (the last step of build_all.py)
 
 Reads qgis/*.gpkg, layers/, data/, trees-model/data/ and the finished placements; never writes to them. Layers and fields: gis/README.md.
-Two inputs are copies from the Guild's Lake Archive (2026-12-24): layers/lake_1905.gpkg (its historic_hydrography.gpkg, the 1905 lake) and
-layers/archive_pages.json (which buildings have a page there).
+The lake is the one the 3D model draws (fair_rest.drawn_lake), stopped at the dam on the outlet slough. layers/archive_pages.json is a copy
+from the Guild's Lake Archive (2026-12-24): which buildings have a page there.
 Left out on purpose: estimated building heights, the model's assumed park trees, four placeholder lamps.
 """
 import csv
@@ -18,7 +18,7 @@ import numpy as np
 from pyogrio import set_gdal_config_options
 from pyogrio.raw import read, write
 from shapely import from_wkb, make_valid, to_wkb
-from shapely.geometry import MultiPolygon, Point, Polygon
+from shapely.geometry import MultiPolygon, Point, Polygon, box
 from shapely.ops import unary_union
 
 M = Path(__file__).resolve().parents[1]
@@ -133,11 +133,20 @@ def cite(s):
     return s.replace("the user's", "the author's").replace("the user", "the author")
 
 
+# The river landing's parcel, traced from Huber & Maxwell's August 1902 survey: its side lines, the railroad's edge and the river bank
+LANDING = [(7635810, 694440), (7636130, 694875), (7636220, 694798), (7636262, 694771), (7636287, 694743), (7636317, 694718), (7636367, 694683), (7636420, 694645),
+           (7636470, 694609), (7636497, 694599), (7636519, 694584), (7636262, 694095), (7636200, 694147), (7636100, 694229), (7636000, 694310), (7635900, 694380)]
+DAM_N = 695307          # the dam across the outlet slough on the same survey (at E 7632488); the fair's lake stopped there
+
+
 def grounds(built):
     q = next(q for q, r in layer(M / "layers" / "base.gpkg", "grounds") if r["kind"] == "fence")
-    dump("fair_boundary", [{"name": "Lewis and Clark Exposition grounds", "area_sqft": round(q.area), "date": "1905-06", "method": "traced",
-                            "source": SAN + ", with the lake side from photographs", "note": "Everything inside the fence, water included: 391 acres. The town side and St. Helens Road are on the Sanborn; the line through the lake and round its north side is the author's."}],
-         [multi(q)], ["name", "area_sqft", "date", "method", "source", "note"])
+    dump("fair_boundary", [{"name": "Lewis and Clark Exposition grounds", "kind": "fenced grounds", "confidence": "high", "area_sqft": round(q.area), "date": "1905-06", "method": "traced",
+                            "source": SAN + ", with the lake side from photographs", "note": "Everything inside the fence, water included: 391 acres. The town side and St. Helens Road are on the Sanborn; the line through the lake and round its north side is the author's."},
+                           {"name": "Exposition Boat Landing (river landing)", "kind": "river landing", "confidence": "probable", "area_sqft": round(Polygon(LANDING).area), "date": "1905", "method": "traced",
+                            "source": "Huber & Maxwell survey, August 1902 (parcel lines); Olmsted's preliminary plan, April 1903 (steamboat wharf on this parcel); Official Ground Plan, 1905 (no. 104, Exposition Boat Landing)",
+                            "note": "The parcel between the railroad and the river where visitors came by steamer. An inference: no lease or fence line for it has been found, and the landing itself isn't placed. In 1922 it was part of a tract owned by the Reed Institute, which also owned the peninsula."}],
+         [multi(q), multi(Polygon(LANDING))], ["name", "kind", "area_sqft", "date", "method", "confidence", "source", "note"])
     F = []
     for q, r in layer(M / "qgis" / "fence_draft.gpkg", "fence_segments"):
         s, k = txt(r["source"]), txt(r["kind"])
@@ -148,15 +157,20 @@ def grounds(built):
                       "source": (SAN + (", sheet 2" if "sheet 2" in s else ", sheet 1")) if s.startswith("Sanborn") else "Author's line, from photographs (UO PH037 b228 00955)" if off and "board" in s else "Author's line, from photographs (Multnomah County Library JWpic-000171)" if off else "Building outline on the boundary",
                       "note": re.sub(r" \(Sanborn.*", "", txt(r["gate"])) if k == "gate" else ""}))
     dump("fence", [r for _, r in F], [q for q, _ in F], ["kind", "material", "height_ft", "over_water", "length_ft", "date", "method", "confidence", "source", "note"], "LineString")
-    q, r = q_lake, _ = next(t for t in layer(M / "layers" / "lake_1905.gpkg", "lakes") if t[1]["name"] == "Guild's Lake" and t[1]["date"] == "1905")
-    dump("lake", [{**{k: cite(r[k]) for k in ("name", "date", "method", "source", "source_id", "note")}, "level_ft_city": num(r["level_ft_city"]), "area_sqft": round(q.area)}], [multi(q)],
-         ["name", "level_ft_city", "area_sqft", "date", "method", "source", "source_id", "note"])
 
-    # walks and grass as the finished 3D model draws them: its own scripts, read only
+    # lake, walks and grass as the finished 3D model draws them: its own scripts, read only
     sys.path[:0] = [str(M / d) for d in ("scripts", "building-kit", "lakefront-model/scripts")]
     import build_ground_cover as GC
     import build_walks as BW
     import fair_rest as FR
+    q = FR.drawn_lake()
+    q_lake = max(getattr(q.intersection(box(0, 0, 9e6, DAM_N)), "geoms", [q.intersection(box(0, 0, 9e6, DAM_N))]), key=lambda g: g.area)
+    dump("lake", [{"name": "Guild's Lake", "date": "1905", "method": "derived", "level_ft_city": FR.FAIR_WATER, "area_sqft": round(q_lake.area),
+                   "source": "Huber & Maxwell survey, August 1902 (ground and lake bed), filled to the lake level printed on the 1905 Sanborn (18 ft), less the ground built up for the fair",
+                   "source_id": "map-job02399-plan09-huber-maxwell-survey-blu",
+                   "note": "The shoreline follows the Sanborn along the bandstand plaza and the shore walk. The level is uncertain: Olmsted planned 12 ft, and the Oregon Daily Journal's 'eight feet of water' (8 Mar 1907, p. 5) works out to about 13. "
+                           "West of the fence the water stops where the survey does. The Esplanade, the Trail and the American Inn stood on piles over it."}], [multi(q_lake)],
+         ["name", "level_ft_city", "area_sqft", "date", "method", "source", "source_id", "note"])
     P = []
     for n, k, w, q, mat, src in BW.lines():
         n = n.replace("Louis and Clark", "Lewis and Clark")

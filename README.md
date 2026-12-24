@@ -78,7 +78,7 @@ Close the project before committing, so the last edits are inside the `.gpkg` fi
 | `layers/base.gpkg` | Portland base map, fair rows only: Sanborn footprints with heights and dates, the fence line |
 | `qgis/expo-model.gpkg` | the fair's Sanborn and ground plan layers and the 1902 lakebed outline; the topography project keeps the contour tracings |
 | `layers/c1902_05_navd88.tif`, `qgis/terrain/combined_dem.tif`, `p6_trial_dem.tif` | the 1902-05 ground, from period surveys |
-| `layers/lake_1905.gpkg`, `archive_pages.json` | Guild's Lake Archive: the lake at fair level, and which buildings have a page there |
+| `layers/archive_pages.json` | Guild's Lake Archive: which buildings have a page there |
 | `layers/river_1905.gpkg` | Portland base map: the Willamette in 1902-05, from the 1885 chart round Swan Island, today's banks beyond |
 | `qgis/terrain/viewer_footprint_dem.tif` | today's ground: DOGAMI lidar, 2019 OLC Metro 3DEP |
 | `layers/photos/jwpic-000146.jpg` | Totem poles, Multnomah County Library JWpic-000146 (public domain in the catalog): the texture of the carved poles |

@@ -17,9 +17,9 @@ those come from period plans, the 1902 survey and photographs, and are less exac
 | `fair_buildings` | 139 | exhibit palaces, state buildings, Government peninsula, the Trail, services, booths, landings, and a few businesses outside the fence that the map draws (their `note` says so) | Sanborn, June 1905 |
 | `walkways` | 3 | the Bridge of Nations, the Trail's deck, the Lake Shore Esplanade | Sanborn |
 | `city_buildings` | 30 | houses and Chapman School on the same map, not part of the fair | Sanborn |
-| `fair_boundary` | 1 | everything inside the fence, water included (391 acres) | Sanborn; photographs on the lake side |
+| `fair_boundary` | 2 | `fenced grounds`: everything inside the fence, water included (391 acres). `river landing`: the 6.4-acre parcel across the railroad where the steamers landed, marked `probable` | Sanborn; photographs on the lake side. Landing: the 1902 survey, the 1903 and 1905 plans |
 | `fence` | 66 | the same line in pieces: board, wire, gates, and building walls that served as the fence | as above |
-| `lake` | 1 | Guild's Lake at fair level, 306 acres (the 1905 row of the Guild's Lake Archive's [historic_hydrography.gpkg](https://github.com/anthonyblackham/guilds-lake-archive/tree/main/gis)) | derived from the 1902 survey |
+| `lake` | 1 | Guild's Lake at fair level, 364 acres, 267 of them inside the fence; the same water the 3D model draws | derived from the 1902 survey and the Sanborn |
 | `paths` | 74 | centre lines of walks, roads and stairways, named where the plan names them | Schiffers plat, Ground Plan; photographs by the Grand Stairway |
 | `walk_surfaces` | 16 | the same walks as areas, with the open courts between the palaces | as above |
 | `lawns_gardens` | 168 | lawns, open grass, the Sunken Gardens, pool, bandstand | Schiffers plat, Ground Plan; `open grass` is assumed |
@@ -79,7 +79,13 @@ Buildings of the wider city are in [portland-sanborn-1901](https://github.com/an
   about 5-15 ft, the far ones 20-40 ft.
 - **Lamps fixed to buildings** aren't included.
 - **Walks and lawns** are the 3D model's finished ones, so the two agree. Doorways, steps and the modelled plaza at the lake leave small
-  gaps between them. A strip along the shore is blank too: the model draws the water a little wider than the `lake` layer's 13 ft line.
+  gaps between them.
+- **The lake** is the 1902 ground filled to 18 ft, the level printed on the Sanborn, less the ground built up for the fair, and stopped at
+  the dam on the outlet slough. The level is uncertain: Olmsted planned 12 ft, and a 1907 newspaper's "eight feet of water" works out to
+  about 13. The Esplanade, the Trail and the American Inn stood on piles, so `walkways` and buildings overlap the water there. West of
+  the fence the water stops where the survey does.
+- **The river landing** is an inference. Olmsted's 1903 plan puts a steamboat wharf on this parcel and the 1905 ground plan prints an
+  "Exposition Boat Landing" by it, but no lease or fence line for it has been found, and the landing itself isn't placed.
 
 ## Rebuilding
 `python scripts/export_gis.py` regenerates the file and its map from the model's working layers; `build_all.py` runs it last.

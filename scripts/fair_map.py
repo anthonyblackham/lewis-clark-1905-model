@@ -7,6 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch, PathPatch
 from matplotlib.path import Path as MP
+from pyogrio import list_layers
 from pyogrio.raw import read
 from shapely import from_wkb
 
@@ -36,12 +37,17 @@ def group(r):
 
 plt.rcParams["font.family"] = "Georgia"
 B = R / "gis" / "lewis_clark_fair_1905.gpkg"
-fig, ax = plt.subplots(figsize=(14, 13.2)); fig.patch.set_facecolor("#f6f1e4"); ax.set_facecolor("#ece5d2")
+fig, ax = plt.subplots(figsize=(14, 17.4)); fig.patch.set_facecolor("#f6f1e4"); ax.set_facecolor("#ece5d2")
 for q, _ in layer(B, "lake"): draw(ax, q, fc="#bcd5df", ec="#86a9b8", lw=.8, zorder=1)
 GC = {"lawn": "#a9c983", "open grass": "#d5dfbb", "sunken garden": "#8fb06c", "pool": "#bcd5df"}
 for q, r in layer(B, "lawns_gardens"): draw(ax, q, fc=GC.get(r["kind"], "#d9d2bd"), ec="none", zorder=1.5)
 for q, r in layer(B, "walk_surfaces"): draw(ax, q, fc="#dcc391", ec="none", zorder=1.6)
-F0 = from_wkb(read(str(B), layer="fair_boundary")[2])[0]
+F0, LAND = [q for q, _ in layer(B, "fair_boundary")]                 # the fenced grounds, the river landing
+for q, _ in layer(R / "layers" / "river_1905.gpkg", list_layers(str(R / "layers" / "river_1905.gpkg"))[0][0]): draw(ax, q, fc="#bcd5df", ec="#86a9b8", lw=.8, zorder=.9)
+draw(ax, LAND, fc="#f3e3b8", ec="#6b3f2a", lw=1.3, ls=(0, (1, 2)), zorder=3.4)
+ax.text(7636875, 694560, "Willamette River", ha="center", va="center", fontsize=11, style="italic", color="#4f7d90", rotation=-41, zorder=5)
+ax.text(7636350, 692150, "Guild's Lake", ha="center", va="center", fontsize=17, style="italic", color="#4f7d90", zorder=1.2)
+c = LAND.centroid; ax.text(c.x, c.y, "River landing\n(approximate)", ha="center", va="center", fontsize=9.5, color="#4a3a2a", zorder=5)
 for q, r in layer(B, "paths"):                                 # inside the fence the surfaces show them
     for g in getattr(q.difference(F0), "geoms", [q.difference(F0)]):
         if not g.is_empty: ax.plot(*g.xy, color="#cdb98c", lw=2.6, zorder=1.4, solid_capstyle="round")
@@ -58,7 +64,7 @@ for q, r in F: draw(ax, q, fc=G[group(r)][1], ec="#2b2620", lw=.45, zorder=4)
 for q, r in F:
     if r["plan_no"] and r["area_sqft"] > 3200 and r["building_id"] not in ("f342", "f348", "f370"):
         c = q.representative_point(); ax.text(c.x, c.y, r["plan_no"], ha="center", va="center", fontsize=6.5 if r["area_sqft"] < 9000 else 10, color="white", fontweight="bold", zorder=5)
-ax.set_xlim(7633750, 7638550); ax.set_ylim(688900, 693550); ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
+ax.set_xlim(7633750, 7638550); ax.set_ylim(688900, 694980); ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
 for s in ax.spines.values(): s.set_color("#b9ae93")
 ax.legend(handles=[Patch(fc=c, ec="#2b2620", lw=.5, label=n) for n, c in G] + [Patch(fc="none", ec="#8a8577", label="City buildings nearby"), Patch(fc="#a9c983", label="Lawns and gardens"), Patch(fc="#d5dfbb", label="Open grass (assumed)"), Patch(fc="#dcc391", label="Walks and roads"),
           Line2D([], [], color="#6b3f2a", lw=1.5, label="Fence (dashed: wire)"), Line2D([], [], marker="o", ls="", ms=5, color="#4f7a3a", label="Trees"),
