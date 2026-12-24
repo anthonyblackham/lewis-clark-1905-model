@@ -17,3 +17,6 @@ Totem pole sources (NPS, Sitka NHP): https://www.nps.gov/sitk/learn/historycultu
 
 ## Court re-laid, 2026-12-23 (scripts/solve_court.py)
 The first layout read the court mostly off slide 49-3, which looks along the ground at 4 degrees: sideways good, distance 60-110 ft too long. JWpic-000170, held by the bridge's arches, fixes it: the court's lawns and walks, the drive along the Government Building to its east wing (slide, +-20 ft; it was missing), the shore row of eight trees and the large tree by the plaza (it stood twice). The court's lawn edges match JWpic-000170 to a few px in the overlay. West of the plaza the changes are 0-40 ft, slide only. Three trees by the west wing and peristyle were pulled clear of the walls.
+
+## Drive narrowed, 2026-12-24
+The drive in front of the Government Building was drawn from the wall outward, about 100 ft deep. The slide shows a dark grass strip along the wall and the peristyle, then the gravel. The slide's camera puts the building's base 2-5 pixels too far off and the court walks under 1, so readings between them are corrected in proportion. Gravel is now 40-75 ft deep, good to about 15 ft. The court walks (18-20 ft) and the plaza agree with JWpic-000170 and are unchanged.
