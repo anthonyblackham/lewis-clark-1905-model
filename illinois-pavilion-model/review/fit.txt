@@ -1,0 +1,9 @@
+cost 85.2 {'PL': (38.93, 0.62), 'PQ': (-57.32, 0.77), 'PF': (1.39, 0.35), 'PA': (-0.42, 0.43), 'AY': (9.66, 0.13), 'CY': (12.56, 0.12), 'CO': (1.84, 0.08), 'AH': (0.76, 0.08), 'FY': (-0.64, 0.2), 'RY': (17.88, 0.28), 'PD': (29.73, 2.69), 'RH': (1.94, 0.58), 'SV': (8.87, 0.18), 'SF': (2.62, 0.52), 'SB': (-2.45, 0.34)}
+== IL16 rms 2.5px@1600 fov 37.59 cam [np.float64(-62.7), np.float64(5.0), np.float64(-48.5)] shift [-0.011, 0.031]
+   ar SW -5,-2
+== J113 rms 3.4px@1600 fov 35.39 cam [np.float64(94.7), np.float64(-6.9), np.float64(-67.4)] shift [0.0314, 0.1945]
+   side1 T 3,5; side1 B 5,-0; chE corner 1,6; chE far -8,0; gate post -1,9
+== U2820 rms 7.0px@1600 fov 22.37 cam [np.float64(-159.5), np.float64(1.4), np.float64(-56.4)] shift [-0.222, -0.0286]
+   c NW 8,0; c2 10,0; c3 8,0; cS1 -5,0; co NW 6,1; co SW -1,-6; base SW -11,2; base c2 -5,5; eave NW -9,1; S1 -6,4; S1 g -5,3; ch S -2,6; ch N -1,5; gate post -2,-8; Idaho ridge 11,-1; ch ell -3,-12
+== SS51 rms 7.4px@1600 fov 24.47 cam [np.float64(-87.3), np.float64(0.5), np.float64(-40.9)] shift [-0.0291, 0.0368]
+   eave SW -3,-4; eave NW -3,-8; S1 b 1,5; S1 g 11,4; chS -5,2; A5a 4,6; A5b 6,-8; base -22,-3; cN1 6,0

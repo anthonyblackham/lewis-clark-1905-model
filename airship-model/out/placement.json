@@ -1,0 +1,18 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635045.5,
+ "origin_n": 690262.2,
+ "origin_note": "GLB origin = the shed's SW corner on the Sanborn, y 0 = the city datum's zero",
+ "rotation_ccw_deg": 6.9,
+ "glb_axes": "GLB +X = u (bearing 83.1), +Y up, +Z = v (south). Metres.",
+ "grade_ft": 0.0,
+ "balloon": {
+  "at_2913": [
+   7634932.65,
+   690237.46
+  ],
+  "basket_ft": 29.700000000000003,
+  "winch_ft": 28.5
+ },
+ "plan_source": "Sanborn June 1905 sheet 2 (Air-Ships Ho., Off., entrance and stairs)"
+}

@@ -1,0 +1,105 @@
+{
+ "_note": "px in the 1600 x 1266 viewer copy of UO PH037 00865 (read on the full scan); uv = plan (u north, v east) as expressions of plan.W/plan.D; h = EH (wall top, under the eave), RH (ridge) or 0 (the foot)",
+ "tag": [
+  7636872,
+  689448
+ ],
+ "points": [
+  {
+   "name": "north-west corner, wall top",
+   "uv": [
+    "W",
+    "0"
+   ],
+   "h": "EH",
+   "px": [
+    477.2,
+    603.0
+   ]
+  },
+  {
+   "name": "north-west corner, foot",
+   "uv": [
+    "W",
+    "0"
+   ],
+   "h": "0",
+   "px": [
+    477.2,
+    660.9
+   ]
+  },
+  {
+   "name": "south-west corner, wall top",
+   "uv": [
+    "0",
+    "0"
+   ],
+   "h": "EH",
+   "px": [
+    841.3,
+    603.0
+   ]
+  },
+  {
+   "name": "south-west corner, foot",
+   "uv": [
+    "0",
+    "0"
+   ],
+   "h": "0",
+   "px": [
+    841.3,
+    660.9
+   ]
+  },
+  {
+   "name": "south-east corner, wall top",
+   "uv": [
+    "0",
+    "D"
+   ],
+   "h": "EH",
+   "px": [
+    868.6,
+    604.4
+   ]
+  },
+  {
+   "name": "south-east corner, foot",
+   "uv": [
+    "0",
+    "D"
+   ],
+   "h": "0",
+   "px": [
+    868.6,
+    660.3
+   ]
+  },
+  {
+   "name": "ridge, north end",
+   "uv": [
+    "W - D / 2",
+    "D / 2"
+   ],
+   "h": "RH",
+   "px": [
+    504.5,
+    575.8
+   ]
+  },
+  {
+   "name": "ridge, south end",
+   "uv": [
+    "D / 2",
+    "D / 2"
+   ],
+   "h": "RH",
+   "px": [
+    834.2,
+    576.6
+   ]
+  }
+ ]
+}

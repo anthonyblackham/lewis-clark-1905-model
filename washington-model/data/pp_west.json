@@ -1,0 +1,39 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in the plan.py frame (x west along the north front, z north, y up from grade)",
+ "BB381": {"points": [
+  {"name": "E pavilion corner, under cornice", "px": [198, 350], "ft": ["-86.1", "WC", "67.25"]},
+  {"name": "W pavilion corner, under cornice", "px": [1000, 313], "ft": ["86.1", "WC", "67.25"]},
+  {"name": "E pavilion pediment apex", "px": [255, 296], "ft": ["-70.25", "PA", "67.25"]},
+  {"name": "W pavilion pediment apex", "px": [898, 250], "ft": ["70.25", "PA", "67.25"]},
+  {"name": "column 1 base", "px": [365, 494], "ft": ["-46.35", "FL", "65.4"]},
+  {"name": "column 1 capital top", "px": [365, 360], "ft": ["-46.35", "FL+CAP", "65.4"]},
+  {"name": "column 9 base", "px": [730, 494], "ft": ["36.05", "FL", "65.4"]},
+  {"name": "column 10 capital top", "px": [778, 352], "ft": ["46.35", "FL+CAP", "65.4"]},
+  {"name": "W wing N corner, under cornice", "px": [1110, 318], "ft": ["97.6", "WC", "44.5"]},
+  {"name": "W wing S corner, under cornice", "px": [1345, 345], "ft": ["97.6", "WC", "-44.5"]},
+  {"name": "W wing N pediment apex", "px": [1160, 262], "ft": ["97.6", "PA", "29.15"]},
+  {"name": "attic top, E end", "px": [335, 270], "ft": ["-54.4", "AT", "67.25"]},
+  {"name": "attic top, W end", "px": [805, 258], "ft": ["54.4", "AT", "67.25"]}
+ ]},
+ "JW119": {"points": [
+  {"name": "E wing S corner, under cornice", "px": [652, 522], "ft": ["-97.6", "WC", "-44.5"]},
+  {"name": "E wing N corner, under cornice", "px": [1153, 515], "ft": ["-97.6", "WC", "44.5"]},
+  {"name": "E wing S corner, wall base", "px": [652, 722], "ft": ["-97.6", "PB", "-44.5"]},
+  {"name": "E wing S pediment apex", "px": [755, 467], "ft": ["-97.6", "PA", "-29.15"]},
+  {"name": "E wing N pediment apex", "px": [1080, 463], "ft": ["-97.6", "PA", "29.15"]},
+  {"name": "end column S base", "px": [892, 700], "ft": ["-96.1", "FL", "-5.0"]},
+  {"name": "end column N base", "px": [945, 700], "ft": ["-96.1", "FL", "5.0"]},
+  {"name": "end column S capital top", "px": [892, 555], "ft": ["-96.1", "FL+CAP", "-5.0"]},
+  {"name": "end column N capital top", "px": [945, 555], "ft": ["-96.1", "FL+CAP", "5.0"]},
+  {"name": "SE corner of the main block, under cornice", "px": [480, 515], "ft": ["-86.1", "WC", "-67.25"]}
+ ]},
+ "PH75": {"points": [
+  {"name": "W wing S pediment apex", "px": [1445, 250], "ft": ["97.6", "PA", "-29.15"]},
+  {"name": "W wing N pediment apex", "px": [1065, 398], "ft": ["97.6", "PA", "29.15"]},
+  {"name": "end column S base", "px": [1250, 638], "ft": ["96.1", "FL", "-5.0"]},
+  {"name": "end column N base", "px": [1195, 632], "ft": ["96.1", "FL", "5.0"]},
+  {"name": "end column S capital top", "px": [1250, 452], "ft": ["96.1", "FL+CAP", "-5.0"]},
+  {"name": "end column N capital top", "px": [1195, 462], "ft": ["96.1", "FL+CAP", "5.0"]},
+  {"name": "W wing N corner, under cornice", "px": [995, 442], "ft": ["97.6", "WC", "44.5"]}
+ ]}
+}

@@ -1,0 +1,273 @@
+{
+ "_note": "px in the 1600-px viewer copies (AWC at 768); ft = [x, y, z] = plan (u, up from the ground, v); see scripts/plan.py. Hall block u 18.1-90.9 (front at v 0), east aisle u 90.9-109 from v 18 to 91. CP = how far the main cornice's crown projects. All four views are from the north-east.",
+ "A123": {
+  "cam_uv": [
+   150,
+   -60
+  ],
+  "points": [
+   {
+    "name": "front, east corner, ground",
+    "px": [
+     675,
+     905
+    ],
+    "ft": [
+     "90.9",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "front, east corner, attic top",
+    "px": [
+     680,
+     186
+    ],
+    "ft": [
+     "90.9",
+     "TT",
+     "0"
+    ]
+   },
+   {
+    "name": "front, west corner, attic top",
+    "px": [
+     1437,
+     326
+    ],
+    "ft": [
+     "18.1",
+     "TT",
+     "0"
+    ]
+   },
+   {
+    "name": "front, west corner, ground",
+    "px": [
+     1437,
+     892
+    ],
+    "ft": [
+     "18.1",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "front, east corner, cornice crown",
+    "px": [
+     677,
+     336
+    ],
+    "ft": [
+     "90.9+CP",
+     "CT",
+     "-CP"
+    ]
+   },
+   {
+    "name": "front, west corner, cornice crown",
+    "px": [
+     1462,
+     438
+    ],
+    "ft": [
+     "18.1-CP",
+     "CT",
+     "-CP"
+    ]
+   },
+   {
+    "name": "hall, east wall at the aisle front, attic top",
+    "px": [
+     536,
+     286
+    ],
+    "ft": [
+     "90.9",
+     "TT",
+     "18"
+    ]
+   },
+   {
+    "name": "east aisle, front corner, attic top",
+    "px": [
+     332,
+     259
+    ],
+    "ft": [
+     "109",
+     "TA",
+     "18"
+    ]
+   },
+   {
+    "name": "east aisle, front corner, cornice crown",
+    "px": [
+     323,
+     373
+    ],
+    "ft": [
+     "109+CP",
+     "CA",
+     "18-CP"
+    ]
+   },
+   {
+    "name": "east aisle, back corner, cornice crown",
+    "px": [
+     166,
+     537
+    ],
+    "ft": [
+     "109+CP",
+     "CA",
+     "91+CP"
+    ]
+   }
+  ],
+  "probe": []
+ },
+ "Z1265": {
+  "cam_uv": [
+   140,
+   -70
+  ],
+  "points": [
+   {
+    "name": "front, east corner, ground",
+    "px": [
+     752,
+     935
+    ],
+    "ft": [
+     "90.9",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "front, east corner, attic top",
+    "px": [
+     752,
+     124
+    ],
+    "ft": [
+     "90.9",
+     "TT",
+     "0"
+    ]
+   },
+   {
+    "name": "front, east corner, cornice crown",
+    "px": [
+     752,
+     276
+    ],
+    "ft": [
+     "90.9+CP",
+     "CT",
+     "-CP"
+    ]
+   },
+   {
+    "name": "front, west corner, attic top",
+    "px": [
+     1475,
+     336
+    ],
+    "ft": [
+     "18.1",
+     "TT",
+     "0"
+    ]
+   },
+   {
+    "name": "front, west corner, cornice crown",
+    "px": [
+     1515,
+     445
+    ],
+    "ft": [
+     "18.1-CP",
+     "CT",
+     "-CP"
+    ]
+   },
+   {
+    "name": "front, west corner, ground",
+    "px": [
+     1478,
+     927
+    ],
+    "ft": [
+     "18.1",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "hall, east wall at the aisle front, attic top",
+    "px": [
+     537,
+     260
+    ],
+    "ft": [
+     "90.9",
+     "TT",
+     "18"
+    ]
+   },
+   {
+    "name": "east aisle, front corner, attic top",
+    "px": [
+     320,
+     215
+    ],
+    "ft": [
+     "109",
+     "TA",
+     "18"
+    ]
+   },
+   {
+    "name": "east aisle, front corner, cornice crown",
+    "px": [
+     305,
+     340
+    ],
+    "ft": [
+     "109+CP",
+     "CA",
+     "18-CP"
+    ]
+   },
+   {
+    "name": "east aisle, front corner, ground",
+    "px": [
+     318,
+     935
+    ],
+    "ft": [
+     "109",
+     "0",
+     "18"
+    ]
+   },
+   {
+    "name": "east aisle, back corner, cornice crown",
+    "px": [
+     50,
+     525
+    ],
+    "ft": [
+     "109+CP",
+     "CA",
+     "91+CP"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

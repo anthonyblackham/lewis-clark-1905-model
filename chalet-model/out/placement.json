@@ -1,0 +1,67 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635100.0,
+ "origin_n": 690100.0,
+ "origin_note": "round point",
+ "rotation_ccw_deg": 0.0,
+ "glb_axes": "GLB +X = east, +Y up, +Z = south. Metres.",
+ "how_to_place": "easting/northing = origin + (X_m, -Z_m) / 0.3048 in ft; elevation = grade + Y",
+ "grade_ft": 0.0,
+ "grade_note": "heights are already city datum",
+ "floor_ft": 35.6,
+ "profile_polygons_2913": [
+  {
+   "ring": [
+    [
+     7635081.85,
+     690126.41
+    ],
+    [
+     7635101.8,
+     690127.84
+    ],
+    [
+     7635105.8,
+     690071.98
+    ],
+    [
+     7635085.86,
+     690070.55
+    ]
+   ],
+   "axis": [
+    [
+     7635084.21,
+     690093.49
+    ],
+    [
+     7635104.16,
+     690094.92
+    ]
+   ],
+   "profile": [
+    [
+     0.0,
+     35.5
+    ],
+    [
+     6.0,
+     35.4
+    ],
+    [
+     7.0,
+     34.300000000000004
+    ],
+    [
+     20.0,
+     33.1
+    ]
+   ],
+   "what": "the bank at the west end, trimmed to meet the platform"
+  }
+ ],
+ "heights_ft_above_floor": {
+  "second floor": 10.7,
+  "ridge": 26.2
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7637396.45,
+ "origin_n": 689941.05,
+ "origin_note": "GLB origin = plan (u 0, v 0): the front's south-west corner, at GRADE",
+ "rotation_ccw_deg": 33.2,
+ "glb_axes": "GLB +X = plan u (along the front, north-east), +Y up, +Z = plan v (toward the back, south-east). Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "grade_ft": 82.0,
+ "grade_note": "the fair model's ground at the front (qgis/terrain/combined_dem.tif, city datum; next to the Missouri Building's 81.7)",
+ "heights_ft_above_grade": {
+  "floor": 0.46,
+  "opening_top": 15.48,
+  "cornice_top": 18.86,
+  "rail_top": 20.6,
+  "sign_top": 25.44
+ },
+ "plan_source": "qgis/expo-model.gpkg buildings feature 48 (June 1905 Sanborn sheet 1); the Trail stand (feature 221) copied onto it"
+}

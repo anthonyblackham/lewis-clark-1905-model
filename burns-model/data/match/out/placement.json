@@ -1,0 +1,155 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635447.54,
+ "origin_n": 689755.91,
+ "origin_note": "GLB origin = north-east corner of the cottage (chimney gable, front), at the ground",
+ "rotation_ccw_deg": 196.86,
+ "glb_axes": "GLB +X = plan x (west along the front), +Y up, +Z = plan z (north). Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "spot_surfaces_2913": [
+  {
+   "ring": [
+    [
+     7635452.3,
+     689767.8
+    ],
+    [
+     7635340.12,
+     689737.98
+    ],
+    [
+     7635348.24,
+     689711.19
+    ],
+    [
+     7635379.68,
+     689704.0
+    ],
+    [
+     7635463.32,
+     689731.43
+    ]
+   ],
+   "spots": [
+    [
+     7635452.41,
+     689760.52,
+     34.8
+    ],
+    [
+     7635460.82,
+     689732.77,
+     34.8
+    ],
+    [
+     7635435.19,
+     689755.3,
+     34.8
+    ],
+    [
+     7635443.6,
+     689727.55,
+     34.8
+    ],
+    [
+     7635417.96,
+     689750.08,
+     34.8
+    ],
+    [
+     7635426.37,
+     689722.33,
+     34.8
+    ],
+    [
+     7635400.73,
+     689744.86,
+     34.8
+    ],
+    [
+     7635409.14,
+     689717.11,
+     34.8
+    ],
+    [
+     7635383.51,
+     689739.64,
+     34.8
+    ],
+    [
+     7635391.92,
+     689711.89,
+     34.8
+    ],
+    [
+     7635455.6,
+     689749.99,
+     34.8
+    ],
+    [
+     7635375.21,
+     689725.63,
+     34.8
+    ],
+    [
+     7635381.01,
+     689706.49,
+     34.8
+    ],
+    [
+     7635445.22,
+     689763.57,
+     34.7
+    ],
+    [
+     7635416.51,
+     689754.87,
+     34.7
+    ],
+    [
+     7635386.46,
+     689743.67,
+     34.7
+    ],
+    [
+     7635354.16,
+     689719.25,
+     34.6
+    ],
+    [
+     7635349.52,
+     689734.56,
+     34.4
+    ],
+    [
+     7635373.99,
+     689750.34,
+     34.4
+    ]
+   ],
+   "pins": [],
+   "feather_ft": 12
+  }
+ ],
+ "grade_order": 4,
+ "grade_ft": 34.8,
+ "grade_note": "1902 survey at the June site, city datum",
+ "later_site": {
+  "note": "Later in the season the cottage stood east of the Trail by the roofing kiosk (LoC stereoview 2022653989, camera on the Water Chutes). Read with the camera solved on the Agricultural Building; about 20 ft uncertain.",
+  "chimney_end_back_corner_2913": [
+   7635997,
+   690323
+  ],
+  "far_end_back_corner_2913": [
+   7636060,
+   690355
+  ]
+ },
+ "heights_ft_above_grade": {
+  "ridge": 14.9,
+  "chimney": 17.7,
+  "flagstaffs": 25.9
+ },
+ "plan_source": "Sanborn June 1905 sheet 2 (scripts/plan.py); features 299 and 297",
+ "grade_hold": true
+}

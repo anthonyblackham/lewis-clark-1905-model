@@ -1,0 +1,41 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635040.786,
+ "origin_n": 692982.057,
+ "origin_note": "GLB origin = model (x 0, z 123.85) at grade",
+ "rotation_ccw_deg": 28.028,
+ "plan_top_bearing_deg": 331.97,
+ "glb_axes": "GLB +X = model X (plan right), +Y up, -Z = plan top. Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "fit": {
+  "against": "expo-model.gpkg buildings fid 142 (U. S. Government Building)",
+  "iou": 0.9871,
+  "hausdorff_ft": 5.3,
+  "sanborn_area_sqft": 92873,
+  "model_ground_area_sqft": 92367
+ },
+ "grade_ft": 27.0,
+ "grade_note": "median of the ground under the five Sanborn blocks in the fair model (portland-base fair_model model_info.json)",
+ "parts": {
+  "345": {
+   "iou": 0.987,
+   "hausdorff_ft": 5.3
+  },
+  "342": {
+   "iou": 0.894,
+   "hausdorff_ft": 5.2
+  },
+  "348": {
+   "iou": 0.881,
+   "hausdorff_ft": 8.3
+  },
+  "343": {
+   "iou": 0.94,
+   "hausdorff_ft": 3.2
+  },
+  "349": {
+   "iou": 0.934,
+   "hausdorff_ft": 4.4
+  }
+ }
+}

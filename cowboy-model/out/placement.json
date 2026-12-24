@@ -1,0 +1,33 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635954.0,
+ "origin_n": 690006.0,
+ "origin_note": "the pedestal's middle",
+ "rotation_ccw_deg": 196.0,
+ "glb_axes": "GLB +X = the horse's left, +Y up, +Z = the way it faces. Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "grade_ft": 90.3,
+ "grade_note": "the 1902 survey on the bank, left as it slopes",
+ "roads_2913": [
+  [
+   [
+    [
+     7635963.42,
+     689996.74
+    ],
+    [
+     7635950.92,
+     689993.15
+    ],
+    [
+     7635944.58,
+     690015.26
+    ],
+    [
+     7635957.08,
+     690018.85
+    ]
+   ]
+  ]
+ ]
+}

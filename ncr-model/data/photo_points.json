@@ -1,0 +1,475 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] = plan (u, up from the floor, v); see scripts/plan.py. Columns stand on a half-ellipse 1.2 ft inside the Sanborn arc, at angle A from the u axis (0 = by the north-east corner, pi = by the west corner); DU, VC = the dome's axis. Columns: 5, at 0, 60, 90, 120 and 180 deg (best of the layouts tried: free angles gave 58/90/113 and 126).",
+ "N597": {
+  "cam_uv": [
+   82,
+   -30
+  ],
+  "points": [
+   {
+    "name": "front NE corner, parapet top",
+    "px": [
+     547,
+     502
+    ],
+    "ft": [
+     "45.8",
+     "PP",
+     "0"
+    ]
+   },
+   {
+    "name": "back NE corner, parapet top",
+    "px": [
+     315,
+     606
+    ],
+    "ft": [
+     "45.8",
+     "PP",
+     "DS"
+    ]
+   },
+   {
+    "name": "front NE corner, wall foot (plinth)",
+    "px": [
+     545,
+     889
+    ],
+    "ft": [
+     "45.8",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "column by the NE corner, capital top",
+    "px": [
+     704,
+     615
+    ],
+    "ft": [
+     "23.4+RA*cs(0)",
+     "CC",
+     "-RB*sn(0)"
+    ]
+   },
+   {
+    "name": "column by the NE corner, pedestal top",
+    "px": [
+     704,
+     807
+    ],
+    "ft": [
+     "23.4+RA*cs(0)",
+     "PT",
+     "-RB*sn(0)"
+    ]
+   },
+   {
+    "name": "column 2, capital top",
+    "px": [
+     1000,
+     593
+    ],
+    "ft": [
+     "23.4+RA*cs(1.0472)",
+     "CC",
+     "-RB*sn(1.0472)"
+    ]
+   },
+   {
+    "name": "column 2, pedestal top",
+    "px": [
+     1000,
+     807
+    ],
+    "ft": [
+     "23.4+RA*cs(1.0472)",
+     "PT",
+     "-RB*sn(1.0472)"
+    ]
+   },
+   {
+    "name": "column 2, pedestal foot",
+    "px": [
+     1000,
+     880
+    ],
+    "ft": [
+     "23.4+RA*cs(1.0472)",
+     "0",
+     "-RB*sn(1.0472)"
+    ]
+   },
+   {
+    "name": "column 3, pedestal top",
+    "px": [
+     1187,
+     802
+    ],
+    "ft": [
+     "23.4+RA*cs(1.5708)",
+     "PT",
+     "-RB*sn(1.5708)"
+    ]
+   },
+   {
+    "name": "column 3, pedestal foot",
+    "px": [
+     1187,
+     860
+    ],
+    "ft": [
+     "23.4+RA*cs(1.5708)",
+     "0",
+     "-RB*sn(1.5708)"
+    ]
+   },
+   {
+    "name": "end column, capital top",
+    "px": [
+     1263,
+     605
+    ],
+    "ft": [
+     "23.4+RA*cs(2.0944)",
+     "CC",
+     "-RB*sn(2.0944)"
+    ]
+   },
+   {
+    "name": "end column, pedestal top",
+    "px": [
+     1263,
+     803
+    ],
+    "ft": [
+     "23.4+RA*cs(2.0944)",
+     "PT",
+     "-RB*sn(2.0944)"
+    ]
+   },
+   {
+    "name": "end column, pedestal foot",
+    "px": [
+     1263,
+     863
+    ],
+    "ft": [
+     "23.4+RA*cs(2.0944)",
+     "0",
+     "-RB*sn(2.0944)"
+    ]
+   },
+   {
+    "name": "main dome top (louvred drum foot), axis",
+    "px": [
+     757,
+     345
+    ],
+    "ft": [
+     "DU",
+     "DT",
+     "VC"
+    ]
+   },
+   {
+    "name": "louvred drum top, axis",
+    "px": [
+     757,
+     280
+    ],
+    "ft": [
+     "DU",
+     "D2",
+     "VC"
+    ]
+   },
+   {
+    "name": "small dome top (lantern foot), axis",
+    "px": [
+     757,
+     202
+    ],
+    "ft": [
+     "DU",
+     "D3",
+     "VC"
+    ]
+   },
+   {
+    "name": "lantern top, axis",
+    "px": [
+     757,
+     157
+    ],
+    "ft": [
+     "DU",
+     "LT",
+     "VC"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "dome base, left edge",
+    "px": [
+     530,
+     470
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "dome base, right edge",
+    "px": [
+     990,
+     470
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "dome springing on the left",
+    "px": [
+     545,
+     460
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "louvred drum, left",
+    "px": [
+     676,
+     305
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "louvred drum, right",
+    "px": [
+     843,
+     305
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "small dome, left at its foot",
+    "px": [
+     684,
+     275
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "small dome, right",
+    "px": [
+     836,
+     275
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "lantern, left",
+    "px": [
+     737,
+     180
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "lantern, right",
+    "px": [
+     778,
+     180
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "flagpole top",
+    "px": [
+     755,
+     50
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "cornice crown at the front NE corner",
+    "px": [
+     533,
+     555
+    ],
+    "plane": [
+     "z",
+     "-1.2"
+    ]
+   },
+   {
+    "name": "architrave foot at the front NE corner",
+    "px": [
+     545,
+     615
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "colonnade cornice top, middle",
+    "px": [
+     1000,
+     532
+    ],
+    "plane": [
+     "x",
+     "23.4"
+    ]
+   },
+   {
+    "name": "attic top, front corner (N medallion)",
+    "px": [
+     940,
+     470
+    ],
+    "plane": [
+     "z",
+     "VC-12"
+    ]
+   },
+   {
+    "name": "attic base on the roof, front",
+    "px": [
+     760,
+     525
+    ],
+    "plane": [
+     "x",
+     "DU"
+    ]
+   }
+  ]
+ },
+ "N905": {
+  "cam_uv": [
+   -9,
+   -35
+  ],
+  "points": [
+   {
+    "name": "west front corner, parapet top",
+    "px": [
+     1023,
+     515
+    ],
+    "ft": [
+     "0",
+     "PP",
+     "0"
+    ]
+   },
+   {
+    "name": "back SW corner, parapet top (behind the pole)",
+    "px": [
+     1210,
+     562
+    ],
+    "ft": [
+     "0",
+     "PP",
+     "38.7"
+    ]
+   },
+   {
+    "name": "west front corner, wall foot (plinth)",
+    "px": [
+     1025,
+     818
+    ],
+    "ft": [
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "middle column, capital top",
+    "px": [
+     660,
+     609
+    ],
+    "ft": [
+     "23.4+RA*cs(2.0944)",
+     "CC",
+     "-RB*sn(2.0944)"
+    ]
+   },
+   {
+    "name": "middle column, pedestal top",
+    "px": [
+     660,
+     787
+    ],
+    "ft": [
+     "23.4+RA*cs(2.0944)",
+     "PT",
+     "-RB*sn(2.0944)"
+    ]
+   },
+   {
+    "name": "main dome top (louvred drum foot), axis",
+    "px": [
+     832,
+     355
+    ],
+    "ft": [
+     "DU",
+     "DT",
+     "VC"
+    ]
+   },
+   {
+    "name": "louvred drum top, axis",
+    "px": [
+     832,
+     296
+    ],
+    "ft": [
+     "DU",
+     "D2",
+     "VC"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

@@ -1,0 +1,602 @@
+{
+ "JW129": {
+  "mirrored": false,
+  "note": "NE side and SE end from the east, fair time",
+  "points": [
+   {
+    "name": "E corner base",
+    "px": [
+     312,
+     665
+    ],
+    "ft": [
+     "XR-3.2",
+     "0",
+     "3.2"
+    ]
+   },
+   {
+    "name": "E oculus",
+    "px": [
+     317,
+     437
+    ],
+    "ft": [
+     "XR-3.2",
+     "OCY",
+     "3.2"
+    ]
+   },
+   {
+    "name": "NE door1 sill",
+    "px": [
+     810,
+     648
+    ],
+    "ft": [
+     "126.5",
+     "FL",
+     "0"
+    ]
+   },
+   {
+    "name": "NE door1 head",
+    "px": [
+     810,
+     600
+    ],
+    "ft": [
+     "126.5",
+     "DH",
+     "0"
+    ]
+   },
+   {
+    "name": "NE door2 sill",
+    "px": [
+     1325,
+     669
+    ],
+    "ft": [
+     "-3.4",
+     "FL",
+     "0"
+    ]
+   },
+   {
+    "name": "NE door2 head",
+    "px": [
+     1325,
+     617
+    ],
+    "ft": [
+     "-3.4",
+     "DH",
+     "0"
+    ]
+   },
+   {
+    "name": "eave over d1",
+    "px": [
+     810,
+     437
+    ],
+    "ft": [
+     "126.5",
+     "EAVE",
+     "-OV"
+    ]
+   },
+   {
+    "name": "eave over d2",
+    "px": [
+     1325,
+     507
+    ],
+    "ft": [
+     "-3.4",
+     "EAVE",
+     "-OV"
+    ]
+   },
+   {
+    "name": "parapet over d1",
+    "px": [
+     810,
+     391
+    ],
+    "ft": [
+     "126.5",
+     "PAR",
+     "PSB"
+    ]
+   },
+   {
+    "name": "parapet over d2",
+    "px": [
+     1325,
+     461
+    ],
+    "ft": [
+     "-3.4",
+     "PAR",
+     "PSB"
+    ]
+   },
+   {
+    "name": "N end base",
+    "px": [
+     1563,
+     700
+    ],
+    "ft": [
+     "XL+2.5",
+     "0",
+     "0.5"
+    ]
+   },
+   {
+    "name": "SE door A sill",
+    "px": [
+     197,
+     653
+    ],
+    "ft": [
+     "XR",
+     "SFL",
+     "58.2"
+    ]
+   },
+   {
+    "name": "SE door B sill",
+    "px": [
+     100,
+     659
+    ],
+    "ft": [
+     "XR",
+     "SFL",
+     "141.0"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "NE win x 445",
+    "px": [
+     445,
+     578
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 575",
+    "px": [
+     575,
+     583
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 695",
+    "px": [
+     695,
+     588
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 905",
+    "px": [
+     905,
+     596
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1000",
+    "px": [
+     1000,
+     600
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1090",
+    "px": [
+     1090,
+     604
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1170",
+    "px": [
+     1170,
+     607
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1245",
+    "px": [
+     1245,
+     610
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1380",
+    "px": [
+     1380,
+     615
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1440",
+    "px": [
+     1440,
+     618
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win x 1500",
+    "px": [
+     1500,
+     620
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win top",
+    "px": [
+     905,
+     488
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win sill",
+    "px": [
+     905,
+     588
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win L",
+    "px": [
+     862,
+     540
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "NE win R",
+    "px": [
+     940,
+     540
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "canopy d1 top",
+    "px": [
+     810,
+     530
+    ],
+    "plane": [
+     "x",
+     "126.5"
+    ]
+   },
+   {
+    "name": "transom top d1",
+    "px": [
+     810,
+     560
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "eave top (wall)",
+    "px": [
+     810,
+     418
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   }
+  ]
+ },
+ "U126": {
+  "mirrored": false,
+  "note": "SW side (lettered) and the angled N end from the west corner, elevated, fair time; the hip-roofed tower beyond is another building",
+  "points": [
+   {
+    "name": "W oculus",
+    "px": [
+     783,
+     522
+    ],
+    "ft": [
+     "-201.66",
+     "OCY",
+     "231.61"
+    ]
+   },
+   {
+    "name": "W corner base",
+    "px": [
+     781,
+     856
+    ],
+    "ft": [
+     "-201.66",
+     "0",
+     "231.61"
+    ]
+   },
+   {
+    "name": "SW door1 sill",
+    "px": [
+     1187,
+     805
+    ],
+    "ft": [
+     "-142.0",
+     "SFL",
+     "D"
+    ]
+   },
+   {
+    "name": "SW door1 head",
+    "px": [
+     1187,
+     712
+    ],
+    "ft": [
+     "-142.0",
+     "SDH",
+     "D"
+    ]
+   },
+   {
+    "name": "SW door2 sill",
+    "px": [
+     1548,
+     783
+    ],
+    "ft": [
+     "DX2",
+     "SFL",
+     "D"
+    ]
+   },
+   {
+    "name": "eave over d1",
+    "px": [
+     1187,
+     491
+    ],
+    "ft": [
+     "-142.0",
+     "EAVE",
+     "D+OV"
+    ]
+   },
+   {
+    "name": "parapet over d1",
+    "px": [
+     1190,
+     401
+    ],
+    "ft": [
+     "-142.0",
+     "PAR",
+     "D-PSB"
+    ]
+   },
+   {
+    "name": "N-end door sill",
+    "px": [
+     347,
+     745
+    ],
+    "ft": [
+     "-211.9+0.4244*NT-0.9054*(0)",
+     "SFL",
+     "238.1-0.9054*NT-0.4244*(0)"
+    ]
+   },
+   {
+    "name": "eave over N door",
+    "px": [
+     347,
+     470
+    ],
+    "ft": [
+     "-211.9+0.4244*NT-0.9054*(OV)",
+     "EAVE",
+     "238.1-0.9054*NT-0.4244*(OV)"
+    ]
+   },
+   {
+    "name": "parapet over N door",
+    "px": [
+     347,
+     405
+    ],
+    "ft": [
+     "-211.9+0.4244*NT-0.9054*(-PSB)",
+     "PAR",
+     "238.1-0.9054*NT-0.4244*(-PSB)"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "SW win top",
+    "px": [
+     930,
+     530
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "SW win sill",
+    "px": [
+     930,
+     712
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "SW win L",
+    "px": [
+     887,
+     620
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "SW win R",
+    "px": [
+     978,
+     620
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "SW win2 c",
+    "px": [
+     1063,
+     700
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "SW win3 c",
+    "px": [
+     1270,
+     690
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "SW win4 c",
+    "px": [
+     1355,
+     690
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "canopy d1 top",
+    "px": [
+     1187,
+     620
+    ],
+    "plane": [
+     "x",
+     "-142"
+    ]
+   },
+   {
+    "name": "string course",
+    "px": [
+     1300,
+     700
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "N win top",
+    "px": [
+     645,
+     513
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   }
+  ]
+ }
+}

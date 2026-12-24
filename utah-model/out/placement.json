@@ -1,0 +1,92 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7636826.698713924,
+ "origin_n": 690841.3501419079,
+ "origin_note": "GLB origin = plan (u 0, v 0): the south wall's line at the columns' front faces, at GRADE",
+ "rotation_ccw_deg": 112.92,
+ "glb_axes": "GLB +X = plan u (along the front, north), +Y up, +Z = plan v (toward the back, east). Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "grade_ft": 50.0,
+ "grade_note": "the lawn in front (Sanborn sheet 1, circled 50 beside the building; city datum)",
+ "grade_polygons_2913": [
+  [
+   [
+    7636789.78,
+    690810.54
+   ],
+   [
+    7636782.22,
+    690822.0
+   ],
+   [
+    7636776.65,
+    690836.47
+   ],
+   [
+    7636771.87,
+    690852.91
+   ],
+   [
+    7636768.54,
+    690871.05
+   ],
+   [
+    7636766.6,
+    690889.77
+   ],
+   [
+    7636766.04,
+    690909.07
+   ],
+   [
+    7636768.32,
+    690928.06
+   ],
+   [
+    7636773.3,
+    690945.8
+   ],
+   [
+    7636779.47,
+    690958.18
+   ],
+   [
+    7636798.57,
+    690969.51
+   ],
+   [
+    7636822.51,
+    690979.64
+   ],
+   [
+    7636840.08,
+    690974.04
+   ],
+   [
+    7636854.64,
+    690970.42
+   ],
+   [
+    7636907.13,
+    690964.39
+   ],
+   [
+    7636934.39,
+    690899.92
+   ],
+   [
+    7636902.15,
+    690858.05
+   ]
+  ]
+ ],
+ "heights_ft_above_grade": {
+  "porch_floor": 1.2,
+  "capitals": 21.18,
+  "cornice": 24.6,
+  "parapet_posts": 28.35,
+  "letters_top": 32.6,
+  "flagstaffs": 44.5
+ },
+ "plan_source": "qgis/expo-model.gpkg buildings feature 91 (June 1905 Sanborn sheet 1)"
+}

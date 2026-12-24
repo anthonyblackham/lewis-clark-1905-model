@@ -1,0 +1,48 @@
+key,value,source,method,note
+plan_px_per_ft,11.22,catalogue floor plan (n106 upright scan) vs Sanborn 200.5 x 99.8,main block 2259 x 1114 px,no scale bar on the plan; the Sanborn footprint gives the scale
+plan_x0_px,935,catalogue floor plan,outer face of the west wall,model X = (px - centre) / scale
+plan_y0_px,433,catalogue floor plan,outer face of the north wall,model Z = (py - 433) / scale
+length,201.3,catalogue plan,2259 px,Sanborn 200.5
+depth,99.3,catalogue plan,1114 px,Sanborn 99.8
+annex_depth,26.3,catalogue plan (Oregon 552),295 px west of the west wall,
+annex_z0,18.9,catalogue plan,y 645 px,Sanborn draws the wing flush with the south wall: unresolved
+annex_z1,81.9,catalogue plan,y 1352 px,
+annex_door_z0,44.7,catalogue plan,y 935 px,west door vestibule 3.6 ft deep
+annex_door_z1,57.2,catalogue plan,y 1075 px,
+east_door_z0,44.7,catalogue plan,y 935 px,door in the middle of the east end (photos M864 / JW124 / M106)
+east_door_z1,53.2,catalogue plan,y 1030 px,
+east_stair_depth,11.9,catalogue plan,x 3196-3330 px,
+east_stair_z0,40.7,catalogue plan,y 890 px,
+east_stair_z1,57.2,catalogue plan,y 1075 px,
+north_door_half,3.9,catalogue plan,x 2013-2100 px,centred door in the north wall with a 5.6 ft vestibule
+north_vest_depth,5.6,catalogue plan,y 370-433 px,
+pier_x,"-24.6,-8.2,8.2,24.6",catalogue plan,pier centres 1792/1980/2163/2342 px,the entrance's four piers
+pier_w,5.3,catalogue plan,60 px,
+pier_d,3.6,catalogue plan,1542-1583 px,
+step_half,26.8,catalogue plan,1767-2367 px,
+step_depth,8.3,catalogue plan,1547-1640 px,
+eave,32.0,camera match M864 + JW124 + CAT (fitted_dims.json EAVE),joint fit,top of the fascia at the eave corners
+eave_overhang,7.6,camera match (OV),joint fit,wide eaves; bracket ends every few feet along the soffit
+ridge,54.1,scripts/deck_fit.py (JW124 + M864 + CAT),joint fit,"the flat deck's edge, not a ridge (corrected 2026-12-22 from the night views); Sanborn prints 56 to the top"
+ridge_half,65.0,scripts/deck_fit.py,joint fit,half the deck's length
+deck_half,14.0,scripts/deck_fit.py,joint fit,half the deck's width
+flare_at,0.27,JW124,by eye,share of the slope the eave flare takes
+flare_sag,1.2,JW124,by eye,ft under the straight slope at the end of the flare
+cross_z,73.6,scripts/deck_fit.py,joint fit,peak of the two hips over the entrance
+cross_foot,33.4,scripts/deck_fit.py,joint fit,their feet on the front eave
+oculus_y,22.9,camera match (OC),joint fit,centre of the three oculi over the entrance doors
+win_x0,39.8,camera match (WA),joint fit,"long-wall window runs: X from 39.8 to 80.5 each side of the entrance, 9 windows"
+win_x1,80.5,camera match (WB),joint fit,
+win_top,26.2,camera match (WT),joint fit,
+win_bottom,18.6,camera match (WS),joint fit,
+end_win_groups,"16.2-34.5,38.5-56.6,60.1-78.6",M864 probes on the east wall,ray / plane,three groups of five on each end (west end: CAT)
+east_door_head,16.5,camera match (DH),joint fit,top of the east door frame (door + transom)
+pier_top,25.0,JW124 probe,ray / plane,top of the entrance pilasters; entablature above
+plinth,4.0,"JW124 probe 5.3, reduced",estimate,darker base band
+floor,2.5,entrance steps in JW124 (3-4 risers),estimate,
+vent_half,52.0,JW124 probes -58 / +50 at the ridge,ray / plane,"louvred ridge ventilator, fair time only (not in the Feb-Mar photos or CAT)"
+vent_top,60.0,JW124 probe,ray / plane,
+annex_wall,16.0,no photo,assumed,"Oregon wing (552): added after the CAT photo, before the June Sanborn; height unknown"
+post_x,"-83.5,-67.5,-52.2,-37.3,-22.2,-8.0,6.9,21.5,36.5,51.4,66.3,83.2",catalogue plan dots,plan px,interior posts on two aisle lines
+post_z,"23.8,75.1",catalogue plan dots (y 700 / 1276 px),plan px,
+grade,74.5,photos M864 + JW124 + JW125 (scripts/mining_ground.py),overlay and camera heights,1896 city datum; was 71.0 (survey median). Sanborn circles 78 off the SE corner

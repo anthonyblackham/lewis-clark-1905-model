@@ -1,0 +1,32 @@
+"""Review page (viewer/, out/artifact/) through building-kit/review_page.py. Cameras: data/cams.json (station, restaurant) and data/views.json (whole peninsula)."""
+import sys, json, shutil, glob, math; from pathlib import Path  # noqa: E401,E702
+import cv2, numpy as np  # noqa: E401
+R = Path(__file__).resolve().parents[1]; LC = R.parent; sys.path[:0] = [str(R / 'scripts'), str(LC / 'building-kit')]
+from review_page import make  # noqa: E402
+import camera_match as C, plan as P, station, restaurant, solve_views as V, build_peninsula as B, grounds as G  # noqa: E401,E402
+M = .3048; O = np.array([7635000., 692300.]); S = R / 'data/match'; shutil.rmtree(S, ignore_errors=True); (S / 'viewer/photos').mkdir(parents=True); (S / 'out').mkdir(); shutil.copy(R / 'out/placement.json', S / 'out'); K = json.load(open(R / 'data/cams.json')); cams = {}
+
+
+def put(i, img, pos, F, dn, f, cx, cy, crop=None):
+    h, w = img.shape[:2]; x0, y0, x1, y1 = crop or (0, 0, w, h); im = img[y0:y1, x0:x1]; W, H = x1 - x0, y1 - y0; k = min(1, 1800 / W); cv2.imwrite(str(S / f'viewer/photos/{i}.jpg'), cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA), [1, 92])
+    cams[i] = dict(pos=(pos * M).tolist(), look=((pos + F * 100) * M).tolist(), up=(-dn).tolist(), fov=math.degrees(2 * math.atan(H / 2 / f)), shift=[(cx - (x0 + x1) / 2) / W, (cy - (y0 + y1) / 2) / W], mirrored=False)
+
+
+def local(i, key, img, w0, a, b, side, y0, crop):      # camera solved in a building's plan frame (x right, y up, z away from the viewer)
+    k = img.shape[1] / w0; c = K[key]; X = G.ax(a, b) * side; X = np.array([X[0], 0, -X[1]]); Z = np.cross(X, [0, 1, 0]); T = np.array([a[0] - O[0], y0, -(a[1] - O[1])]); q = lambda v: v[0] * X + v[1] * np.array([0, 1, 0]) - v[2] * Z      # noqa: E731
+    r = C.rot(*c[3:6]); put(i, img, T + q(c[:3]), q(r[2]), q(r[1]), c[6] * k, c[7] * k, c[8] * k, crop)
+def world(i, key, img, crop):      # noqa: E302
+    r, p, f, cx, cy = V.cam(json.load(open(R / 'data/views.json'))[key]); q = lambda v: np.array([v[0], v[2], -v[1]]); put(i, img, np.array([p[0] - O[0], p[2], -(p[1] - O[1])]), q(r[2]), q(r[1]), f, cx, cy, crop)      # noqa: E731
+
+
+rd = lambda g: cv2.imread(glob.glob(str(LC / g))[0]); j = rd('sources/mcl/downloads/JWpic-000135*'); local('front', 'JW135', j, 1500, P.ST0, P.ST1, -1, B.FS, None)      # noqa: E731
+u = rd('sources/uo/PH037/ph037_b216_00826*_full.jpg'); k = u.shape[1] / 1600; local('spring', 'UO826', u, 1600, P.ST0, P.ST1, -1, B.FS, [int(v * k) for v in (20, 95, 1575, 1210)])
+q = rd('sources/uo/PH037/ph037_b216_00484*_full.jpg'); k = q.shape[1] / 1600; local('rest', 'UO484', q, 1600, P.rs(.35, .35), P.rs(1.35, .35), 1, B.FR, [int(v * k) for v in (40, 45, 1480, 1015)])
+world('hill', 'OSU', rd('sources/osu/set049_slide003.jpg'), [560, 900, 2330, 1400]); world('court', 'JW', rd('sources/mcl/downloads/JWpic-000170.jpg'), [30, 900, 2790, 2230]); cams['court']['near'] = 75.; json.dump(cams, open(S / 'viewer/cams.json', 'w'))
+p = lambda e, n, y: (round((e - 5000) * M, 1), round(y * M, 1), round((2300 - n) * M, 1))      # noqa: E731
+make(R, 'peninsula_review.glb', 'The Government Peninsula, 1905', "Interactive 3D model of the Government peninsula at the 1905 Lewis and Clark Exposition, Portland: the U. S. Life Saving Station, Piehl's Peninsula Restaurant, the Alaska totem poles, and the lawns and walks, with archival photographs to lay over it.",
+ "The U. S. Life Saving Station (Sanborn feature 360, ground plan no. 42), H. G. Piehl's Peninsula Restaurant (351, concession 52) and the grounds between them, below the Government Building. Plans and shore come from the June 1905 Sanborn; the station and restaurant are measured from the photographs below. The lawns and walks are a draft, read from two high views laid flat over the map, and may be off by 20 to 30 feet toward the west. The thirteen Alaska poles are traced from MCL JWpic-000146, and that photograph covers their fronts and the near side of the canoe; their backs and true colors are not known. The ninth from the left matches the Raven/Shark pole from Klawock; its upper section survives in Totem Hall at Sitka National Historical Park. <b>Assumed:</b> the station's boats and inside, the restaurant's inside, the grand stand and hatchery beyond their outlines, tree crowns, and all colors. The Government Building is shown plainly, for context.",
+ {'Life Saving Station': (p(4745, 2235, 34), p(4636, 2160, 40), 48), 'Station from the lake': (p(4470, 2030, 44), p(4634, 2160, 36), 45), "Piehl's Peninsula Restaurant": (p(5050, 2235, 34), p(4925, 2115, 34), 52), 'Restaurant veranda': (p(4985, 2152, 34.5), p(4930, 2100, 34), 62), 'Totem poles': (p(5555, 2775, 33), p(5606, 2690, 42), 82), 'Totem poles, close': (p(5578, 2728, 45), p(5603, 2692, 44), 56), 'Raised seats': (p(4470, 2420, 40), p(4615, 2385, 25), 58), 'Boat landing and shore': (p(5500, 2210, 50), p(5320, 2330, 24), 50), 'Lawns and walks': (p(5060, 2800, 105), p(5170, 2480, 27), 66), 'From the bridge': (p(5225, 2030, 38), p(5110, 2420, 42), 62), 'Whole peninsula': (p(4500, 1300, 420), p(5030, 2420, 30), 48), 'Plan view': (p(5080, 2449, 1500), p(5080, 2450, 20), 52)},
+ [('front', 'The station, land side (MCL JWpic-000135)', ('peninsula-model/data/match', 'front'), None), ('spring', 'The station, March 11, 1905 (UO PH037 00826)', ('peninsula-model/data/match', 'spring'), None), ('rest', "Piehl's restaurant (UO PH037 00484)", ('peninsula-model/data/match', 'rest'), None), ('hill', 'The peninsula from the hills (OSU lantern slide 49-3)', ('peninsula-model/data/match', 'hill'), None), ('court', 'Lawns and walks from the Government Building (MCL JWpic-000170)', ('peninsula-model/data/match', 'court'), None)], sun=(-120, 125, 10))
+for f in (R / 'viewer/index.html', R / 'out/artifact/index.html'):      # shadows over the whole peninsula
+    s = f.read_text(encoding='utf-8'); z = 'camera.clearViewOffset(); shift = null;'; assert s.count(z) == 1; s = s.replace(z, z + ' camera.near = (cams[id] && cams[id].near) || 0.1; camera.updateProjectionMatrix();'); a = 'left:-45, right:45, top:45, bottom:-45, near:1, far:400'; assert s.count(a) == 1; f.write_text(s.replace(a, 'left:-190, right:190, top:190, bottom:-190, near:1, far:500').replace('sun.target.position.set(12, 0, 12)', 'sun.target.position.set(10, 0, -20)').replace('sun.shadow.mapSize.set(2048, 2048)', 'sun.shadow.mapSize.set(4096, 4096)'), encoding='utf-8')

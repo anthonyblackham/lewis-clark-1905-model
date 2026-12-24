@@ -1,0 +1,374 @@
+{
+ "AM00139": {
+  "file": "sources/uo/PH037/ph037_b009_AM00139_entrance-plaza-panorama-colonnade.jpg",
+  "lens": "pinhole",
+  "guess": {
+   "E": 7637130,
+   "N": 689700,
+   "Z": 90.2,
+   "yaw": 228,
+   "pitch": 0,
+   "roll": 0,
+   "f": 1500,
+   "dy": 130
+  },
+  "points": [
+   {
+    "name": "Foreign E corner tower cap apex",
+    "px": [
+     2537,
+     356
+    ],
+    "model": "foreign-model",
+    "near": [
+     7636765,
+     689649,
+     176.5
+    ]
+   },
+   {
+    "name": "Foreign S corner tower cap apex",
+    "px": [
+     2394,
+     437
+    ],
+    "model": "foreign-model",
+    "near": [
+     7636686,
+     689596,
+     176.5
+    ]
+   },
+   {
+    "name": "Oregon cornice, left corner",
+    "px": [
+     1501,
+     652
+    ],
+    "at": [
+     7636716.2,
+     689355.0,
+     135.1
+    ]
+   },
+   {
+    "name": "Oregon cornice, right corner",
+    "px": [
+     1838,
+     652
+    ],
+    "at": [
+     7636664.3,
+     689438.6,
+     135.1
+    ]
+   }
+  ],
+  "note": "Columbia Court from the outer (NW) side of the Administration colonnade, looking SW. Right: the Foreign Palace's NE end (E and S corner towers with the end loggia); centre: the Oregon Building; the Oriental's domes peep over the Foreign Palace.",
+  "free": [
+   "E",
+   "N",
+   "yaw",
+   "f",
+   "dy"
+  ]
+ },
+ "JW128": {
+  "file": "foreign-model/viewer/photos/JW128.jpg",
+  "lens": "pinhole",
+  "note": "The Foreign Palace's NE end and the bollard lawn of Columbia Court, from above (foreign-model's JW128 points, fitted heights).",
+  "points": [
+   {
+    "name": "E tower corner, ground",
+    "px": [
+     952,
+     842
+    ],
+    "at": [
+     7636785.6,
+     689645.02,
+     94.5
+    ]
+   },
+   {
+    "name": "E tower corner, corbel",
+    "px": [
+     952,
+     488
+    ],
+    "at": [
+     7636785.6,
+     689645.02,
+     148.46
+    ]
+   },
+   {
+    "name": "E tower SW edge, corbel",
+    "px": [
+     793,
+     488
+    ],
+    "at": [
+     7636760.83,
+     689628.45,
+     148.46
+    ]
+   },
+   {
+    "name": "E tower cap apex",
+    "px": [
+     890,
+     300
+    ],
+    "at": [
+     7636764.93,
+     689649.12,
+     176.05
+    ]
+   },
+   {
+    "name": "S tower SW edge, corbel",
+    "px": [
+     275,
+     497
+    ],
+    "at": [
+     7636681.53,
+     689575.41,
+     148.46
+    ]
+   },
+   {
+    "name": "S tower cap apex",
+    "px": [
+     390,
+     333
+    ],
+    "at": [
+     7636685.63,
+     689596.08,
+     176.05
+    ]
+   },
+   {
+    "name": "loggia front S end, eave",
+    "px": [
+     410,
+     552
+    ],
+    "at": [
+     7636706.3,
+     689591.98,
+     138.78
+    ]
+   },
+   {
+    "name": "loggia front E end, eave",
+    "px": [
+     785,
+     552
+    ],
+    "at": [
+     7636760.83,
+     689628.45,
+     138.78
+    ]
+   },
+   {
+    "name": "eave at pavilion",
+    "px": [
+     1205,
+     557
+    ],
+    "at": [
+     7636677.2,
+     689799.9,
+     143.65
+    ]
+   },
+   {
+    "name": "pavilion arch crown",
+    "px": [
+     1240,
+     565
+    ],
+    "at": [
+     7636646.98,
+     689836.96,
+     142.03
+    ]
+   },
+   {
+    "name": "pavilion near tower apex",
+    "px": [
+     1180,
+     318
+    ],
+    "at": [
+     7636665.12,
+     689800.84,
+     196.97
+    ]
+   },
+   {
+    "name": "N tower cap apex",
+    "px": [
+     1325,
+     483
+    ],
+    "at": [
+     7636518.4,
+     690017.67,
+     176.05
+    ]
+   },
+   {
+    "name": "S tower E corner, corbel",
+    "px": [
+     405,
+     492
+    ],
+    "at": [
+     7636706.3,
+     689591.98,
+     148.46
+    ]
+   },
+   {
+    "name": "E tower N edge, corbel",
+    "px": [
+     998,
+     485
+    ],
+    "at": [
+     7636769.03,
+     689669.79,
+     148.46
+    ]
+   }
+  ],
+  "free": [
+   "E",
+   "N",
+   "Z",
+   "yaw",
+   "pitch",
+   "roll",
+   "f"
+  ],
+  "edges": [
+   {
+    "name": "Columbia Court lawn, bollard edge",
+    "kind": "grass",
+    "px": [
+     [
+      0,
+      882
+     ],
+     [
+      155,
+      893
+     ],
+     [
+      265,
+      906
+     ],
+     [
+      390,
+      918
+     ],
+     [
+      515,
+      930
+     ],
+     [
+      650,
+      943
+     ],
+     [
+      795,
+      950
+     ]
+    ],
+    "role": "outline",
+    "group": "Columbia Court lawn (JW128; SW side is the frame edge)"
+   },
+   {
+    "name": "Columbia Court lawn, east edge",
+    "kind": "grass",
+    "px": [
+     [
+      795,
+      950
+     ],
+     [
+      700,
+      990
+     ],
+     [
+      640,
+      1012
+     ],
+     [
+      575,
+      1060
+     ]
+    ],
+    "role": "outline",
+    "group": "Columbia Court lawn (JW128; SW side is the frame edge)"
+   },
+   {
+    "name": "Columbia Court lawn, south edge",
+    "kind": "grass",
+    "px": [
+     [
+      575,
+      1060
+     ],
+     [
+      450,
+      1092
+     ],
+     [
+      330,
+      1110
+     ],
+     [
+      150,
+      1118
+     ],
+     [
+      40,
+      1120
+     ]
+    ],
+    "role": "outline",
+    "group": "Columbia Court lawn (JW128; SW side is the frame edge)"
+   },
+   {
+    "name": "Foreign Palace NE grass strip, outer edge",
+    "kind": "grass",
+    "px": [
+     [
+      962,
+      870
+     ],
+     [
+      1092,
+      851
+     ],
+     [
+      1200,
+      797
+     ],
+     [
+      1240,
+      776
+     ]
+    ],
+    "role": "limit",
+    "group": "Foreign Palace NE grass strip, outer edge"
+   }
+  ]
+ }
+}

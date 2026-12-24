@@ -1,0 +1,304 @@
+{
+ "JW130": {
+  "mirrored": false,
+  "note": "south corner from the main gate: garden (SW) side on the left, SE end on the right; Manufactures beyond at far right",
+  "points": [
+   {
+    "name": "S end-bay edge, cornice",
+    "px": [
+     1001,
+     498
+    ],
+    "ft": [
+     "0.6-X0",
+     "CBC",
+     "19.1"
+    ]
+   },
+   {
+    "name": "S end-bay edge, ground",
+    "px": [
+     1001,
+     735
+    ],
+    "ft": [
+     "0.6-X0",
+     "0",
+     "19.1"
+    ]
+   },
+   {
+    "name": "S end-bay door sill",
+    "px": [
+     1075,
+     697
+    ],
+    "ft": [
+     "0.6-X0",
+     "SILL",
+     "33.8"
+    ]
+   },
+   {
+    "name": "S end-bay gable apex",
+    "px": [
+     1068,
+     432
+    ],
+    "ft": [
+     "0.6-X0",
+     "GAB",
+     "33.8"
+    ]
+   },
+   {
+    "name": "S long-bay gable apex",
+    "px": [
+     898,
+     441
+    ],
+    "ft": [
+     "35.8-X0",
+     "GAB",
+     "0.6"
+    ]
+   },
+   {
+    "name": "E block corner, cornice",
+    "px": [
+     1398,
+     522
+    ],
+    "ft": [
+     "9.3-X0",
+     "CBC",
+     "167.6"
+    ]
+   },
+   {
+    "name": "E end-bay edge, cornice",
+    "px": [
+     1497,
+     521
+    ],
+    "ft": [
+     "0.6-X0",
+     "CBC",
+     "208.1"
+    ]
+   },
+   {
+    "name": "E end-bay gable apex",
+    "px": [
+     1462,
+     476
+    ],
+    "ft": [
+     "0.6-X0",
+     "GAB",
+     "193.4"
+    ]
+   },
+   {
+    "name": "E end-bay door sill",
+    "px": [
+     1457,
+     698
+    ],
+    "ft": [
+     "0.6-X0",
+     "SILL",
+     "193.4"
+    ]
+   },
+   {
+    "name": "pavilion SE front corner, cornice",
+    "px": [
+     467,
+     515
+    ],
+    "ft": [
+     "192.2-X0",
+     "PCOR",
+     "0.7"
+    ]
+   },
+   {
+    "name": "pavilion SE front corner, ground",
+    "px": [
+     467,
+     730
+    ],
+    "ft": [
+     "192.2-X0",
+     "0",
+     "0.7"
+    ]
+   },
+   {
+    "name": "eave at pavilion",
+    "px": [
+     484,
+     550
+    ],
+    "ft": [
+     "192.2-X0",
+     "EAVE",
+     "14.7-OV"
+    ]
+   },
+   {
+    "name": "dome crown",
+    "px": [
+     725,
+     318
+    ],
+    "ft": [
+     "0",
+     "DC",
+     "113.6"
+    ]
+   },
+   {
+    "name": "lantern tip",
+    "px": [
+     725,
+     263
+    ],
+    "ft": [
+     "0",
+     "LT",
+     "113.6"
+    ]
+   }
+  ],
+  "probe": []
+ },
+ "U761": {
+  "mirrored": false,
+  "note": "garden (SW) side square-on, 15 Feb 1905: NW to the left",
+  "points": [
+   {
+    "name": "pavilion NW front corner, ground",
+    "px": [
+     776,
+     643
+    ],
+    "ft": [
+     "285.4-X0",
+     "0",
+     "0.7"
+    ]
+   },
+   {
+    "name": "pavilion SE front corner, ground",
+    "px": [
+     1204,
+     645
+    ],
+    "ft": [
+     "192.2-X0",
+     "0",
+     "0.7"
+    ]
+   },
+   {
+    "name": "pavilion NW front corner, cornice",
+    "px": [
+     776,
+     366
+    ],
+    "ft": [
+     "285.4-X0",
+     "PCOR",
+     "0.7"
+    ]
+   },
+   {
+    "name": "pavilion SE front corner, cornice",
+    "px": [
+     1204,
+     366
+    ],
+    "ft": [
+     "192.2-X0",
+     "PCOR",
+     "0.7"
+    ]
+   },
+   {
+    "name": "pavilion centre gable top",
+    "px": [
+     987,
+     297
+    ],
+    "ft": [
+     "238.8-X0",
+     "PGAB",
+     "0.7"
+    ]
+   },
+   {
+    "name": "dome crown",
+    "px": [
+     985,
+     118
+    ],
+    "ft": [
+     "0",
+     "DC",
+     "113.6"
+    ]
+   },
+   {
+    "name": "lantern tip",
+    "px": [
+     985,
+     42
+    ],
+    "ft": [
+     "0",
+     "LT",
+     "113.6"
+    ]
+   },
+   {
+    "name": "NW wall junction, ground",
+    "px": [
+     258,
+     612
+    ],
+    "ft": [
+     "417.6-X0",
+     "0",
+     "14.7"
+    ]
+   },
+   {
+    "name": "NW wall junction, eave",
+    "px": [
+     262,
+     418
+    ],
+    "ft": [
+     "417.6-X0",
+     "EAVE",
+     "14.7-OV"
+    ]
+   },
+   {
+    "name": "NW long-bay gable apex",
+    "px": [
+     143,
+     356
+    ],
+    "ft": [
+     "441.8-X0",
+     "GAB",
+     "0.6"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

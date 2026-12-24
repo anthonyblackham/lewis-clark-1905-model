@@ -1,0 +1,77 @@
+{
+ "what": "Three photographs of the terrace's east corner solved together with seven points seen in two or three of them (the flagstaff, the domed stand, the Buffalo Dance)",
+ "order": "e, n, level, azimuth, pitch, roll, f (px), principal point x, y (px)",
+ "cams": {
+  "UO PH037 b229 00460 (5736 px wide scan)": [
+   7636524.67122,
+   690323.38175,
+   72.9445,
+   1.76342,
+   0.00735,
+   0.01522,
+   5880.09004,
+   3463.37342,
+   3449.23596
+  ],
+  "UO PH037 b144 H00522 (9881 px wide scan)": [
+   7634295.93374,
+   692128.68706,
+   33.58183,
+   2.25394,
+   -0.19273,
+   -0.01511,
+   18779.24668,
+   4922.26705,
+   8163.92153
+  ],
+  "LoC 2022653980, left picture (crop as in cam_st980.json)": [
+   7635605.03475,
+   690440.92488,
+   98.79574,
+   1.53568,
+   0.01628,
+   0.01184,
+   5063.16387,
+   1260.0,
+   1208.0
+  ]
+ },
+ "points_e_n_level": {
+  "pole base": [
+   7636881.7,
+   690342.3,
+   87.0
+  ],
+  "pole top": [
+   7636880.8,
+   690337.3,
+   266.7
+  ],
+  "stand dome base": [
+   7636930.0,
+   690363.6,
+   96.9
+  ],
+  "stand dome top": [
+   7636930.1,
+   690363.5,
+   102.0
+  ],
+  "stand base": [
+   7636930.6,
+   690363.7,
+   88.9
+  ],
+  "statue ped. top": [
+   7636807.2,
+   690385.0,
+   78.5
+  ],
+  "head": [
+   7636805.2,
+   690385.4,
+   90.7
+  ]
+ },
+ "note": "H00522: the direction is good, its distance (2,000 to 3,600 ft) is not. Held by the Agricultural Building, the YWCA and the Grand Stairway lamps."
+}

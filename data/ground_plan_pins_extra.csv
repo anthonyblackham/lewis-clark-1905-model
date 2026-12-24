@@ -1,0 +1,35 @@
+key,gp_no,name,px_x,px_y,note
+3,3,Foreign Palace,4448,4220,read off the later ground plan (efiles 16943) 2026-11-04 for the grounds page
+4,4,Agricultural & Horticultural Building,4920,3840,read off the plan
+5,5,"Manufactures, Liberal Arts and Varied Industries Building",5300,3580,read off the plan
+6,6,"Machinery, Electricity and Transportation Building",6248,3580,read off the plan
+7,7,Mining Building,5512,3080,read off the plan
+17,17,New York Building,4680,2820,read off the plan
+41,41,U. S. Government Building,2320,792,read off the plan
+82,82,Main Entrance,5080,4660,read off the plan
+102,102,Boat Landing (peninsula),3180,1532,read off the plan
+154,154,Administration Restaurant,4720,4600,approximate: not printed legibly; beside the Administration Building
+55,55,Bismarck Restaurant,2620,2840,read off the plan (Trail; crowded labels)
+57,57,Jarbour's Cafe (Cafe de la Paix),2600,3080,read off the plan (Trail; crowded labels)
+58,58,Jarbour's Animal Show,2640,3160,read off the plan (Trail; crowded labels)
+60,60,Streets of Cairo and Oriental Village,2660,3240,read off the plan (Trail; crowded labels)
+63,63,Diving Elks,2760,3280,read off the plan (Trail; crowded labels)
+71,71,Alaska Klondike,2520,3360,read off the plan (Trail; crowded labels)
+72,72,Theo. Kruse's Restaurant,2400,2800,read off the plan (Trail; crowded labels)
+f140,23,Band Stand on Terrace,3860,2900,'23' printed by the lakeshore bandstand (23 is also the Colorado Building)
+f46,23,Colorado Building,5540,3560,'23' printed by the Colorado Building
+f93,,Lincoln Homestead,4813,2665,no number on the plan; Sanborn footprint f93 placed by groundplan_xform.py (2026-11-19)
+f129,,Masonic Building,4027,4762,no number on the plan; Sanborn footprint f129 placed by groundplan_xform.py (2026-11-19)
+f297,,Ginseng Lattice,2539,4108,no number on the plan; Sanborn footprint f297 placed by groundplan_xform.py (2026-11-19)
+f299,,Burns Cottage,2600,4155,no number on the plan; Sanborn footprint f299 placed by groundplan_xform.py (2026-11-19)
+22,22,Illinois Building,4832,2737,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+27,27,Post Office,5154,4422,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+54,54,Water Schutes,3045,3101,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+61,61,Cascade Gardens,2721,3104,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+66,66,Bolossy Kiralfy's Carnival of Venice,2247,3327,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+69,69,Temple of Mirth,2532,3218,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+74,74,Great Siberian Railroad,2396,2875,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+78,78,Haunted Castle,2463,2989,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+79,79,Infant Incubator,2510,3031,number not read off the plan; Sanborn footprint placed by groundplan_xform.py (2026-11-19)
+f174,156,A Glimpse of the Harem,2990,3345,"the map prints 156 under this Trail booth too; the index gives 156 to the Emergency Hospital (2026-12-23)"
+f-maine,,Maine State Building,4919,2614,"not on the plan or the Sanborn; placed from photos in the 1905 fair model (homestead-model), through groundplan_xform.py (2026-12-23)"

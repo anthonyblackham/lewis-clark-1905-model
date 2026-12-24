@@ -1,0 +1,53 @@
+key,value_ft,source,measure,note
+plan_px_per_ft,13.86,catalogue plan n111,block width 417-1872 px = 1455 px / 105 ft,"Blue Book 105 x 209 fits the plan's length:width (2903:1455 = 2.00); Oregonian 1906 208 x 102, Commission 206 x 100"
+d5_px_per_ft,4.95,Drawing No. 5 (690 px copy),outer crib 63-583 px = 520 px / 105 ft,"cross-checks: end windows at +-19.5 / +-32.2 ft on both plan and D5"
+plat_px_per_ft,19.9,plat M10009 p6,SE eaves 2387 px labelled 120 ft,1 in = 20 ft at ~398 dpi
+length_overall,209.5,catalogue plan,vestibule face 680 to 3583 px,north = plan top (catalogue orientation; compass not yet fixed)
+width_block,105.0,Blue Book / catalogue plan,417-1872 px,end blocks; log crib corners project ~2 ft beyond
+vestibule_depth,9.6,catalogue plan,680-813 px,"vestibule front is narrower than the block: recessed log corners"
+vestibule_half_width,44.9,catalogue plan,517-1761 px; D5 inner cribs 98-118 / 528-548,"D5 inner crib pair is 7 ft in from the outer pair, as on the plan"
+block_n_end,60.3,catalogue plan,north block south wall 1515 px,
+block_s_start,149.4,catalogue plan,south block north wall 2750 px,
+middle_wall_half,31.0,catalogue plan,middle outer wall faces 709 / 1569 px,inner faces 744 / 1531 px (56.8 ft clear)
+porch_edge_half,48.0,catalogue plan,porch floor edge 476 / 1794 px,
+porch_col_half,42.9,catalogue plan,porch columns 546 / 1734 px,6 log columns per side; B00103 shows them full height under the roof
+porch_col_y_px,"1679,1856,2035,2225,2406,2584",catalogue plan,printed centres,ft = (px - 680) / plan_px_per_ft
+nave_col_half,19.45,catalogue plan,nave columns 869 / 1408 px,38.9 ft centres
+nave_col_y_px,"987,1168,1350,1500,1675,1856,2035,2225,2406,2584,2762,2913,3095,3276",catalogue plan,printed centres; 1168 and 3095 interpolated (hidden in booths),entrance screens of 4 columns at 844 and 3424 px
+nave_col_dia,5.0,B00574 / plan dots ~55 px = 4 ft,,photos look bigger than the plan dots; check by camera match
+grade_to_floor,1.2,Drawing No. 5,floor line vs finished grade,
+log_wall_top,19.4,Drawing No. 5,grade y333 to top log y237,5 courses of ~3.9 ft logs
+log_dia,3.9,Drawing No. 5,crib circles ~20 px,
+eave_height,31.0,Drawing No. 5,eave y178 = 31.3 ft,Sanborn says 34 ft to eaves; may be measured from the low south-east grade
+ridge_height,60.0,"joint camera fit B00103+00904+PC1960+PA1956 (59.8, clipped-gable picks)",camera match,"D5 reads 65.3; every photo puts it lower"
+roof_pitch_deg,28.24,derived: eave 31 at 54 ft to ridge 60,,"was 32.4 from D5"
+roof_eave_half,54.0,Drawing No. 5,eave tip x 55 / 600,
+end_overhang,8.5,plat,eaves 226.5 ft vs walls 209.5 ft,upper gable wall jettied over the recessed log corners
+cross_ridge,51.5,Drawing No. 5,cross-gable verge top y78,cross gables on both sides of each end block (B00103; 00904)
+cross_verge_half,60.2,Drawing No. 5 / plat,verge x 20 px; plat eaves 120-121.5 ft,
+cross_half_width,31.0,camera match B00103 + 00904,fits 30.5-32.9 in every run,"cross gable spans the whole end block plus ~6 ft overhang each way; rake feet at eave level"
+skylight_half,11.0,Drawing No. 5,skylight x 265-375 px,glazed upper roof each side of ridge
+window_sill,10.7,Drawing No. 5,y 280,ground-storey windows ~2.5 x 5 ft
+window_head,15.8,Drawing No. 5,y 255,
+end_window_x,"19.5,32.2",catalogue plan + D5,692/869/1409/1587 px; D5 x 155-491,
+door_half,8.0,Drawing No. 5,x 282-361,double doors under transom
+door_head,17.2,Drawing No. 5,y 248,
+balcony_low_z,22.5,Drawing No. 5,rail y 216-227,span +-24 ft
+balcony_high_z,34.0,Drawing No. 5,rail y 161-170,span +-23.6 ft inside the arch
+arch_spring_z,33.0,Drawing No. 5,(200;170),half-span 24 ft
+arch_crown_z,47.5,Drawing No. 5,y 98,
+gallery_z,20.5,"B00574 camera fit 21.1 + B00563 scaled from the two men (20.6-21.2)",camera match + person scale,"was 16 (estimate), then 19.5"
+column_top,45.5,camera match B00574,capital underside 45.6 ft,"prior 46 (estimate)"
+stairs,"709-795 x 1810-2045; 709-795 x 2215-2450; mirrored",catalogue plan,px,4 gallery stairs against the middle walls
+portico,"34 wide x 16 deep (N), 14.7 (S)",catalogue plan + plat,plat 34 ft (NW) / 33 ft (SE),drawn as platform + steps (no roof shown on plan or D5)
+gable_top_half,20.0,photo PA1956 probes,"clipped top corners at x +17.5 / -22.8, y 49.4 / 49.1 on the verge plane","width of the flat clipped top of each end roof"
+porch_plate,28.0,camera match B00103 probe,column tops ~28 ft,log plate on the porch columns; short posts up to the roof
+porch_gallery_z,22.0,B00103 (uncertain),X-pattern rail behind the columns at ~22-26 ft,"modelled as a 6 ft deck along the middle walls; may instead be interior gallery seen through openings"
+cross_belt_z,32.5,camera match probe,32-35 ft,pent/belt course with brackets across the cross-gable face at main eave level
+gallery_rail_top,23.7,"B00574 fit 23.7, B00563 ~23.7",camera match + person scale,X-pattern rail set just behind the column line
+gallery_post_x_px,"578,728,1550,1693",catalogue plan (booth columns),"x -40.9, -30.0, +29.3, +39.6 ft","end-block aisle posts carrying the wide end galleries; B00574 shows one at x -30 rising to ~40 ft"
+gallery_post_y_px,"987,1150,1350,1500,2762,2913,3100,3276",catalogue plan,booth column rows (1500 / 2762 added: B00574 post fits at z ~61),
+jerkin_ridge_z,5.5,photo PA1956,"apex (0, 61.3, 6.7); hip rises ~0.8 ft per ft from the clipped top","z where the end hips meet the ridge (from the north vestibule face)"
+end_ledge_z,-6.15,photos B00103 + PA1956 + author,"strut-carried ledge at the lower floor line reaches the lower balcony front","z of the ledge front (balcony 4 ft out from the end wall at -2.15)"
+cross_gable_jetty,4.0,author + photos,,"cross-gable triangle projects this far past the upper side wall, over the belt course"
+end_gable_jetty,4.0,author,,"upper end wall projects this far around the arch (springing line up to the roof); the arch area stays back"

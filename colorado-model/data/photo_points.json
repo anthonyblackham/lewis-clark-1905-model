@@ -1,0 +1,144 @@
+{
+ "_note": "px in the 1295 x 1600 viewer copy of MCL JWpic-000115; ft = [x, y, z] = plan (u, up from the ground, v); +u (north) is on the viewer's LEFT. PC pier caps; CB the side faces' cornice bottom; AT attic (sign band) top; PE pediment's horizontal cornice bottom; PA pediment apex. PD: the portico projects PD ft in front of the octagon's west face (piers, columns and pediment stand at v = -PD).",
+ "J115": {
+  "cam_uv": [
+   28.0,
+   -45.0
+  ],
+  "points": [
+   {
+    "name": "front, north corner, foot",
+    "px": [
+     445,
+     1262
+    ],
+    "ft": [
+     "F",
+     "0",
+     "-PD"
+    ]
+   },
+   {
+    "name": "front, south corner, foot",
+    "px": [
+     1105,
+     1257
+    ],
+    "ft": [
+     "0",
+     "0",
+     "-PD"
+    ]
+   },
+   {
+    "name": "front, north pier cap",
+    "px": [
+     445,
+     785
+    ],
+    "ft": [
+     "F",
+     "PC",
+     "-PD"
+    ]
+   },
+   {
+    "name": "front, south pier cap",
+    "px": [
+     1105,
+     790
+    ],
+    "ft": [
+     "0",
+     "PC",
+     "-PD"
+    ]
+   },
+   {
+    "name": "north-west diagonal, far corner, foot",
+    "px": [
+     78,
+     1245
+    ],
+    "ft": [
+     "F + CU",
+     "0",
+     "CV"
+    ]
+   },
+   {
+    "name": "north-west diagonal, far corner, cornice bottom",
+    "px": [
+     78,
+     770
+    ],
+    "ft": [
+     "F + CU",
+     "CB",
+     "CV"
+    ]
+   },
+   {
+    "name": "north-west diagonal, far corner, attic top",
+    "px": [
+     80,
+     598
+    ],
+    "ft": [
+     "F + CU",
+     "AT",
+     "CV"
+    ]
+   },
+   {
+    "name": "south-west diagonal, far corner, foot",
+    "px": [
+     1255,
+     1238
+    ],
+    "ft": [
+     "-CU",
+     "0",
+     "CV"
+    ]
+   },
+   {
+    "name": "north-west diagonal, near corner, cornice bottom",
+    "px": [
+     440,
+     768
+    ],
+    "ft": [
+     "F",
+     "CB",
+     "0"
+    ]
+   },
+   {
+    "name": "pediment apex",
+    "px": [
+     795,
+     555
+    ],
+    "ft": [
+     "FC",
+     "PA",
+     "-PD - 0.6"
+    ]
+   },
+   {
+    "name": "pediment cornice, north end",
+    "px": [
+     425,
+     700
+    ],
+    "ft": [
+     "F + 0.6",
+     "PE",
+     "-PD - 0.6"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

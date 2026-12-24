@@ -1,0 +1,58 @@
+{
+"auditorium:A123": [
+1600,
+1150
+],
+"california:JW116": [
+1600,
+1183
+],
+"coos:B132": [
+1600,
+1203
+],
+"fine-arts:J164": [
+1600,
+1093
+],
+"forestry:00904": [
+1600,
+1195
+],
+"hospital:hospital": [
+1400,
+982
+],
+"machinery:JW125": [
+1600,
+868
+],
+"manufactures:JW129": [
+1600,
+1073
+],
+"massachusetts:O24": [
+1600,
+1221
+],
+"mining:JW124": [
+1600,
+1159
+],
+"oregon:BA847": [
+1600,
+1126
+],
+"washington:BB381": [
+1600,
+757
+],
+"washington:JW119": [
+1600,
+1200
+],
+"ywca:UO460": [
+2000,
+900
+]
+}

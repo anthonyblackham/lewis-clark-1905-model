@@ -1,0 +1,9 @@
+{
+ "W": 856,
+ "H": 1059,
+ "cell_ft": 12.0,
+ "x0": 7629790.698892927,
+ "y0": 698773.2661618835,
+ "datum": "city (NAVD88 - 2.10)",
+ "source": "DOGAMI 2019 OLC Metro 3DEP bare earth, via fetch_lidar.py --name viewer_footprint"
+}

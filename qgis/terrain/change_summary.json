@@ -1,0 +1,43 @@
+{
+ "whole model": {
+  "acres": 468.8,
+  "fill_cu_yd": 16670113,
+  "cut_cu_yd": 277009,
+  "added_acres": 425.4,
+  "removed_acres": 28.7,
+  "median_change_ft": 26.9
+ },
+ "1902 lake outline": {
+  "acres": 253.7,
+  "fill_cu_yd": 11656197,
+  "cut_cu_yd": 0,
+  "added_acres": 253.7,
+  "removed_acres": 0.0,
+  "median_change_ft": 28.5
+ },
+ "plan 6 survey (dry land)": {
+  "acres": 107.9,
+  "fill_cu_yd": 1640190,
+  "cut_cu_yd": 262451,
+  "added_acres": 69.2,
+  "removed_acres": 26.0,
+  "median_change_ft": 5.4
+ },
+ "rest": {
+  "acres": 107.2,
+  "fill_cu_yd": 3373726,
+  "cut_cu_yd": 14558,
+  "added_acres": 102.5,
+  "removed_acres": 2.7,
+  "median_change_ft": 22.6
+ },
+ "today_ground_in_lake_outline_median_ft": 34.7,
+ "Blythswood + Westover hills + Scotch Nubbin + Balch Gulch south of the bridge (not in the totals)": {
+  "acres": 115.4,
+  "fill_cu_yd": 569642,
+  "cut_cu_yd": 3005828,
+  "added_acres": 35.4,
+  "removed_acres": 68.2,
+  "median_change_ft": -4.6
+ }
+}

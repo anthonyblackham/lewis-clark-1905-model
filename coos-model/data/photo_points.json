@@ -1,0 +1,500 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in the plan.py frame (x along the front toward the west, z out of the front = north, y up from grade). Main block x +-31, z +-25.2; the bay x +-9.75 to z 34.8",
+ "B132": {
+  "points": [
+   {
+    "name": "front-left corner, dentil foot",
+    "px": [
+     378,
+     455
+    ],
+    "ft": [
+     "-31",
+     "WC-0.7",
+     "25.2"
+    ]
+   },
+   {
+    "name": "front-left corner, board foot",
+    "px": [
+     372,
+     877
+    ],
+    "ft": [
+     "-31",
+     "FL-0.4",
+     "25.2"
+    ]
+   },
+   {
+    "name": "rear-left corner, dentil foot",
+    "px": [
+     276,
+     638
+    ],
+    "ft": [
+     "-31",
+     "WC-0.7",
+     "-25.2"
+    ]
+   },
+   {
+    "name": "rear-left corner, clapboard foot",
+    "px": [
+     267,
+     925
+    ],
+    "ft": [
+     "-31",
+     "FL-0.4",
+     "-25.2"
+    ]
+   },
+   {
+    "name": "front-right corner, dentil foot",
+    "px": [
+     1373,
+     568
+    ],
+    "ft": [
+     "31",
+     "WC-0.7",
+     "25.2"
+    ]
+   },
+   {
+    "name": "left column cap, top outer",
+    "px": [
+     830,
+     617
+    ],
+    "ft": [
+     "-9.8",
+     "FL+CAP",
+     "34.85"
+    ]
+   },
+   {
+    "name": "right column cap, top outer",
+    "px": [
+     1173,
+     642
+    ],
+    "ft": [
+     "9.8",
+     "FL+CAP",
+     "34.85"
+    ]
+   },
+   {
+    "name": "porch floor, front-left",
+    "px": [
+     806,
+     882
+    ],
+    "ft": [
+     "-9.85",
+     "FL",
+     "34.95"
+    ]
+   },
+   {
+    "name": "right column base, outer",
+    "px": [
+     1170,
+     896
+    ],
+    "ft": [
+     "9.8",
+     "FL",
+     "34.85"
+    ]
+   },
+   {
+    "name": "bay front-right, dentil foot",
+    "px": [
+     1183,
+     486
+    ],
+    "ft": [
+     "9.75",
+     "WC-0.7",
+     "34.8"
+    ]
+   },
+   {
+    "name": "bay cornice top, front-left",
+    "px": [
+     808,
+     357
+    ],
+    "ft": [
+     "-11.65",
+     "CT",
+     "36.7"
+    ]
+   },
+   {
+    "name": "bay blocking top, front-left",
+    "px": [
+     815,
+     337
+    ],
+    "ft": [
+     "-11.35",
+     "CT+PH",
+     "36.4"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "L group, frame left at sill",
+    "px": [
+     440,
+     795
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "L group, frame right at sill",
+    "px": [
+     712,
+     795
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "L group, arch top (1st)",
+    "px": [
+     478,
+     582
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "R group, frame left at sill",
+    "px": [
+     1166,
+     826
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "R group, frame right at sill",
+    "px": [
+     1330,
+     826
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "door left, foot",
+    "px": [
+     900,
+     880
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "door right, transom top",
+    "px": [
+     998,
+     662
+    ],
+    "plane": [
+     "z",
+     "25.2"
+    ]
+   },
+   {
+    "name": "flank win 1 top",
+    "px": [
+     356,
+     601
+    ],
+    "plane": [
+     "x",
+     "-31"
+    ]
+   },
+   {
+    "name": "flank win 1 sill",
+    "px": [
+     356,
+     791
+    ],
+    "plane": [
+     "x",
+     "-31"
+    ]
+   },
+   {
+    "name": "flank win 2",
+    "px": [
+     332,
+     700
+    ],
+    "plane": [
+     "x",
+     "-31"
+    ]
+   },
+   {
+    "name": "flank win 3",
+    "px": [
+     313,
+     720
+    ],
+    "plane": [
+     "x",
+     "-31"
+    ]
+   },
+   {
+    "name": "flank win 4",
+    "px": [
+     295,
+     735
+    ],
+    "plane": [
+     "x",
+     "-31"
+    ]
+   },
+   {
+    "name": "flank win 5",
+    "px": [
+     281,
+     745
+    ],
+    "plane": [
+     "x",
+     "-31"
+    ]
+   },
+   {
+    "name": "pedestal 1 top",
+    "px": [
+     404,
+     305
+    ],
+    "plane": [
+     "z",
+     "24.2"
+    ]
+   },
+   {
+    "name": "pedestal 2 top",
+    "px": [
+     785,
+     318
+    ],
+    "plane": [
+     "z",
+     "24.2"
+    ]
+   },
+   {
+    "name": "pedestal 3 top",
+    "px": [
+     1045,
+     352
+    ],
+    "plane": [
+     "z",
+     "24.2"
+    ]
+   },
+   {
+    "name": "pedestal 4 top",
+    "px": [
+     1338,
+     433
+    ],
+    "plane": [
+     "z",
+     "24.2"
+    ]
+   },
+   {
+    "name": "balustrade top at ped 1",
+    "px": [
+     440,
+     350
+    ],
+    "plane": [
+     "z",
+     "24.2"
+    ]
+   }
+  ]
+ },
+ "OC87": {
+  "points": [
+   {
+    "name": "front-left corner, dentil foot",
+    "px": [
+     166,
+     131
+    ],
+    "ft": [
+     "-31",
+     "WC-0.7",
+     "25.2"
+    ]
+   },
+   {
+    "name": "bay back-left, dentil foot",
+    "px": [
+     722,
+     252
+    ],
+    "ft": [
+     "-9.75",
+     "WC-0.7",
+     "25.2"
+    ]
+   },
+   {
+    "name": "bay front-right, dentil foot",
+    "px": [
+     1290,
+     279
+    ],
+    "ft": [
+     "9.75",
+     "WC-0.7",
+     "34.8"
+    ]
+   },
+   {
+    "name": "left column cap, top outer",
+    "px": [
+     913,
+     437
+    ],
+    "ft": [
+     "-9.8",
+     "FL+CAP",
+     "34.85"
+    ]
+   },
+   {
+    "name": "right column cap, top outer",
+    "px": [
+     1280,
+     482
+    ],
+    "ft": [
+     "9.8",
+     "FL+CAP",
+     "34.85"
+    ]
+   },
+   {
+    "name": "L group frame, sill left",
+    "px": [
+     290,
+     682
+    ],
+    "ft": [
+     "-27.375",
+     "FL+4.6",
+     "25.2"
+    ]
+   },
+   {
+    "name": "L group frame, sill right",
+    "px": [
+     690,
+     685
+    ],
+    "ft": [
+     "-12.025",
+     "FL+4.6",
+     "25.2"
+    ]
+   },
+   {
+    "name": "L group 1st arch top",
+    "px": [
+     330,
+     352
+    ],
+    "ft": [
+     "-25.325",
+     "FL+15.75",
+     "25.2"
+    ]
+   },
+   {
+    "name": "flank win near, arch top",
+    "px": [
+     120,
+     378
+    ],
+    "ft": [
+     "-31",
+     "FL+15.75",
+     "19.4"
+    ]
+   },
+   {
+    "name": "flank win near, sill",
+    "px": [
+     124,
+     690
+    ],
+    "ft": [
+     "-31",
+     "FL+4.2",
+     "19.4"
+    ]
+   },
+   {
+    "name": "flank win far, arch top",
+    "px": [
+     48,
+     430
+    ],
+    "ft": [
+     "-31",
+     "FL+15.75",
+     "9.7"
+    ]
+   },
+   {
+    "name": "flank win far, sill",
+    "px": [
+     48,
+     704
+    ],
+    "ft": [
+     "-31",
+     "FL+4.2",
+     "9.7"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

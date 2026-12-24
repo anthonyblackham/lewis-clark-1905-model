@@ -1,0 +1,275 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in the plan.py frame (x toward the apse, z toward the plan's bottom side, y up)",
+ "BB411": {
+  "points": [
+   {
+    "name": "door 1 sill",
+    "px": [
+     368,
+     593
+    ],
+    "ft": [
+     "-55.6",
+     "FL",
+     "HW"
+    ]
+   },
+   {
+    "name": "door 2 sill",
+    "px": [
+     660,
+     618
+    ],
+    "ft": [
+     "22.8",
+     "FL",
+     "HW"
+    ]
+   },
+   {
+    "name": "transept door sill",
+    "px": [
+     917,
+     672
+    ],
+    "ft": [
+     "86.6",
+     "FL",
+     "BW"
+    ]
+   },
+   {
+    "name": "cornice over door 1",
+    "px": [
+     368,
+     440
+    ],
+    "ft": [
+     "-55.6",
+     "EAVE",
+     "HW + 2"
+    ]
+   },
+   {
+    "name": "cornice over door 2",
+    "px": [
+     660,
+     438
+    ],
+    "ft": [
+     "22.8",
+     "EAVE",
+     "HW + 2"
+    ]
+   },
+   {
+    "name": "transept R corner cornice",
+    "px": [
+     1080,
+     428
+    ],
+    "ft": [
+     "110.3",
+     "EAVE",
+     "PW + 2"
+    ]
+   },
+   {
+    "name": "transept tower L dome",
+    "px": [
+     852,
+     254
+    ],
+    "ft": [
+     "68.5",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "transept tower R dome",
+    "px": [
+     1029,
+     242
+    ],
+    "ft": [
+     "103.8",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "pavilion tower A dome",
+    "px": [
+     112,
+     321
+    ],
+    "ft": [
+     "-135.5",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "pavilion tower B dome",
+    "px": [
+     192,
+     314
+    ],
+    "ft": [
+     "-100.7",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "monitor end apex",
+    "px": [
+     1190,
+     262
+    ],
+    "ft": [
+     "MX",
+     "MT",
+     "0"
+    ]
+   },
+   {
+    "name": "monitor L end ridge",
+    "px": [
+     381,
+     322
+    ],
+    "ft": [
+     "ML",
+     "MT",
+     "0"
+    ]
+   }
+  ]
+ },
+ "JW127": {
+  "points": [
+   {
+    "name": "door 1 sill",
+    "px": [
+     388,
+     667
+    ],
+    "ft": [
+     "-55.6",
+     "FL",
+     "HW"
+    ]
+   },
+   {
+    "name": "door 2 sill",
+    "px": [
+     679,
+     701
+    ],
+    "ft": [
+     "22.8",
+     "FL",
+     "HW"
+    ]
+   },
+   {
+    "name": "cornice over door 1",
+    "px": [
+     388,
+     510
+    ],
+    "ft": [
+     "-55.6",
+     "EAVE",
+     "HW + 2"
+    ]
+   },
+   {
+    "name": "cornice over door 2",
+    "px": [
+     679,
+     511
+    ],
+    "ft": [
+     "22.8",
+     "EAVE",
+     "HW + 2"
+    ]
+   },
+   {
+    "name": "transept tower L dome",
+    "px": [
+     883,
+     334
+    ],
+    "ft": [
+     "68.5",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "transept tower R dome",
+    "px": [
+     1067,
+     317
+    ],
+    "ft": [
+     "103.8",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "pavilion tower A dome",
+    "px": [
+     137,
+     380
+    ],
+    "ft": [
+     "-135.5",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "pavilion tower B dome",
+    "px": [
+     215,
+     370
+    ],
+    "ft": [
+     "-100.7",
+     "TD",
+     "TOWER_Z"
+    ]
+   },
+   {
+    "name": "monitor end apex",
+    "px": [
+     1243,
+     342
+    ],
+    "ft": [
+     "MX",
+     "MT",
+     "0"
+    ]
+   },
+   {
+    "name": "monitor L end ridge",
+    "px": [
+     408,
+     380
+    ],
+    "ft": [
+     "ML",
+     "MT",
+     "0"
+    ]
+   }
+  ]
+ }
+}

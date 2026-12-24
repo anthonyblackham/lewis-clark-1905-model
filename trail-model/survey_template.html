@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trail photo survey</title>
+<meta name="claude:search" content="Photo survey of The Trail, the amusement street of the 1905 Lewis and Clark fair in Portland. Each building is listed in street order with its best photographs and a grade for how much can be modeled. Includes the 1905 Sanborn plan and a proposed build order.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6ecc0,#1b2430);--ink:light-dark(#1d2630,#f2ead0);--y:#f2d868;--w:light-dark(#a8c6e4,#2f4d6e);--r:light-dark(#a92338,#ff8f9c);--card:light-dark(#fffaf0,#25303e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Alfa Slab One",Rockwell,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:28px;grid-column:1/-1;margin-top:20px}h3{margin:0;font-size:18px;line-height:1.25;flex:1}
+p{margin:0;max-width:68ch}section>div{max-width:1240px;margin:auto;padding:40px 16px}
+img{display:block;width:100%}
+.top{background:#f2d868;color:#1d2630}.top>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:28px;align-items:center}
+.top p{margin-top:14px;font-size:17px}.k{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}.k b{display:block;font:400 40px/1 "Alfa Slab One",Rockwell,serif}
+.pier{background:var(--w)}.pier h2{margin:0 0 10px}.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-top:22px}
+figure{margin:0}figcaption{font-size:14px;margin-top:6px}figure img{aspect-ratio:3/2;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:18px}
+article{background:var(--card);padding:16px;display:flex;flex-direction:column;gap:10px}
+header{display:flex;gap:10px;align-items:baseline}.n{font-weight:700;color:var(--r)}.n:empty{display:none}
+.g{font-size:13px;font-weight:700;padding:2px 8px;white-space:nowrap;background:#f2d868;color:#1d2630}.g.B{background:#a8c6e4}.g.C{background:#a92338;color:#fff}.g.done{background:#1d2630;color:#fff}
+.s{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:auto}.s a{flex:0 0 88%;scroll-snap-align:start}.s a:only-child{flex-basis:100%}.s img{height:240px;object-fit:contain;background:#0002}
+.last{background:#a92338;color:#fff}.last h2{margin:0 0 16px}ol{margin:0;padding-left:1.3em;max-width:75ch}li{margin-bottom:10px}
+</style></head><body>
+<section class="top"><div><div><h1>What we can rebuild of the Trail</h1>
+<p>Almost every front on the street was photographed. The 1905 Sanborn supplies the party walls, storeys and pier edge, and hillside views show most of the backs and roofs.</p>
+<div class="k"><span><b>{{A}}</b>with close photos</span><span><b>{{B}}</b>with partial views</span><span><b>{{C}}</b>from the plan only</span><span><b>{{done}}</b>already built</span></div></div>
+<a href="img/plan.jpg"><img src="img/plan.jpg" alt="Sanborn plan of the Trail, June 1905"></a></div></section>
+<section class="pier"><div><h2>The pier under it</h2><p>The street and both rows stood on a plank deck on piles. The Sanborn marks the deck at 30 ft and the lake at 18, so the deck stood about 12 ft above the water. Buildings ran out over the lake on open piles, some of them boarded in and plastered.</p>
+<div class="pics">
+<figure><a href="img/deck.jpg"><img src="img/deck.jpg" alt="Deck under construction"></a><figcaption>16 March 1905: the deck half laid, with pile drivers at work.</figcaption></figure>
+<figure><a href="img/rear_e.jpg"><img src="img/rear_e.jpg" alt="East backs over the water"></a><figcaption>East backs, open piles and the beer garden's solid wall.</figcaption></figure>
+<figure><a href="img/rear_w.jpg"><img src="img/rear_w.jpg" alt="West backs from the hill"></a><figcaption>West backs: Deutsches Haus, the long Siberia hall, Fair Japan and the Castle.</figcaption></figure>
+<figure><a href="img/street.jpg"><img src="img/street.jpg" alt="The street looking north"></a><figcaption>Both rows from the shore end, looking to the Government Building.</figcaption></figure></div></div></section>
+<section><div class="grid">{{CARDS}}</div></section>
+<section class="last"><div><h2>Proposed build order</h2><ol>
+<li><strong>Pier and shell.</strong> Deck, piles, stairs and all party walls from the Sanborn, with plain volumes at the right heights. The street photos are matched to this once, so every front shares one scale.</li>
+<li><strong>Bridge end.</strong> Bismarck, Gay Paree, Cafe de la Paix, Jabour's and Radium, facing Deutsches Haus, Haunted Swing, Siberia, Fair Japan and the Castle.</li>
+<li><strong>Middle and shore, east.</strong> Cairo, Cascades, Darkness and Dawn, Diving Elk, Niagara, and the Chutes behind.</li>
+<li><strong>Middle and shore, west.</strong> Incubators, Mirror Maze, Midnight Sun, Temple of Mirth, Galveston and Klondike, around the roast beef stand.</li>
+<li><strong>Off the pier.</strong> Carnival of Venice, then Blue Grotto, Tozier's and the Old Plantation row.</li></ol></div></section>
+</body></html>

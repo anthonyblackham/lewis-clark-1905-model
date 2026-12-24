@@ -1,0 +1,57 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635496.5,
+ "origin_n": 690534.0,
+ "origin_note": "the Trail's frame: u 0, v 0, y 0 = the city datum's zero",
+ "rotation_ccw_deg": -78.73,
+ "glb_axes": "GLB +X = u (south along the bridge), +Y up, +Z = v (west). Metres.",
+ "grade_ft": 0.0,
+ "grade_note": "heights in the GLB are elevations (Sanborn: deck 30, lake 18)",
+ "plan_source": "Sanborn June 1905 sheet 2 and peninsula inset; arcade from MCL JWpic-000171",
+ "outline_2913": [
+  [
+   7635218.89,
+   692211.08
+  ],
+  [
+   7635455.75,
+   691022.46
+  ],
+  [
+   7635406.72,
+   691012.68
+  ],
+  [
+   7635184.9,
+   692125.8
+  ],
+  [
+   7635151.7,
+   692182.4
+  ]
+ ],
+ "open_below_2913": [
+  [
+   [
+    7635218.89,
+    692211.08
+   ],
+   [
+    7635455.75,
+    691022.46
+   ],
+   [
+    7635406.72,
+    691012.68
+   ],
+   [
+    7635184.9,
+    692125.8
+   ],
+   [
+    7635151.7,
+    692182.4
+   ]
+  ]
+ ]
+}

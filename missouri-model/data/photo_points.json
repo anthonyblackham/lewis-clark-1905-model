@@ -1,0 +1,597 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] = plan (u, up from the ground at the wall foot, v); see scripts/plan.py. Portico columns on a circle r 16.9 round the portico centre, at angle (rad) from the +u end (0 = by the right pavilion, pi = by the left); DU, VC = dome axis. Seen from the front, +u (north-east) is on the left: the photos' left pavilion is the east one (u 60.6-75.5). Six columns at 0, 36, 72, 108, 144, 180 deg (00110's five visible columns fit at 3/40/75/110/150 deg when free).",
+ "M110": {
+  "cam_uv": [
+   100,
+   -60
+  ],
+  "points": [
+   {
+    "name": "EAST pavilion, front-left corner, cornice top",
+    "px": [
+     290,
+     503
+    ],
+    "ft": [
+     "75.5",
+     "CT",
+     "20.8"
+    ]
+   },
+   {
+    "name": "EAST pavilion, front-right corner, cornice top",
+    "px": [
+     575,
+     519
+    ],
+    "ft": [
+     "60.6",
+     "CT",
+     "20.8"
+    ]
+   },
+   {
+    "name": "EAST pavilion, front-left corner, ground",
+    "px": [
+     300,
+     1019
+    ],
+    "ft": [
+     "75.5",
+     "0",
+     "20.8"
+    ]
+   },
+   {
+    "name": "EAST pavilion, front-right corner, ground",
+    "px": [
+     575,
+     1018
+    ],
+    "ft": [
+     "60.6",
+     "0",
+     "20.8"
+    ]
+   },
+   {
+    "name": "WEST pavilion, front-right corner, cornice top",
+    "px": [
+     1432,
+     592
+    ],
+    "ft": [
+     "0",
+     "CT",
+     "20.8"
+    ]
+   },
+   {
+    "name": "WEST pavilion, front-right corner, ground",
+    "px": [
+     1430,
+     993
+    ],
+    "ft": [
+     "0",
+     "0",
+     "20.8"
+    ]
+   },
+   {
+    "name": "column 1, capital top",
+    "px": [
+     690,
+     575
+    ],
+    "ft": [
+     "37.7+16.9*cs(0.0000)",
+     "CC",
+     "18.6-16.9*sn(0.0000)"
+    ]
+   },
+   {
+    "name": "column 1, base",
+    "px": [
+     690,
+     930
+    ],
+    "ft": [
+     "37.7+16.9*cs(0.0000)",
+     "CB",
+     "18.6-16.9*sn(0.0000)"
+    ]
+   },
+   {
+    "name": "column 2, capital top",
+    "px": [
+     812,
+     548
+    ],
+    "ft": [
+     "37.7+16.9*cs(0.6283)",
+     "CC",
+     "18.6-16.9*sn(0.6283)"
+    ]
+   },
+   {
+    "name": "column 2, base",
+    "px": [
+     812,
+     935
+    ],
+    "ft": [
+     "37.7+16.9*cs(0.6283)",
+     "CB",
+     "18.6-16.9*sn(0.6283)"
+    ]
+   },
+   {
+    "name": "column 3, capital top",
+    "px": [
+     1003,
+     540
+    ],
+    "ft": [
+     "37.7+16.9*cs(1.2566)",
+     "CC",
+     "18.6-16.9*sn(1.2566)"
+    ]
+   },
+   {
+    "name": "column 3, base",
+    "px": [
+     1003,
+     935
+    ],
+    "ft": [
+     "37.7+16.9*cs(1.2566)",
+     "CB",
+     "18.6-16.9*sn(1.2566)"
+    ]
+   },
+   {
+    "name": "column 4, capital top",
+    "px": [
+     1173,
+     555
+    ],
+    "ft": [
+     "37.7+16.9*cs(1.8850)",
+     "CC",
+     "18.6-16.9*sn(1.8850)"
+    ]
+   },
+   {
+    "name": "column 4, base",
+    "px": [
+     1173,
+     915
+    ],
+    "ft": [
+     "37.7+16.9*cs(1.8850)",
+     "CB",
+     "18.6-16.9*sn(1.8850)"
+    ]
+   },
+   {
+    "name": "column 5, capital top",
+    "px": [
+     1237,
+     587
+    ],
+    "ft": [
+     "37.7+16.9*cs(2.5133)",
+     "CC",
+     "18.6-16.9*sn(2.5133)"
+    ]
+   },
+   {
+    "name": "column 5, base",
+    "px": [
+     1237,
+     910
+    ],
+    "ft": [
+     "37.7+16.9*cs(2.5133)",
+     "CB",
+     "18.6-16.9*sn(2.5133)"
+    ]
+   },
+   {
+    "name": "lantern top, axis",
+    "px": [
+     768,
+     133
+    ],
+    "ft": [
+     "DU",
+     "LT",
+     "VC"
+    ]
+   },
+   {
+    "name": "dome crown (lantern foot), axis",
+    "px": [
+     768,
+     172
+    ],
+    "ft": [
+     "DU",
+     "DC",
+     "VC"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "dome foot, left edge",
+    "px": [
+     600,
+     330
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "dome foot, right edge",
+    "px": [
+     935,
+     330
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "drum (arcade) left edge at mid-height",
+    "px": [
+     548,
+     395
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "drum right edge",
+    "px": [
+     985,
+     395
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "drum foot at the axis (roof line)",
+    "px": [
+     768,
+     445
+    ],
+    "plane": [
+     "x",
+     "DU"
+    ]
+   },
+   {
+    "name": "dome springing at the axis side",
+    "px": [
+     600,
+     330
+    ],
+    "plane": [
+     "x",
+     "DU"
+    ]
+   },
+   {
+    "name": "lantern left",
+    "px": [
+     748,
+     150
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "lantern right",
+    "px": [
+     790,
+     150
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "flagpole top",
+    "px": [
+     768,
+     20
+    ],
+    "plane": [
+     "z",
+     "VC"
+    ]
+   },
+   {
+    "name": "portico balustrade top, middle",
+    "px": [
+     1003,
+     378
+    ],
+    "plane": [
+     "x",
+     "37.7"
+    ]
+   },
+   {
+    "name": "portico entablature top, middle",
+    "px": [
+     1003,
+     480
+    ],
+    "plane": [
+     "x",
+     "37.7"
+    ]
+   },
+   {
+    "name": "east pavilion attic top (segmental pediment top) at its front",
+    "px": [
+     437,
+     395
+    ],
+    "plane": [
+     "z",
+     "20.8"
+    ]
+   },
+   {
+    "name": "porch floor at the steps' top, middle",
+    "px": [
+     880,
+     938
+    ],
+    "plane": [
+     "x",
+     "37.7"
+    ]
+   }
+  ]
+ },
+ "M114": {
+  "cam_uv": [
+   -25,
+   -48
+  ],
+  "points": [
+   {
+    "name": "EAST pavilion, front-left corner, cornice top",
+    "px": [
+     108,
+     614
+    ],
+    "ft": [
+     "75.5",
+     "CT",
+     "20.8"
+    ]
+   },
+   {
+    "name": "WEST pavilion, front-left corner, cornice top",
+    "px": [
+     950,
+     563
+    ],
+    "ft": [
+     "15",
+     "CT",
+     "20.8"
+    ]
+   },
+   {
+    "name": "WEST pavilion, front-right corner, cornice top",
+    "px": [
+     1258,
+     530
+    ],
+    "ft": [
+     "0",
+     "CT",
+     "20.8"
+    ]
+   },
+   {
+    "name": "WEST pavilion, front-right corner, ground",
+    "px": [
+     1257,
+     1105
+    ],
+    "ft": [
+     "0",
+     "0",
+     "20.8"
+    ]
+   },
+   {
+    "name": "column 1, capital top",
+    "px": [
+     241,
+     641
+    ],
+    "ft": [
+     "37.7+16.9*cs(D1)",
+     "CC",
+     "18.6-16.9*sn(D1)"
+    ]
+   },
+   {
+    "name": "column 1, base",
+    "px": [
+     241,
+     971
+    ],
+    "ft": [
+     "37.7+16.9*cs(D1)",
+     "CB",
+     "18.6-16.9*sn(D1)"
+    ]
+   },
+   {
+    "name": "column 2, capital top",
+    "px": [
+     283,
+     595
+    ],
+    "ft": [
+     "37.7+16.9*cs(D2)",
+     "CC",
+     "18.6-16.9*sn(D2)"
+    ]
+   },
+   {
+    "name": "column 2, base",
+    "px": [
+     283,
+     979
+    ],
+    "ft": [
+     "37.7+16.9*cs(D2)",
+     "CB",
+     "18.6-16.9*sn(D2)"
+    ]
+   },
+   {
+    "name": "column 3, capital top",
+    "px": [
+     325,
+     656
+    ],
+    "ft": [
+     "37.7+16.9*cs(D3)",
+     "CC",
+     "18.6-16.9*sn(D3)"
+    ]
+   },
+   {
+    "name": "column 3, base",
+    "px": [
+     325,
+     964
+    ],
+    "ft": [
+     "37.7+16.9*cs(D3)",
+     "CB",
+     "18.6-16.9*sn(D3)"
+    ]
+   },
+   {
+    "name": "column 4, capital top",
+    "px": [
+     448,
+     587
+    ],
+    "ft": [
+     "37.7+16.9*cs(D4)",
+     "CC",
+     "18.6-16.9*sn(D4)"
+    ]
+   },
+   {
+    "name": "column 4, base",
+    "px": [
+     448,
+     991
+    ],
+    "ft": [
+     "37.7+16.9*cs(D4)",
+     "CB",
+     "18.6-16.9*sn(D4)"
+    ]
+   },
+   {
+    "name": "column 5, capital top",
+    "px": [
+     668,
+     598
+    ],
+    "ft": [
+     "37.7+16.9*cs(D5)",
+     "CC",
+     "18.6-16.9*sn(D5)"
+    ]
+   },
+   {
+    "name": "column 5, base",
+    "px": [
+     668,
+     995
+    ],
+    "ft": [
+     "37.7+16.9*cs(D5)",
+     "CB",
+     "18.6-16.9*sn(D5)"
+    ]
+   },
+   {
+    "name": "column 6, capital top",
+    "px": [
+     822,
+     618
+    ],
+    "ft": [
+     "37.7+16.9*cs(D6)",
+     "CC",
+     "18.6-16.9*sn(D6)"
+    ]
+   },
+   {
+    "name": "column 6, base",
+    "px": [
+     822,
+     985
+    ],
+    "ft": [
+     "37.7+16.9*cs(D6)",
+     "CB",
+     "18.6-16.9*sn(D6)"
+    ]
+   },
+   {
+    "name": "lantern top, axis",
+    "px": [
+     822,
+     113
+    ],
+    "ft": [
+     "DU",
+     "LT",
+     "VC"
+    ]
+   },
+   {
+    "name": "dome crown (lantern foot), axis",
+    "px": [
+     822,
+     165
+    ],
+    "ft": [
+     "DU",
+     "DC",
+     "VC"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

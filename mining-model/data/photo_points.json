@@ -1,0 +1,612 @@
+{
+ "M864": {
+  "mirrored": false,
+  "note": "front (south) and east end from the south-east, 19 Mar 1905",
+  "points": [
+   {
+    "name": "ridge E end",
+    "px": [
+     955,
+     258
+    ],
+    "ft": [
+     "RL",
+     "RIDGE",
+     "D/2"
+    ]
+   },
+   {
+    "name": "SE eave tip",
+    "px": [
+     1001,
+     345
+    ],
+    "ft": [
+     "W2+OV",
+     "EAVE",
+     "D+OV"
+    ]
+   },
+   {
+    "name": "NE wall base",
+    "px": [
+     1535,
+     751
+    ],
+    "ft": [
+     "W2",
+     0,
+     0
+    ]
+   },
+   {
+    "name": "SE wall base",
+    "px": [
+     990,
+     762
+    ],
+    "ft": [
+     "W2",
+     0,
+     "D"
+    ]
+   },
+   {
+    "name": "E door head",
+    "px": [
+     1317,
+     585
+    ],
+    "ft": [
+     "W2",
+     "DH",
+     "ED"
+    ]
+   },
+   {
+    "name": "mid oculus",
+    "px": [
+     350,
+     558
+    ],
+    "ft": [
+     0,
+     "OC",
+     "D"
+    ]
+   },
+   {
+    "name": "E pier base",
+    "px": [
+     466,
+     736
+    ],
+    "ft": [
+     "EH",
+     0,
+     "D+EP"
+    ]
+   },
+   {
+    "name": "win TL",
+    "px": [
+     545,
+     507
+    ],
+    "ft": [
+     "WA",
+     "WT",
+     "D"
+    ]
+   },
+   {
+    "name": "win BL",
+    "px": [
+     545,
+     574
+    ],
+    "ft": [
+     "WA",
+     "WS",
+     "D"
+    ]
+   },
+   {
+    "name": "win TR",
+    "px": [
+     823,
+     466
+    ],
+    "ft": [
+     "WB",
+     "WT",
+     "D"
+    ]
+   },
+   {
+    "name": "win BR",
+    "px": [
+     823,
+     544
+    ],
+    "ft": [
+     "WB",
+     "WS",
+     "D"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "E win 0",
+    "px": [
+     1135,
+     458
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   },
+   {
+    "name": "E win 1",
+    "px": [
+     1246,
+     458
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   },
+   {
+    "name": "E win 2",
+    "px": [
+     1265,
+     458
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   },
+   {
+    "name": "E win 3",
+    "px": [
+     1358,
+     458
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   },
+   {
+    "name": "E win 4",
+    "px": [
+     1377,
+     458
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   },
+   {
+    "name": "E win 5",
+    "px": [
+     1458,
+     458
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   },
+   {
+    "name": "E win sill",
+    "px": [
+     1300,
+     555
+    ],
+    "plane": [
+     "x",
+     "W2"
+    ]
+   }
+  ]
+ },
+ "JW124": {
+  "mirrored": false,
+  "note": "front (south) from the south-east, fair time",
+  "points": [
+   {
+    "name": "SE wall base",
+    "px": [
+     1403,
+     745
+    ],
+    "ft": [
+     "W2",
+     0,
+     "D"
+    ]
+   },
+   {
+    "name": "NE wall base",
+    "px": [
+     1499,
+     745
+    ],
+    "ft": [
+     "W2",
+     0,
+     0
+    ]
+   },
+   {
+    "name": "NE eave tip",
+    "px": [
+     1550,
+     511
+    ],
+    "ft": [
+     "W2+OV",
+     "EAVE",
+     "-OV"
+    ]
+   },
+   {
+    "name": "E door head",
+    "px": [
+     1466,
+     610
+    ],
+    "ft": [
+     "W2",
+     "DH",
+     "ED"
+    ]
+   },
+   {
+    "name": "mid oculus",
+    "px": [
+     590,
+     573
+    ],
+    "ft": [
+     0,
+     "OC",
+     "D"
+    ]
+   },
+   {
+    "name": "E pier base",
+    "px": [
+     777,
+     747
+    ],
+    "ft": [
+     "EH",
+     0,
+     "D+EP"
+    ]
+   },
+   {
+    "name": "W pier base",
+    "px": [
+     440,
+     750
+    ],
+    "ft": [
+     "-EH",
+     0,
+     "D+EP"
+    ]
+   },
+   {
+    "name": "SW wall base",
+    "px": [
+     33,
+     760
+    ],
+    "ft": [
+     "-W2",
+     0,
+     "D"
+    ]
+   },
+   {
+    "name": "SW eave tip",
+    "px": [
+     12,
+     563
+    ],
+    "ft": [
+     "-W2-OV",
+     "EAVE",
+     "D+OV"
+    ],
+    "off": true
+   },
+   {
+    "name": "SE eave tip",
+    "px": [
+     1478,
+     424
+    ],
+    "ft": [
+     "W2+OV",
+     "EAVE",
+     "D+OV"
+    ]
+   },
+   {
+    "name": "win TL",
+    "px": [
+     865,
+     524
+    ],
+    "ft": [
+     "WA",
+     "WT",
+     "D"
+    ]
+   },
+   {
+    "name": "win TR",
+    "px": [
+     1221,
+     507
+    ],
+    "ft": [
+     "WB",
+     "WT",
+     "D"
+    ]
+   },
+   {
+    "name": "win BL",
+    "px": [
+     866,
+     589
+    ],
+    "ft": [
+     "WA",
+     "WS",
+     "D"
+    ]
+   },
+   {
+    "name": "win BR",
+    "px": [
+     1221,
+     574
+    ],
+    "ft": [
+     "WB",
+     "WS",
+     "D"
+    ]
+   },
+   {
+    "name": "ridge E end",
+    "px": [
+     1150,
+     318
+    ],
+    "ft": [
+     "RL",
+     "RIDGE",
+     "D/2"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "vent top mid",
+    "px": [
+     700,
+     352
+    ],
+    "plane": [
+     "z",
+     "D/2"
+    ]
+   },
+   {
+    "name": "vent W end",
+    "px": [
+     452,
+     386
+    ],
+    "plane": [
+     "z",
+     "D/2"
+    ]
+   },
+   {
+    "name": "vent E end",
+    "px": [
+     1085,
+     318
+    ],
+    "plane": [
+     "z",
+     "D/2"
+    ]
+   },
+   {
+    "name": "plinth top",
+    "px": [
+     1100,
+     700
+    ],
+    "plane": [
+     "z",
+     "D"
+    ]
+   },
+   {
+    "name": "pier top",
+    "px": [
+     777,
+     540
+    ],
+    "plane": [
+     "z",
+     "D+EP"
+    ]
+   },
+   {
+    "name": "man feet",
+    "px": [
+     703,
+     800
+    ],
+    "plane": [
+     "y",
+     0
+    ]
+   }
+  ]
+ },
+ "CAT": {
+  "mirrored": true,
+  "note": "Official Catalogue view. Stored as the 'corrected' (flipped) crop; solved flipped back, i.e. as printed: front and WEST end from the south-west, spring 1905, before the Oregon wing. px are in the stored image.",
+  "points": [
+   {
+    "name": "SW wall base",
+    "px": [
+     1304,
+     632
+    ],
+    "ft": [
+     "-W2",
+     0,
+     "D"
+    ]
+   },
+   {
+    "name": "NW wall base",
+    "px": [
+     1475,
+     604
+    ],
+    "ft": [
+     "-W2",
+     0,
+     0
+    ]
+   },
+   {
+    "name": "SW eave tip",
+    "px": [
+     1400,
+     300
+    ],
+    "ft": [
+     "-W2-OV",
+     "EAVE",
+     "D+OV"
+    ]
+   },
+   {
+    "name": "NW eave tip",
+    "px": [
+     1525,
+     415
+    ],
+    "ft": [
+     "-W2-OV",
+     "EAVE",
+     "-OV"
+    ]
+   },
+   {
+    "name": "mid oculus",
+    "px": [
+     512,
+     465
+    ],
+    "ft": [
+     0,
+     "OC",
+     "D"
+    ]
+   },
+   {
+    "name": "W win in TL",
+    "px": [
+     825,
+     414
+    ],
+    "ft": [
+     "-WA",
+     "WT",
+     "D"
+    ]
+   },
+   {
+    "name": "W win out TR",
+    "px": [
+     1110,
+     400
+    ],
+    "ft": [
+     "-WB",
+     "WT",
+     "D"
+    ]
+   },
+   {
+    "name": "W win in BL",
+    "px": [
+     825,
+     483
+    ],
+    "ft": [
+     "-WA",
+     "WS",
+     "D"
+    ]
+   },
+   {
+    "name": "W win out BR",
+    "px": [
+     1110,
+     479
+    ],
+    "ft": [
+     "-WB",
+     "WS",
+     "D"
+    ]
+   },
+   {
+    "name": "ridge W end",
+    "px": [
+     1092,
+     208
+    ],
+    "ft": [
+     "-RL",
+     "RIDGE",
+     "D/2"
+    ]
+   },
+   {
+    "name": "SE eave tip",
+    "px": [
+     33,
+     450
+    ],
+    "ft": [
+     "W2+OV",
+     "EAVE",
+     "D+OV"
+    ]
+   }
+  ]
+ }
+}

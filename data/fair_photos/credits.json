@@ -1,0 +1,578 @@
+{
+ "Forestry Building": {
+  "f": "forestry-building.jpg",
+  "w": 640,
+  "h": 401,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n110/mode/1up",
+  "t": ""
+ },
+ "Oriental Building": {
+  "f": "oriental-building.jpg",
+  "w": 640,
+  "h": 364,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n124/mode/1up",
+  "t": ""
+ },
+ "Foreign Palace": {
+  "f": "foreign-palace.jpg",
+  "w": 640,
+  "h": 374,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n116/mode/1up",
+  "t": ""
+ },
+ "Agricultural & Horticultural Building": {
+  "f": "agricultural-horticultural-building.jpg",
+  "w": 640,
+  "h": 376,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n93/mode/1up",
+  "t": ""
+ },
+ "Manufacturers, Liberal Arts and Varied Industries Building": {
+  "f": "manufacturers-liberal-arts-and-varied-industries-building.jpg",
+  "w": 640,
+  "h": 370,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n63/mode/1up",
+  "t": ""
+ },
+ "Machinery, Electricity and Transportation Building": {
+  "f": "machinery-electricity-and-transportation-building.jpg",
+  "w": 640,
+  "h": 362,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n83/mode/1up",
+  "t": ""
+ },
+ "Mining Building": {
+  "f": "mining-building.jpg",
+  "w": 640,
+  "h": 362,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/officialcatalogu00lewi/page/n105/mode/1up",
+  "t": ""
+ },
+ "Auditorium": {
+  "f": "auditorium.jpg",
+  "w": 640,
+  "h": 450,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n5/mode/1up",
+  "t": ""
+ },
+ "Administration Building": {
+  "f": "administration-building.jpg",
+  "w": 640,
+  "h": 446,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n38/mode/1up",
+  "t": ""
+ },
+ "Fine Arts Building": {
+  "f": "fine-arts-building.jpg",
+  "w": 640,
+  "h": 444,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n33/mode/1up",
+  "t": ""
+ },
+ "Y. W. C. A. Building": {
+  "f": "y-w-c-a-building.jpg",
+  "w": 640,
+  "h": 448,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n59/mode/1up",
+  "t": ""
+ },
+ "Oregon Building": {
+  "f": "oregon-building.jpg",
+  "w": 640,
+  "h": 488,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n18/mode/1up",
+  "t": ""
+ },
+ "California Building": {
+  "f": "california-building.jpg",
+  "w": 640,
+  "h": 485,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n19/mode/1up",
+  "t": ""
+ },
+ "Washington Building": {
+  "f": "washington-building.jpg",
+  "w": 640,
+  "h": 369,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n20/mode/1up",
+  "t": "With the California Building at right"
+ },
+ "Missouri Building": {
+  "f": "missouri-building.jpg",
+  "w": 640,
+  "h": 505,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n22/mode/1up",
+  "t": ""
+ },
+ "Massachusetts Building": {
+  "f": "massachusetts-building.jpg",
+  "w": 640,
+  "h": 488,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n23/mode/1up",
+  "t": ""
+ },
+ "New York Building": {
+  "f": "new-york-building.jpg",
+  "w": 640,
+  "h": 467,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n24/mode/1up",
+  "t": ""
+ },
+ "Idaho Building": {
+  "f": "idaho-building.jpg",
+  "w": 640,
+  "h": 319,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n21/mode/1up",
+  "t": ""
+ },
+ "Utah Building": {
+  "f": "utah-building.jpg",
+  "w": 640,
+  "h": 286,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n21/mode/1up",
+  "t": ""
+ },
+ "Illinois Building": {
+  "f": "illinois-building.jpg",
+  "w": 640,
+  "h": 447,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n52/mode/1up",
+  "t": "The porch at right, beside the Lincoln Homestead"
+ },
+ "Colorado Building": {
+  "f": "colorado-building.jpg",
+  "w": 640,
+  "h": 442,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n55/mode/1up",
+  "t": ""
+ },
+ "Lincoln Homestead": {
+  "f": "lincoln-homestead.jpg",
+  "w": 640,
+  "h": 507,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C592aa70e-21d6-4de3-b9b3-d287fca80f3d",
+  "t": "The Illinois building's porch at right"
+ },
+ "Maine State Building": {
+  "f": "maine-state-building.jpg",
+  "w": 640,
+  "h": 505,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cee372227-d3b8-4469-a75b-bbf328fd4d7d",
+  "t": ""
+ },
+ "U. S. Government Building": {
+  "f": "u-s-government-building.jpg",
+  "w": 640,
+  "h": 490,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/lewisclarkcente00lewi/page/n7/mode/1up",
+  "t": ""
+ },
+ "U. S. Life Saving Station": {
+  "f": "u-s-life-saving-station.jpg",
+  "w": 640,
+  "h": 447,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n31/mode/1up",
+  "t": ""
+ },
+ "Alaska Building": {
+  "f": "alaska-building.jpg",
+  "w": 640,
+  "h": 470,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n29/mode/1up",
+  "t": ""
+ },
+ "Forestry and Irrigation Building": {
+  "f": "forestry-and-irrigation-building.jpg",
+  "w": 640,
+  "h": 447,
+  "c": "Printed view, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi/page/n30/mode/1up",
+  "t": ""
+ },
+ "Piehl's Peninsula Restaurant": {
+  "f": "piehl-s-peninsula-restaurant.jpg",
+  "w": 576,
+  "h": 366,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b216_00484",
+  "t": ""
+ },
+ "Water Schutes": {
+  "f": "water-schutes.jpg",
+  "w": 640,
+  "h": 446,
+  "c": "City of Portland Archives & Records Center, A2004-002",
+  "s": "https://efiles.portlandoregon.gov/record/4396562/",
+  "t": ""
+ },
+ "Bismark Restaurant": {
+  "f": "bismark-restaurant.jpg",
+  "w": 515,
+  "h": 372,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_00111",
+  "t": ""
+ },
+ "Jarbour's Cafe": {
+  "f": "jarbour-s-cafe.jpg",
+  "w": 617,
+  "h": 482,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b225_00645",
+  "t": "Staff of the Café de la Paix, the name on its front"
+ },
+ "Jarbour's Animal Show": {
+  "f": "jarbour-s-animal-show.jpg",
+  "w": 596,
+  "h": 465,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b144_H00529",
+  "t": ""
+ },
+ "Streets of Cairo and Oriental Village": {
+  "f": "streets-of-cairo-and-oriental-village.jpg",
+  "w": 538,
+  "h": 434,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_00112",
+  "t": ""
+ },
+ "Diving Elks": {
+  "f": "diving-elks.jpg",
+  "w": 531,
+  "h": 405,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_Z01513",
+  "t": "With the sign for Princess Trixie, the educated horse"
+ },
+ "Bolossy Kiralfy's Carnival of Venice": {
+  "f": "bolossy-kiralfy-s-carnival-of-venice.jpg",
+  "w": 640,
+  "h": 502,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C94be9f59-b345-4ef1-b13c-592dcfed18f8",
+  "t": ""
+ },
+ "Temple of Mirth": {
+  "f": "temple-of-mirth.jpg",
+  "w": 640,
+  "h": 445,
+  "c": "City of Portland Archives & Records Center, A2004-002",
+  "s": "https://efiles.portlandoregon.gov/record/4396564/",
+  "t": ""
+ },
+ "Alaska Klondike": {
+  "f": "alaska-klondike.jpg",
+  "w": 553,
+  "h": 423,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b216_00474",
+  "t": "A crowd watching the ramp act"
+ },
+ "Japanese Village": {
+  "f": "japanese-village.jpg",
+  "w": 518,
+  "h": 422,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b225_00644",
+  "t": "The Fair Japan Restaurant and its staff"
+ },
+ "Bridge of Nations": {
+  "f": "bridge-of-nations.jpg",
+  "w": 640,
+  "h": 475,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C3bd64d6f-a6ab-499d-be8c-ca7f3ae45fb3",
+  "t": "Looking to the Government Building"
+ },
+ "Haunted Castle": {
+  "f": "haunted-castle.jpg",
+  "w": 450,
+  "h": 640,
+  "c": "City of Portland Archives & Records Center, A2004-002",
+  "s": "https://efiles.portlandoregon.gov/record/4396565/",
+  "t": ""
+ },
+ "Infant Incubator": {
+  "f": "infant-incubator.jpg",
+  "w": 640,
+  "h": 421,
+  "c": "Oregon State University Special Collections & Archives",
+  "s": "https://www.flickr.com/photos/osucommons/3620315940/",
+  "t": ""
+ },
+ "Davenport's Farm": {
+  "f": "davenport-s-farm.jpg",
+  "w": 640,
+  "h": 495,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C97c92ab8-59b3-49a8-a117-9f7f25eb22ac",
+  "t": ""
+ },
+ "American Inn": {
+  "f": "american-inn.jpg",
+  "w": 640,
+  "h": 360,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cd29f5fcd-1851-49ef-9023-f1fcfe00c386",
+  "t": ""
+ },
+ "Aeronautic Concourse": {
+  "f": "aeronautic-concourse.jpg",
+  "w": 554,
+  "h": 554,
+  "c": "Library of Congress, Prints & Photographs Division",
+  "s": "https://www.loc.gov/item/2002722167/",
+  "t": "The entrance, with Baldwin's airship coming in"
+ },
+ "Coos County Exhibit": {
+  "f": "coos-county-exhibit.jpg",
+  "w": 525,
+  "h": 385,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_00132",
+  "t": ""
+ },
+ "National Cash Register": {
+  "f": "national-cash-register.jpg",
+  "w": 640,
+  "h": 439,
+  "c": "City of Portland Archives & Records Center, A2004-002",
+  "s": "https://efiles.portlandoregon.gov/record/4396520/",
+  "t": ""
+ },
+ "Burns Cottage": {
+  "f": "burns-cottage.jpg",
+  "w": 640,
+  "h": 466,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cdfed5415-52aa-4f64-93d0-ba220d293ad6",
+  "t": ""
+ },
+ "Main Entrance": {
+  "f": "main-entrance.jpg",
+  "w": 640,
+  "h": 500,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C0ef79a28-77f1-4bb9-a274-6b8a031e81c2",
+  "t": ""
+ },
+ "Lake Shore Esplanade": {
+  "f": "lake-shore-esplanade.jpg",
+  "w": 640,
+  "h": 461,
+  "c": "City of Portland Archives & Records Center, A2004-002",
+  "s": "https://efiles.portlandoregon.gov/record/2778251/",
+  "t": "With the Band Stand across the water"
+ },
+ "Sunken Gardens": {
+  "f": "sunken-gardens.jpg",
+  "w": 640,
+  "h": 504,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cb95247f6-f734-4eca-9258-a967dceb327e",
+  "t": ""
+ },
+ "Band Stand": {
+  "f": "band-stand.jpg",
+  "w": 617,
+  "h": 469,
+  "c": "Angelus Studio, University of Oregon Libraries, Special Collections & University Archives (PH037)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b216_00891",
+  "t": ""
+ },
+ "Emergency Hospital": {
+  "f": "emergency-hospital.jpg",
+  "w": 640,
+  "h": 449,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C3e4eaea9-3044-4c5e-b4ef-ac50c410df81",
+  "t": ""
+ },
+ "Igorrote Village": {
+  "f": "igorrote-village.jpg",
+  "w": 640,
+  "h": 503,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C166e0fba-aea3-4a44-b6f9-89212eb0e073",
+  "t": "September 1905: Igorot men on the stone platform, women by the huts"
+ },
+ "Experimental Gardens": {
+  "f": "experimental-gardens.jpg",
+  "w": 259,
+  "h": 257,
+  "c": "Library of Congress, Prints & Photographs Division",
+  "s": "https://www.loc.gov/item/2022654047/",
+  "t": "Looking over the gardens to the Trail and Government Building"
+ },
+ "Grand Stairway": {
+  "f": "grand-stairway.jpg",
+  "w": 640,
+  "h": 521,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C23bc7f47-7b2c-4f4a-b2b1-bf4d54f42214",
+  "t": "Still being built"
+ },
+ "Masonic Building": {
+  "f": "masonic-building.jpg",
+  "w": 640,
+  "h": 506,
+  "c": "Multnomah County Library",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C7afcd115-cca6-4ccd-85e2-3c1e8e371b53",
+  "t": ""
+ },
+ "statue 1": {
+  "f": "statue-1.jpg",
+  "w": 620,
+  "h": 640,
+  "c": "Multnomah County Library, JWpic-000141",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C641c4380-7f9f-412d-8563-6d85031656b9",
+  "t": ""
+ },
+ "statue 2": {
+  "f": "statue-2.jpg",
+  "w": 532,
+  "h": 640,
+  "c": "Multnomah County Library, JWpic-000140",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C5a6865b2-13cb-4b9e-a7c5-9c5de30eeeec",
+  "t": ""
+ },
+ "statue 3": {
+  "f": "statue-3.jpg",
+  "w": 479,
+  "h": 640,
+  "c": "Multnomah County Library, JWpic-000139",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C649a18e7-7cff-4fce-a9c0-8ee7a84b169e",
+  "t": ""
+ },
+ "statue 4": {
+  "f": "statue-4.jpg",
+  "w": 493,
+  "h": 640,
+  "c": "Multnomah County Library, JWpic-000142",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C31d3aeb8-a153-4421-8dd6-c6050103ee69",
+  "t": ""
+ },
+ "statue 5": {
+  "f": "statue-5.jpg",
+  "w": 640,
+  "h": 502,
+  "c": "Multnomah County Library, JWpic-000143",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cc7224a5b-4094-43b0-b009-6fb2b8859880",
+  "t": ""
+ },
+ "statue 6": {
+  "f": "statue-6.jpg",
+  "w": 640,
+  "h": 532,
+  "c": "Multnomah County Library, JWpic-000144",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C594836a5-6cb4-403f-a286-f624e2843864",
+  "t": ""
+ },
+ "statue 7": {
+  "f": "statue-7.jpg",
+  "w": 640,
+  "h": 447,
+  "c": "Sights and Scenes at the Lewis and Clark Centennial Exposition, Robert A. Reid, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi",
+  "t": ""
+ },
+ "statue 8": {
+  "f": "statue-8.jpg",
+  "w": 640,
+  "h": 440,
+  "c": "Sights and Scenes at the Lewis and Clark Centennial Exposition, Robert A. Reid, 1905",
+  "s": "https://archive.org/details/sightsscenesatle00lewi",
+  "t": ""
+ },
+ "statue 9": {
+  "f": "statue-9.jpg",
+  "w": 640,
+  "h": 455,
+  "c": "Angelus Studio, University of Oregon Libraries, PH037_b225_00788",
+  "s": "https://oregondigital.org/catalog?q=PH037_b225_00788",
+  "t": ""
+ },
+ "statue 10": {
+  "f": "statue-10.jpg",
+  "w": 640,
+  "h": 344,
+  "c": "Angelus Studio, University of Oregon Libraries, PH037_b228_Z01503 (detail)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_Z01503",
+  "t": ""
+ },
+ "statue 11": {
+  "f": "statue-11.jpg",
+  "w": 567,
+  "h": 640,
+  "c": "Multnomah County Library, JWpic-000114 (detail)",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C1021fd41-ca89-4818-ad34-c724ed4e2f65",
+  "t": ""
+ },
+ "statue 12": {
+  "f": "statue-12.jpg",
+  "w": 640,
+  "h": 487,
+  "c": "Angelus Studio, University of Oregon Libraries, PH037_b228_00110",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_00110",
+  "t": ""
+ },
+ "statue 13": {
+  "f": "statue-13.jpg",
+  "w": 224,
+  "h": 156,
+  "c": "Library of Congress, Prints & Photographs Division, 2022654027 (detail)",
+  "s": "https://www.loc.gov/item/2022654027/",
+  "t": ""
+ },
+ "statue 14": {
+  "f": "statue-14.jpg",
+  "w": 237,
+  "h": 98,
+  "c": "Multnomah County Library, JWpic-000147 (detail)",
+  "s": "https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7C3bd64d6f-a6ab-499d-be8c-ca7f3ae45fb3",
+  "t": ""
+ },
+ "statue 15": {
+  "f": "statue-15.jpg",
+  "w": 586,
+  "h": 284,
+  "c": "Angelus Studio, University of Oregon Libraries, PH037_b228_00002 (detail)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_00002",
+  "t": "One of the pair"
+ },
+ "statue 16": {
+  "f": "statue-15.jpg",
+  "w": 586,
+  "h": 284,
+  "c": "Angelus Studio, University of Oregon Libraries, PH037_b228_00002 (detail)",
+  "s": "https://oregondigital.org/catalog?q=PH037_b228_00002",
+  "t": "One of the pair"
+ }
+}

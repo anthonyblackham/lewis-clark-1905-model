@@ -1,0 +1,50 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635991.94,
+ "origin_n": 689902.13,
+ "rotation_ccw_deg": 0.0,
+ "grade_ft": 0.0,
+ "glb_axes": "GLB +X = east, +Y up (city datum, ft*0.3048), +Z = south. Metres.",
+ "ground_cover": {
+  "site": "Main Fair Site",
+  "grass_source": "qgis\\landscape_draft.gpkg",
+  "grass_sqft": 244650,
+  "path_sqft": 648536,
+  "triangles": 55466
+ },
+ "note": "walkways draped on the fair-time ground; no grading of their own here (the hillside walks are graded by lakefront-model/out/placement.json)",
+ "walks": [
+  {
+   "name": "Astor Drive",
+   "kind": "road",
+   "width_ft": 24.0,
+   "length_ft": 159,
+   "source": "author's trace",
+   "triangles": 54
+  },
+  {
+   "name": "",
+   "kind": "walk",
+   "width_ft": 16.0,
+   "length_ft": 58,
+   "source": "author's trace",
+   "triangles": 28
+  },
+  {
+   "name": "St. Helens Road",
+   "kind": "road",
+   "width_ft": 24.0,
+   "length_ft": 3126,
+   "source": "author's trace",
+   "triangles": 1046
+  },
+  {
+   "name": "Thurman Street",
+   "kind": "road",
+   "width_ft": 24.0,
+   "length_ft": 3099,
+   "source": "author's trace",
+   "triangles": 78
+  }
+ ]
+}

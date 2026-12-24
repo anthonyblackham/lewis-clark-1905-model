@@ -1,0 +1,534 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z]: x = plan u (east), y up from the verandah floor, z = plan v (south, toward the hill) - a right-handed frame. B930 shows the lake front (north) obliquely from the east, the east side receding at left; B053 the same front square-on across the lake. J171 = MCL JWpic-000171 (the hillside aerial): the back (south) side from the hill, looking north.",
+ "B930": {
+  "points": [
+   {
+    "name": "SE pavilion SE corner, cornice foot",
+    "px": [
+     400.5,
+     627.5
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "171"
+    ]
+   },
+   {
+    "name": "NE pavilion NE corner, cornice foot",
+    "px": [
+     1207,
+     640
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "-146"
+    ]
+   },
+   {
+    "name": "east bay S corner, pediment base",
+    "px": [
+     775,
+     620
+    ],
+    "ft": [
+     "217",
+     "EC",
+     "46"
+    ]
+   },
+   {
+    "name": "east bay N corner, pediment base",
+    "px": [
+     960,
+     620
+    ],
+    "ft": [
+     "217",
+     "EC",
+     "-19"
+    ]
+   },
+   {
+    "name": "east porch S column, base",
+    "px": [
+     835,
+     750
+    ],
+    "ft": [
+     "235.2",
+     "0",
+     "41.5"
+    ]
+   },
+   {
+    "name": "east porch N column, base",
+    "px": [
+     995,
+     750
+    ],
+    "ft": [
+     "235.2",
+     "0",
+     "-14.6"
+    ]
+   },
+   {
+    "name": "east porch S column, capital",
+    "px": [
+     835,
+     672
+    ],
+    "ft": [
+     "235.2",
+     "PC",
+     "41.5"
+    ]
+   },
+   {
+    "name": "east porch N column, capital",
+    "px": [
+     995,
+     672
+    ],
+    "ft": [
+     "235.2",
+     "PC",
+     "-14.6"
+    ]
+   },
+   {
+    "name": "SE pavilion hip apex",
+    "px": [
+     446,
+     571
+    ],
+    "ft": [
+     "188",
+     "HA",
+     "148"
+    ]
+   },
+   {
+    "name": "NE pavilion hip apex",
+    "px": [
+     1112.5,
+     595
+    ],
+    "ft": [
+     "189",
+     "HA",
+     "-124"
+    ]
+   }
+  ],
+  "probe": []
+ },
+ "B053": {
+  "points": [
+   {
+    "name": "SE pavilion SE corner, cornice foot",
+    "px": [
+     446,
+     471.7
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "171"
+    ]
+   },
+   {
+    "name": "NE pavilion NE corner, cornice foot",
+    "px": [
+     1269.3,
+     463.3
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "-146"
+    ]
+   },
+   {
+    "name": "east bay S corner, pediment base",
+    "px": [
+     782.7,
+     456
+    ],
+    "ft": [
+     "217",
+     "EC",
+     "46"
+    ]
+   },
+   {
+    "name": "east bay N corner, pediment base",
+    "px": [
+     955,
+     456
+    ],
+    "ft": [
+     "217",
+     "EC",
+     "-19"
+    ]
+   },
+   {
+    "name": "east porch S column, base",
+    "px": [
+     786.7,
+     571.7
+    ],
+    "ft": [
+     "235.2",
+     "0",
+     "41.5"
+    ]
+   },
+   {
+    "name": "east porch N column, base",
+    "px": [
+     953,
+     566
+    ],
+    "ft": [
+     "235.2",
+     "0",
+     "-14.6"
+    ]
+   },
+   {
+    "name": "east porch S column, capital",
+    "px": [
+     786.7,
+     505
+    ],
+    "ft": [
+     "235.2",
+     "PC",
+     "41.5"
+    ]
+   },
+   {
+    "name": "east porch N column, capital",
+    "px": [
+     953,
+     500
+    ],
+    "ft": [
+     "235.2",
+     "PC",
+     "-14.6"
+    ]
+   },
+   {
+    "name": "verandah SE corner post, base",
+    "px": [
+     382.7,
+     575
+    ],
+    "ft": [
+     "236.5",
+     "0",
+     "190.5"
+    ]
+   },
+   {
+    "name": "verandah NE corner post, base",
+    "px": [
+     1339,
+     563
+    ],
+    "ft": [
+     "236.5",
+     "0",
+     "-163.5"
+    ]
+   },
+   {
+    "name": "SE pavilion hip apex",
+    "px": [
+     515.5,
+     421
+    ],
+    "ft": [
+     "188",
+     "HA",
+     "148"
+    ]
+   },
+   {
+    "name": "NE pavilion hip apex",
+    "px": [
+     1190,
+     417.5
+    ],
+    "ft": [
+     "189",
+     "HA",
+     "-124"
+    ]
+   }
+  ],
+  "probe": []
+ },
+ "J171": {
+  "points": [
+   {
+    "name": "NW (front_w) pavilion hip apex",
+    "px": [
+     348,
+     368
+    ],
+    "ft": [
+     "-196.5",
+     "HA",
+     "-125"
+    ]
+   },
+   {
+    "name": "NE (front_e) pavilion hip apex",
+    "px": [
+     947,
+     367
+    ],
+    "ft": [
+     "189",
+     "HA",
+     "-124"
+    ]
+   },
+   {
+    "name": "centre block pyramid apex",
+    "px": [
+     705,
+     333
+    ],
+    "ft": [
+     "-2",
+     "CA",
+     "-124.5"
+    ],
+    "off": true,
+    "note": "a tall pyramid roof here would show ~50 px above the pediment in 00053 and does not: which roof this is is unresolved"
+   },
+   {
+    "name": "SE (back_e) pavilion hip apex",
+    "px": [
+     1117,
+     403
+    ],
+    "ft": [
+     "187.5",
+     "HA",
+     "148"
+    ]
+   },
+   {
+    "name": "SE verandah roof rail corner",
+    "px": [
+     1268,
+     520
+    ],
+    "ft": [
+     "237",
+     "16.7",
+     "192"
+    ]
+   }
+  ],
+  "probe": [],
+  "cam_uv": [
+   -309.0,
+   671.0
+  ],
+  "cam_note": "camera spot from data/photo_tags.csv mcl-jwpic-000171 (author tag: E 7634174 N 689862, bearing 26), in plan u,v ft; held within ~20 ft"
+ },
+ "J155": {
+  "points": [
+   {
+    "name": "NE pavilion NE corner, cornice foot",
+    "px": [
+     1328.3,
+     212.9
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "-146"
+    ]
+   },
+   {
+    "name": "NE pavilion SE corner, cornice foot",
+    "px": [
+     1093.5,
+     242.9
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "-102"
+    ]
+   },
+   {
+    "name": "SE pavilion NE corner, cornice foot",
+    "px": [
+     292.8,
+     346.9
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "125"
+    ]
+   },
+   {
+    "name": "SE pavilion SE corner, cornice foot",
+    "px": [
+     173.8,
+     360.7
+    ],
+    "ft": [
+     "217",
+     "EP",
+     "171"
+    ]
+   },
+   {
+    "name": "NE pavilion hip apex",
+    "px": [
+     1240.3,
+     165.8
+    ],
+    "ft": [
+     "189",
+     "HA",
+     "-124"
+    ]
+   },
+   {
+    "name": "SE pavilion hip apex",
+    "px": [
+     306.6,
+     304.3
+    ],
+    "ft": [
+     "187.5",
+     "HA",
+     "148"
+    ]
+   },
+   {
+    "name": "E porch N column, base",
+    "px": [
+     707.9,
+     481.5
+    ],
+    "ft": [
+     "235.2",
+     "0",
+     "-14.6"
+    ]
+   },
+   {
+    "name": "E porch S column, base",
+    "px": [
+     486.5,
+     495.0
+    ],
+    "ft": [
+     "235.2",
+     "0",
+     "41.5"
+    ]
+   },
+   {
+    "name": "E porch N column, capital",
+    "px": [
+     703.3,
+     368.3
+    ],
+    "ft": [
+     "235.2",
+     "PC",
+     "-14.6"
+    ]
+   },
+   {
+    "name": "E porch S column, capital",
+    "px": [
+     480.0,
+     388.3
+    ],
+    "ft": [
+     "235.2",
+     "PC",
+     "41.5"
+    ]
+   },
+   {
+    "name": "verandah NE corner column, base",
+    "px": [
+     1438.6,
+     436.1
+    ],
+    "ft": [
+     "236.5",
+     "0",
+     "-163.5"
+    ]
+   },
+   {
+    "name": "verandah NE corner, roof edge",
+    "px": [
+     1433.1,
+     345.3
+    ],
+    "ft": [
+     "238",
+     "VR",
+     "-165"
+    ]
+   },
+   {
+    "name": "verandah SE corner column, base",
+    "px": [
+     67.3,
+     520.9
+    ],
+    "ft": [
+     "235.5",
+     "0",
+     "190.5"
+    ]
+   },
+   {
+    "name": "range cornice N of the porch",
+    "px": [
+     1070.5,
+     267.6
+    ],
+    "ft": [
+     "212",
+     "ER",
+     "-92"
+    ]
+   },
+   {
+    "name": "range cornice S of the porch",
+    "px": [
+     301.2,
+     358.8
+    ],
+    "ft": [
+     "211",
+     "ER",
+     "124"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

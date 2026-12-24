@@ -1,0 +1,66 @@
+feature_id,gp_no,part,kind,eave_ft,top_ft,roof,stories,px_x,px_y,size_px,basis,source,note
+21,6,main,hall,40,60,gable,1=2,,,,sanborn,"Sanborn sheet 1: 40' to eaves, 60' to top of roof",end wings 1=1 1/2 (lower) not modelled separately
+95,4,main,hall,52,84,hip,2 / ends 1=3,,,,sanborn,"Sanborn sheet 1: 52' to eaves, 84' to top of roof; balconies 2 storeys",
+95,4,dome,dome,84,150,dome,,3257,4506,270,sanborn,"Sanborn: circle 'DOME 15? FT, translucent fabric roof' (read as 150 ft)",ribbed dome (b225 00761); height read from a smudged figure
+61,5,main,hall,48,48,flat,1=2,,,,sanborn,Sanborn: 48' to top of roof,flat-topped with a parapet and flag row (b228 00126)
+111,3,main,hall,46,56,gable,2=4 centre,,,,sanborn,"Sanborn: 46' to eaves, 56' to top of roof",
+111,3,tower,tower,46,102,pyramid,5,3773,5491,48,sanborn,Sanborn: TOWERS 102',entrance tower pair (b228 Z01530)
+111,3,tower,tower,46,102,pyramid,5,4128,5591,48,sanborn,Sanborn: TOWERS 102',
+111,3,tower,tower,40,76,pyramid,3,4423,5051,55,sanborn,"Sanborn: TOWERS 76', open 3rd",corner tower
+111,3,tower,tower,40,76,pyramid,3,4583,5296,55,sanborn,"Sanborn: TOWERS 76', open 3rd",corner tower
+111,3,tower,tower,40,76,pyramid,3,3323,5791,55,sanborn,"Sanborn: TOWERS 76', open 3rd",corner tower
+111,3,tower,tower,40,76,pyramid,3,3488,6026,55,sanborn,"Sanborn: TOWERS 76', open 3rd",corner tower
+128,2,main,hall,40,68,gable,2,,,,sanborn,"Sanborn: 40' to eaves, 68' to top of roof and small towers",glazed barrel vault (b225 00715) drawn as a gable
+128,2,tower,tower,40,68,dome,3,4275,6135,40,sanborn,Sanborn: small towers (68' with the roof),ribbed domes (b225 00715)
+128,2,tower,tower,40,68,dome,3,4365,6080,40,sanborn,Sanborn: small towers,
+128,2,tower,tower,40,68,dome,3,4790,5805,40,sanborn,Sanborn: small towers,
+128,2,tower,tower,40,68,dome,3,4875,5745,40,sanborn,Sanborn: small towers,
+128,2,tower,tower,40,68,dome,3,5110,6105,40,sanborn,Sanborn: small towers,
+128,2,tower,tower,40,68,dome,3,5035,6165,40,sanborn,Sanborn: small towers,
+128,2,tower,tower,40,68,dome,3,4525,6505,40,sanborn,Sanborn: small towers,
+128,2,tower,tower,40,68,dome,3,4600,6445,40,sanborn,Sanborn: small towers,
+142,1,main,hall,34,66,gable,1=2 1/2 centre / 2 aisles,,,,sanborn,"Sanborn: built mostly of logs, 34' to eaves, 66' to ridge",
+38,7,main,hall,36,56,hip,1=2,,,,sanborn,"Sanborn: 36' to eaves, 56' to top of roof",
+39,8,main,hall,30,46,hip,2 / stage 1=2,,,,storeys,Sanborn: 2 storeys (no height printed),height estimated from storeys
+154,10,main,building,40,56,hip,1=3 centre / 1=2 arms,,,,storeys,Sanborn: centre 1=3; arms 1=2; corner towers 3; octagonal tower 4,height estimated from storeys
+154,10,tower,tower,40,50,dome,3,4299,6811,38,storeys,Sanborn: corner tower 3 storeys,Mission towers (b225 Z01546)
+154,10,tower,tower,40,50,dome,3,4459,6811,38,storeys,Sanborn: corner tower 3 storeys,
+154,10,tower,tower,40,50,dome,3,4104,6996,38,storeys,Sanborn: corner tower 3 storeys,
+154,10,tower,tower,40,50,dome,3,4104,7171,38,storeys,Sanborn: corner tower 3 storeys,
+154,10,tower,tower,50,62,dome,4,4644,7011,40,storeys,Sanborn: octagonal tower 4 storeys,
+150,11,main,building,28,40,hip,2,,,,storeys,Sanborn: 2 storeys,height estimated from storeys
+365,12,main,building,26,34,flat,1=2 / wings 1,,,,storeys,Sanborn: 1=2 rotunda; wings 1,height estimated from storeys
+365,12,dome,dome,34,52,dome,,3756,3330,75,storeys,Sanborn: circular rotunda,glass dome (b228 00110); height estimated
+84,13,main,building,28,40,hip,2,,,,storeys,Sanborn: 2 storeys,
+120,15,main,building,30,44,hip,2,,,,storeys,Sanborn: 2 storeys (wings 1),two-storey portico (b228 00096)
+146,16,main,building,16,22,hip,1,,,,sanborn,Sanborn: 16' to eaves; hollow artificial stone walls,
+98,17,main,building,28,40,hip,2,,,,storeys,Sanborn: 2 storeys,
+92,19,main,building,26,38,hip,1=2 / wings 1 1/2,,,,storeys,Sanborn: 1=2; wings 1 1/2,hipped roofs (b228 00048)
+91,21,main,building,28,40,hip,1=2 / 2,,,,storeys,Sanborn: 1=2 and 2,
+94,22,main,building,14,22,hip,1,,,,storeys,Sanborn: 1 storey,
+46,23,main,building,16,26,hip,1,,,,storeys,Sanborn: 1 storey (octagonal),
+114,9,main,building,30,44,hip,1=2 centre / 2,,,,storeys,Sanborn: centre 1=2; wings 2,Ionic portico (b228 00095)
+328,39,main,building,28,40,hip,2 / corners 3,,,,storeys,"Sanborn: 2 storeys, corner pavilions 3, kitchen 1=1 1/2",ring of wings round courts drawn as one roof; corner pavilions not modelled
+345,41,main,hall,45,75,gable,1=3 centre / 1=2 / 2,,,,storeys,Sanborn: centre 1=3 (truss roof); wings 1=2 and 2,height estimated from storeys
+345,41,tower,tower,45,255,pyramid,,1091,1568,40,sanborn,Sanborn inset: TOWER 255',lantern towers (b228 Z01557)
+345,41,tower,tower,45,255,pyramid,,1103,2366,40,sanborn,Sanborn inset: TOWER 255',
+345,41,dome,dome,45,95,dome,,775,2575,180,photo,Sanborn inset: semicircular apse 1=2 at each end,ribbed dome off one gable end (b225 00778; b228 Z01557 puts it at the left end seen from the court = south); height estimated
+342,41,main,colonnade,30,30,flat,1,,,,storeys,Sanborn: peristyle 35' wide; staff columns,column height estimated
+348,41,main,colonnade,30,30,flat,1,,,,storeys,Sanborn: peristyle 35' wide; staff columns,column height estimated
+343,44,main,building,30,40,gable,1=2 / 1=1 1/2,,,,storeys,Sanborn: 1=2 and 1=1 1/2,
+349,43,main,building,30,40,gable,1=2 / 1=1 1/2,,,,storeys,Sanborn: 1=2 and 1=1 1/2,
+341,150,main,building,28,36,gable,1=2,,,,storeys,Sanborn: 1=2; painted canvas clad,
+360,42,main,building,26,36,gable,2 / boat house 1 / tower 4,,,,storeys,Sanborn: 2 storeys; boat house 1; 4-storey tower,lookout tower not modelled
+351,151,main,building,14,22,gable,1,,,,storeys,Sanborn: 1 storey,
+193,55,main,building,26,36,hip,2 / rest 1=2,,,,storeys,Sanborn: 2 storeys; restaurant 1=2,
+193,55,tower,tower,26,46,dome,2,359,1718,40,storeys,Sanborn: round corner turret marked 2,two round corner turrets: fits the twin-cupola restaurant (b228 00111)
+193,55,tower,tower,26,46,dome,2,400,1924,40,storeys,Sanborn: round corner turret marked 2,
+240,72,main,building,26,36,hip,2 / rest 1=2,,,,storeys,Sanborn: 2 storeys; restaurant and cafe 1=2,
+203,57,main,building,26,36,hip,1=2 / 2,,,,storeys,Sanborn: 1=2 and 2,
+205,58,main,building,20,30,gable,1=1 1/2 / front 1=3,,,,storeys,Sanborn: arena 1=1 1/2; front 1=3,
+317,110,main,building,45,55,gable,1=3,,,,storeys,Sanborn: Air-ships house 1=3,
+101,154,main,building,26,36,hip,2,,,,storeys,Sanborn: 2 storeys (open 2nd),
+103,111,main,building,20,20,flat,1=1 1/2,,,,storeys,Sanborn: 1=1 1/2,flat roof with balustrade (b228 00132)
+56,112,main,building,16,26,hip,1,,,,storeys,Sanborn: 1 storey,
+140,23,main,bandstand,14,26,dome,1,,,,photo,Sanborn: 1 storey (octagonal),domed bandstand (b228 00136)
+109,20,main,building,14,24,gable,1 on platform,,,,storeys,Sanborn: 1 storey on a platform on posts,

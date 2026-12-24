@@ -1,0 +1,949 @@
+﻿id,buildings,exhibits,places,view,confidence,lead,themes,not_fair,note,cam_x,cam_y,cam_bearing,reviewed
+loc-olmsted-2399-0219,,,,,,,,1,,,,,2026-11-18 20:45
+loc-stereo-2002709466-1,82; 4; 3,,,view,sure,,,,,7637106,689310,345,2026-11-17 22:34
+loc-stereo-2002709466-2,82; 4; 3,,,view,sure,,,,,,,,2026-11-17 22:34
+loc-stereo-2002710220-1,82,,,exterior,sure,,,,,7637133,689323,327,2026-11-17 22:35
+loc-stereo-2002710220-2,82,,,view,sure,,,,,,,,2026-11-17 22:35
+loc-stereo-2002722167,110,,,exterior,sure,1,balloon aerials,,,7635182,690200,326,2026-11-17 22:29
+loc-stereo-2002722168,110; 41,,,view,,,balloon aerials,,,7634973,690218,354,2026-11-17 22:31
+loc-stereo-2002722169,110,,,view,probable,,balloon aerials,,,,,,2026-11-17 22:33
+loc-stereo-2003673127-1,1,,,exterior,sure,,,,,,,,2026-11-17 22:28
+loc-stereo-2003673127-2,1,,,exterior,sure,,,,,,,,2026-11-17 22:28
+loc-stereo-2003673128-1,1,,,interior/exhibit,sure,,,,,,,,2026-11-17 22:36
+loc-stereo-2003673128-2,1,,,interior/exhibit,sure,,,,,,,,2026-11-17 22:36
+loc-stereo-2004679456-1,4,cat:550-3,,interior/exhibit,sure,,,,,,,,2026-11-17 22:36
+loc-stereo-2004679456-2,4,cat:550-3,,interior/exhibit,sure,,,,,,,,2026-11-17 22:37
+loc-stereo-2005696159-1,110,,,view,sure,,balloon aerials,,,7634962,690403,12,2026-11-17 22:36
+loc-stereo-2005696159-2,110,,,view,sure,,balloon aerials,,,,,,2026-11-17 22:36
+loc-stereo-2005697028-1,,,,interior/exhibit,,,,,,,,,2026-11-17 22:33
+loc-stereo-2005697028-2,,,,interior/exhibit,,,,,,,,,2026-11-17 22:34
+loc-stereo-2022653972,60,,,exterior,sure,,,,,7635633,690629,10,2026-11-17 20:48
+loc-stereo-2022653973,,,Sacajawea Statue,view,sure,,,,,7636537,690216,146,2026-11-17 20:50
+loc-stereo-2022653974,,,,aerial,,,,,,7636033,688804,20,2026-11-17 20:51
+loc-stereo-2022653976,82; 4,,,exterior,sure,,,,,7637143,689299,317,2026-11-17 20:51
+loc-stereo-2022653977,84,,,night,probable,,night,,,,,,2026-11-17 20:52
+loc-stereo-2022653978,,,,night,,,night,,,,,,2026-11-17 20:53
+loc-stereo-2022653979,77,,,night,sure,,night,,,,,,2026-11-17 20:53
+loc-stereo-2022653980,f140,,,aerial,sure,,,,,7635867,690597,105,2026-11-17 20:54
+loc-stereo-2022653981,60,,,event/people,sure,,,,Camel Parade,,,,2026-11-17 20:56
+loc-stereo-2022653982,1,,,exterior,,,,,,,,,2026-11-17 20:56
+loc-stereo-2022653983,2; 1,,,exterior,sure,,,,,7636357,689303,354,2026-11-17 20:57
+loc-stereo-2022653984,11,,,exterior,sure,,gardens,,,7636095,690156,167,2026-11-17 20:59
+loc-stereo-2022653985,11; 10,,,exterior,sure,,gardens,,,7635655,690230,135,2026-11-17 21:02
+loc-stereo-2022653986,3; 11,,,view,sure,,,,,7636279,690385,177,2026-11-17 21:07
+loc-stereo-2022653987,2; 3,,,exterior,sure,,,,,7636406,689253,32,2026-11-17 21:08
+loc-stereo-2022653988,3,conc:61,,view,probable,,gardens,,,7635334,689757,97,2026-11-17 21:16
+loc-stereo-2022653989,4; f299; f297,,,view,sure,,,,,7635324,689725,78,2026-11-17 21:20
+loc-stereo-2022653990,41; 84,,,view,sure,,,,,7636299,690635,324,2026-11-17 21:22
+loc-stereo-2022653991,,,,interior/exhibit,,,,,,,,,2026-11-17 21:22
+loc-stereo-2022653992,10,,,exterior,,,,,,,,,2026-11-17 21:24
+loc-stereo-2022653993,41; 10,,,aerial,,,,,,7637728,688948,316,2026-11-17 21:25
+loc-stereo-2022653994,,,,view,,,,,,7634623,689947,95,2026-11-17 21:26
+loc-stereo-2022653995,4,cat:550-13,,interior/exhibit,probable,,,,,,,,2026-11-17 21:28
+loc-stereo-2022653996,89; 41,,,view,sure,,gardens,,,7636938,689706,321,2026-11-17 21:29
+loc-stereo-2022653997,76; 77; 41; 11,,,view,sure,,,,,7636150,689908,330,2026-11-17 21:31
+loc-stereo-2022653998,110,,,view,,,balloon aerials,,,7634912,690231,13,2026-11-17 21:31
+loc-stereo-2022653999,10,,,interior/exhibit,sure,,,,,,,,2026-11-17 21:32
+loc-stereo-2022654000,110,,,view,,,balloon aerials,,,7635024,690367,345,2026-11-17 21:33
+loc-stereo-2022654001,11; 3,,,exterior,sure,,,,,7636456,689881,268,2026-11-17 21:35
+loc-stereo-2022654002,3,,,interior/exhibit,sure,,,,,,,,2026-11-17 21:35
+loc-stereo-2022654004,,,,interior/exhibit,,,,,Vego King,,,,2026-11-17 21:36
+loc-stereo-2022654005,11,,,interior/exhibit,probable,,,,Vego King,,,,2026-11-17 20:28
+loc-stereo-2022654007,10,,,interior/exhibit,sure,,,,,,,,2026-11-17 21:37
+loc-stereo-2022654008,1,,,exterior,sure,,,,,,,,2026-11-17 21:37
+loc-stereo-2022654009,11,,,interior/exhibit,,,,,,,,,2026-11-17 21:37
+loc-stereo-2022654010,17; 19,,,exterior,sure,,,,,7636880,690699,193,2026-11-17 21:38
+loc-stereo-2022654011,3; 4,,,exterior,sure,,,,,7636347,689978,62,2026-11-17 21:39
+loc-stereo-2022654012,3,,,interior/exhibit,,,,,,,,,2026-11-17 21:40
+loc-stereo-2022654013,4,cat:544,,interior/exhibit,probable,,,,,,,,2026-11-17 21:41
+loc-stereo-2022654014,82,,,exterior,sure,,,,,7637052,689440,348,2026-11-17 21:41
+loc-stereo-2022654015,41; 11,,,view,sure,,,,,7636148,689920,321,2026-11-17 21:42
+loc-stereo-2022654016,76,,,view,probable,,,,,7635606,690231,338,2026-11-17 21:43
+loc-stereo-2022654017,77; 76,,,view,sure,,,,,7635361,691042,351,2026-11-17 21:44
+loc-stereo-2022654018,84,,,view,sure,,,,,7635795,691004,131,2026-11-17 21:45
+loc-stereo-2022654019,4,,,interior/exhibit,probable,,,,,,,,2026-11-17 21:46
+loc-stereo-2022654020,10,,,exterior,sure,,,,,7636280,689792,239,2026-11-17 21:47
+loc-stereo-2022654021,4,,,interior/exhibit,probable,,,,,,,,2026-11-17 21:47
+loc-stereo-2022654022,f140; 41,,,view,sure,,,,,7636534,690221,325,2026-11-17 21:49
+loc-stereo-2022654023,3,,,interior/exhibit,probable,,,,,,,,2026-11-17 21:49
+loc-stereo-2022654026,3; 4,,,view,sure,,,,,7636552,689367,44,2026-11-17 21:50
+loc-stereo-2022654027,77; 41,,,night,,,night,,,,,,2026-11-17 20:29
+loc-stereo-2022654028,3,,,night,sure,,night,,,,,,2026-11-17 21:50
+loc-stereo-2022654029,41,,,night,sure,,night,,,7636502,690310,328,2026-11-17 21:50
+loc-stereo-2022654030,41,,,night,sure,,night,,,7636151,689988,332,2026-11-17 21:51
+loc-stereo-2022654031,82,,,night,sure,,night,,,7637055,689404,346,2026-11-17 21:52
+loc-stereo-2022654032,4,,,night,sure,,night,,,7637033,689376,359,2026-11-17 21:53
+loc-stereo-2022654033,4,,,exterior,sure,,,,,,,,2026-11-17 21:53
+loc-stereo-2022654035,11,,,interior/exhibit,probable,,,,,,,,2026-11-17 21:53
+loc-stereo-2022654037,,,,interior/exhibit,,,,,,,,,2026-11-17 21:54
+loc-stereo-2022654038,19,,,exterior,sure,,,,,7636834,690604,26,2026-11-17 21:55
+loc-stereo-2022654039,41; 77; 76,,,aerial,sure,,,,,7637742,689036,316,2026-11-17 21:55
+loc-stereo-2022654040,2; 9; 3; 41,,,view,sure,,,,,7636633,689332,342,2026-11-17 22:20
+loc-stereo-2022654041,,,,view,,,,,,7636546,689376,40,2026-11-17 21:56
+loc-stereo-2022654042,10,,,interior/exhibit,sure,,,,,,,,2026-11-17 21:56
+loc-stereo-2022654044,,,,view,,,,,,7634362,690332,102,2026-11-17 22:22
+loc-stereo-2022654045,5,,,interior/exhibit,probable,,,,,,,,2026-11-17 22:23
+loc-stereo-2022654046,41; 77,,,view,,,balloon aerials,,,,,,2026-11-17 20:46
+loc-stereo-2022654047,76; 41,,,view,sure,,,,,7635384,689776,353,2026-11-17 22:25
+loc-stereo-2022654048,11,,,interior/exhibit,sure,,,,,,,,2026-11-17 22:25
+loc-stereo-2022654049,82; 4,,,exterior,sure,,,,,7637109,689322,338,2026-11-17 21:57
+loc-stereo-2022654050,41,,,view,sure,,,,,7633474,690869,44,2026-11-17 22:26
+loc-stereo-2022654051,77,,,view,sure,,,,,7634878,692513,158,2026-11-17 22:27
+loc-stereo-2022654052,110,,,,sure,,balloon aerials,,,,,,2026-11-17 21:57
+loc-stereo-2022654053,41,,,view,sure,,,,,7636219,690201,339,2026-11-17 21:58
+loc-stereo-2022654054,,,,night,probable,,night,,,7635278,692151,147,2026-11-17 21:59
+loc-stereo-2022654055,3; 89; 51,,,exterior,sure,,,,,7637060,689662,287,2026-11-17 22:28
+loc-stereo-2022654056,76,,,view,sure,,,,,7635591,690214,339,2026-11-17 22:00
+loc-stereo-2022654057,51,,,view,,,statuary,,,7636988,689575,312,2026-11-17 22:01
+loc-stereo-2022654058,f140; 41,,,view,sure,,,,,7636428,690398,333,2026-11-17 22:02
+loc-stereo-2022654059,41; f140,,,view,sure,,crowds,,,7636445,690425,326,2026-11-17 22:03
+mcl-jwpic-000103,f140; 97; 20,,,event/people,,,,,cavalry,7636235,690032,344,2026-11-16 22:24
+mcl-jwpic-000104,89; 3; 4,,,view,sure,,gardens,,,7636863,689736,323,2026-11-16 22:25
+mcl-jwpic-000105,,,,,,,,1,,,,,2026-11-16 22:28
+mcl-jwpic-000106,,,,,,,,1,,,,,2026-11-16 22:30
+mcl-jwpic-000107,41,,,view,sure,,balloon aerials,,,7634883,690244,15,2026-11-16 22:33
+mcl-jwpic-000108,f129,,,exterior,sure,1,,,,7636413,689371,159,2026-11-16 22:40
+mcl-jwpic-000109,153,,,exterior,sure,,,,,7636958,690328,35,2026-11-16 22:44
+mcl-jwpic-000110,15,,,exterior,sure,,,,,7636492,689437,136,2026-11-16 22:49
+mcl-jwpic-000111,f93,,,exterior,,1,,,also know as the Maine State Building,7636928,690590,26,2026-11-16 22:56
+mcl-jwpic-000112,17,,,exterior,sure,,,,,7636758,690440,39,2026-11-16 22:57
+mcl-jwpic-000113,22,,,exterior,sure,1,,,,7636924,690624,141,2026-11-16 22:59
+mcl-jwpic-000114,12,,,exterior,sure,,,,,7637282,689892,115,2026-11-16 23:09
+mcl-jwpic-000115,f46,,,exterior,sure,,,,,7637450,689994,70,2026-11-16 23:15
+mcl-jwpic-000116,10,,,exterior,sure,,,,,7636224,689822,217,2026-11-16 23:17
+mcl-jwpic-000117,21,,,exterior,sure,,,,,7636806,690809,18,2026-11-16 23:19
+mcl-jwpic-000118,19; 21,,,exterior,sure,,,,,7636844,690655,38,2026-11-16 23:21
+mcl-jwpic-000119,11; 19; 21,,,exterior,sure,,,,,7636360,689832,298,2026-11-16 23:26
+mcl-jwpic-000120,9; 1; 13,,,exterior,sure,,,,,7636827,689476,245,2026-11-16 23:27
+mcl-jwpic-000121,82; 13,,,exterior,sure,,,,,7637140,689477,291,2026-11-16 23:28
+mcl-jwpic-000122,82; 13; 9,,,exterior,sure,,construction,,,7637119,689545,232,2026-11-16 23:30
+mcl-jwpic-000123,8,,,exterior,sure,1,,,also called festival hall,7637686,690160,205,2026-11-16 23:32
+mcl-jwpic-000124,7,,,exterior,sure,,,,,7637671,690286,309,2026-11-16 23:33
+mcl-jwpic-000125,6,,,exterior,sure,,,,,7637685,690319,105,2026-11-16 23:34
+mcl-jwpic-000126,1,,,exterior,sure,,,,,7636220,689609,191,2026-11-16 23:36
+mcl-jwpic-000127,2,,,exterior,sure,,,,,7636437,689815,183,2026-11-16 23:38
+mcl-jwpic-000128,3,,,exterior,sure,,,,,7636875,689700,292,2026-11-16 23:39
+mcl-jwpic-000129,5,,,exterior,sure,,,,,7637552,690134,269,2026-11-17 11:41
+mcl-jwpic-000130,4,,,exterior,sure,,,,,7636929,689649,10,2026-11-17 11:42
+mcl-jwpic-000131,4,cat:164,,interior/exhibit,probable,,,,,,,,2026-11-17 11:57
+mcl-jwpic-000132,4,cat:550-13,,interior/exhibit,sure,,exhibits,,,,,,2026-11-17 11:58
+mcl-jwpic-000133,8,,,event/people,,,,,Rose Day Ceremonies,,,,2026-11-17 11:59
+mcl-jwpic-000134,2; 3; 4,,,view,sure,,,,,7636358,690473,151,2026-11-17 12:00
+mcl-jwpic-000135,42; 41,,,exterior,sure,,,,,7634735,692224,238,2026-11-17 12:01
+mcl-jwpic-000136,41,,,night,sure,,night,,,,,,2026-11-17 12:02
+mcl-jwpic-000139,,,William Clark Statue,exterior,sure,,statuary,,,7636632,690190,25,2026-11-17 12:55
+mcl-jwpic-000140,54,,Meriwether Lewis Statue,exterior,sure,,statuary,,,7636535,690119,275,2026-11-17 12:55
+mcl-jwpic-000141,,,Sacajawea Statue,exterior,sure,,statuary,,,7636536,690209,144,2026-11-17 12:57
+mcl-jwpic-000142,51,,,exterior,sure,,statuary,,statue is titled Coming Through the Rye by the artist,7636977,689582,321,2026-11-17 12:59
+mcl-jwpic-000143,52,,,,probable,,,,,,,,2026-11-17 13:06
+mcl-jwpic-000144,,,The Cowboy at Rest Statue,exterior,sure,,,,,,,,2026-11-17 13:07
+mcl-jwpic-000145,11,,Centennial Park,view,sure,,,,,7635755,690067,51,2026-11-17 13:09
+mcl-jwpic-000146,,,Totem Poles,exterior,sure,,,,,7635548,692884,140,2026-11-17 13:11
+mcl-jwpic-000147,77; 41,,,exterior,sure,,crowds,,,7635444,690974,350,2026-11-17 13:12
+mcl-jwpic-000148,76; 41,,,exterior,sure,,crowds,,,7635599,690209,345,2026-11-17 13:13
+mcl-jwpic-000149,76,conc:126,,interior/exhibit,sure,,exhibits,,Igorot Village,7635340,690802,181,2026-11-17 14:37
+mcl-jwpic-000150,41; 76; 39,,,event/people,,,the Trail,,,,,,2026-11-17 14:38
+mcl-jwpic-000151,f299,,,exterior,sure,,,,,7635389,689794,138,2026-11-17 14:47
+mcl-jwpic-000152,32,,,exterior,sure,,,,,7635384,690135,160,2026-11-17 14:48
+mcl-jwpic-000153,60; 2; 41; 76,,,exterior,sure,,,,Oriental Theatre,7635646,690649,16,2026-11-17 14:52
+mcl-jwpic-000154,66; 76,,,exterior,sure,,,,,7635376,690622,200,2026-11-17 15:10
+mcl-jwpic-000155,39,,,exterior,sure,,,,,7634824,690872,227,2026-11-17 15:10
+mcl-jwpic-000156,16,,,interior/exhibit,probable,,exhibits,,,,,,2026-11-17 15:12
+mcl-jwpic-000157,41; 44,,,interior/exhibit,probable,,,,Signal Corps Exhibit,,,,2026-11-17 15:13
+mcl-jwpic-000158,1,,,interior/exhibit,sure,,,,,,,,2026-11-17 15:14
+mcl-jwpic-000159,,,,,,,,,Livestock Show,,,,2026-11-17 15:29
+mcl-jwpic-000160,,,,,,,,,Livestock,,,,2026-11-17 15:58
+mcl-jwpic-000161,,,,,,,,,Livestock,,,,2026-11-17 15:58
+mcl-jwpic-000163,82,,,construction,probable,,,,,,,,2026-11-17 16:01
+mcl-jwpic-000164a,f191,,,exterior,sure,,,,,7635767,689438,273,2026-11-17 16:02
+mcl-jwpic-000164b,16,,,exterior,sure,,,,,7636329,689282,179,2026-11-17 16:03
+mcl-jwpic-000165,22,,,,,,,,alternate ground plan,,,,2026-11-17 16:06
+mcl-jwpic-000166a,110,,,aerial,sure,,balloon aerials,,flight path,,,,2026-11-17 16:08
+mcl-jwpic-000166b,110,,,,,,,,,,,,2026-11-17 16:08
+mcl-jwpic-000167,,,,,,,,1,,,,,2026-11-17 16:09
+mcl-jwpic-000168,110; 41; 39; 84,,,aerial,sure,,balloon aerials,,,,,,2026-11-17 16:10
+mcl-jwpic-000169,,,,,,,,,not on fairgrounds,,,,2026-11-17 19:42
+mcl-jwpic-000170,77; 41,,,view,sure,,Guild's Lake,,,7634887,692505,148,2026-11-17 19:50
+mcl-jwpic-000171,41; 77; 39,,,aerial,sure,,Guild's Lake,,,7634174,689862,26,2026-11-17 19:52
+mcl-jwpic-000866,,,,,,,,1,,,,,2026-11-17 19:53
+mcl-jwpic-000867,,,,,,,,1,,,,,2026-11-17 19:53
+mcl-jwpic-000918a,,,,,,,,1,,,,,2026-11-17 19:53
+mcl-jwpic-000918b,,,,,,,,1,,,,,2026-11-17 15:29
+mcl-jwpic-000919,,,,,,,,1,,,,,2026-11-17 19:53
+mcl-jwpic-000956,,,,,,,,1,,,,,2026-11-17 19:54
+mcl-jwpic-000982,,,,,,,,1,,,,,2026-11-17 19:54
+mcl-jwpic-000984,8,,,,,,,1,,,,,2026-11-17 19:55
+mcl-jwpic-001069,,,,,,,,1,,,,,2026-11-17 20:11
+mcl-jwpic-001070,,,,,,,,1,,,,,2026-11-17 20:11
+mcl-jwpic-001071,,,,event/people,,,,,Henry Walton Goode,,,,2026-11-17 20:11
+mcl-jwpic-001072,,,,event/people,,,,,J.C. Ainsworth,,,,2026-11-17 20:11
+mcl-jwpic-001073,,,,event/people,,,,,J.H. Albert,,,,2026-11-17 20:11
+mcl-jwpic-001074,,,,event/people,,,,,1 / 790 · mcl-jwpic-001074 + − Fit ⇱ Clear Click where the camera stood John Barrett,,,,2026-11-17 20:11
+mcl-jwpic-001075,,,,event/people,,,,,George W. Bates,,,,2026-11-17 20:12
+mcl-jwpic-001076,,,,event/people,,,,,Lincoln Beachley,,,,2026-11-17 20:12
+mcl-jwpic-001077,,,,event/people,,,,,Raphael Beck,,,,2026-11-17 20:13
+mcl-jwpic-001078,,,,event/people,,,,,Bryant B. Brooks,,,,2026-11-17 20:13
+mcl-jwpic-001079,4; 41,,,event/people,,,,,S. R. Burch,,,,2026-11-17 20:13
+mcl-jwpic-001080,,,,event/people,,,,,A. Bush,,,,2026-11-17 20:13
+mcl-jwpic-001081,,,,event/people,,,,,J. M Church,,,,2026-11-17 20:13
+mcl-jwpic-001082,,,,event/people,,,,,Senator Clarence D. Clark,,,,2026-11-17 20:13
+mcl-jwpic-001083,41,,,event/people,,,,,Cecil Clay,,,,2026-11-17 20:13
+mcl-jwpic-001084,,,,event/people,,,,,Samuel Connell,,,,2026-11-17 20:13
+mcl-jwpic-001085,,,,event/people,,,,,George Conser,,,,2026-11-17 20:13
+mcl-jwpic-001086,,,,event/people,,,,,J. C. Cooper,,,,2026-11-17 20:14
+mcl-jwpic-001087,,,,event/people,,,,,Henry Winslow Corbett,,,,2026-11-17 20:14
+mcl-jwpic-001088,21,,,event/people,,,,,John C. Cutler,,,,2026-11-17 20:14
+mcl-jwpic-001089,,,,event/people,,,,,Henry Ladd Corbett,,,,2026-11-17 20:14
+mcl-jwpic-001090,,,,event/people,,,,,W. W. (William Wick) Cotton,,,,2026-11-17 20:14
+mcl-jwpic-001091,,,,event/people,,,,,L.B. Cox,,,,2026-11-17 20:14
+mcl-jwpic-001092,41,,,event/people,,,,,Edward M. Dawson,,,,2026-11-17 20:14
+mcl-jwpic-001093,,,,event/people,,,,,Frank B. Davidson,,,,2026-11-17 20:14
+mcl-jwpic-001094,22,,,event/people,,,,,Charles S. Deneen,,,,2026-11-17 20:14
+mcl-jwpic-001095,,,,event/people,,,,,A. H. Devers,,,,2026-11-17 20:14
+mcl-jwpic-001096,,,,event/people,,,,,M. F. Donahue,,,,2026-11-17 20:15
+mcl-jwpic-001097,,,,event/people,,,,,Henry E. Dosch,,,,2026-11-17 20:15
+mcl-jwpic-001098,15,,,event/people,,,,,William L. Douglas,,,,2026-11-17 20:15
+mcl-jwpic-001099,,,,event/people,,,,,B. F. Dowell,,,,2026-11-17 20:15
+mcl-jwpic-001100,,,,event/people,,,,,Ferdinand Dresser,,,,2026-11-17 20:15
+mcl-jwpic-001101,16,,,event/people,,,,,Frank Vincent DuMond,,,,2026-11-17 20:15
+mcl-jwpic-001103,,,,event/people,,,,,Charles W. Fairbanks,,,,2026-11-17 20:15
+mcl-jwpic-001104,,,,event/people,,,,,William D. Fenton,,,,2026-11-17 20:15
+mcl-jwpic-001105,,,,event/people,,,,,J. Couch Flanders,,,,2026-11-17 15:30
+mcl-jwpic-001106,,,,event/people,,,,,I. N. Fleischner,,,,2026-11-17 15:30
+mcl-jwpic-001107,12,,,event/people,,,,,Joseph W. Folk,,,,2026-11-17 15:30
+mcl-jwpic-001108,41,,,event/people,,,,,Williams C. Fox,,,,2026-11-17 15:30
+mcl-jwpic-001109,,,,event/people,,,,,D.C. Freeman,,,,2026-11-17 15:31
+mcl-jwpic-001110,,,,event/people,,,,,Leo Friede,,,,2026-11-17 15:31
+mcl-jwpic-001111,41,,,event/people,,,,,William M. Geddes,,,,2026-11-17 15:31
+mcl-jwpic-001112,,,,event/people,,,,,Edmond C. Giltner,,,,2026-11-17 15:31
+mcl-jwpic-001113,19,,,event/people,,,,,Frank R. Gooding,,,,2026-11-17 15:32
+mcl-jwpic-001114,,,,event/people,,,,,Theodore Hardee,,,,2026-11-17 15:32
+mcl-jwpic-001115,,,,event/people,,,,,G.Y. Harry,,,,2026-11-17 15:32
+mcl-jwpic-001116,41,,,event/people,,,,,C.H. Hastings,,,,2026-11-17 15:32
+mcl-jwpic-001117,,,,event/people,,,,,Binger Hermann,,,,2026-11-17 15:32
+mcl-jwpic-001118,,,,event/people,,,,,Frank W. Higgins,,,,2026-11-17 15:32
+mcl-jwpic-001119,41,,,event/people,,,,,Frank H. Hitchcock,,,,2026-11-17 15:33
+mcl-jwpic-001120,,,,event/people,,,,,Oskar Huber,,,,2026-11-17 15:33
+mcl-jwpic-001121,,,,event/people,,,,,Charles E. Ladd,,,,2026-11-17 15:33
+mcl-jwpic-001122,,,,event/people,,,,,Dr. Harry Lane,,,,2026-11-17 15:33
+mcl-jwpic-001123,,,,event/people,,,,,Ion Lewis,,,,2026-11-17 15:34
+mcl-jwpic-001124,,,,event/people,,,,,L. Allen Lewis,,,,2026-11-17 15:38
+mcl-jwpic-001125,,,,event/people,,,,,Robert Livingstone,,,,2026-11-17 15:39
+mcl-jwpic-001126,,,,event/people,,,,,Joel M. Long,,,,2026-11-17 15:39
+mcl-jwpic-001127,,,,event/people,,,,,Daniel McAllen,,,,2026-11-17 15:39
+mcl-jwpic-001128,,,,event/people,,,,,Colin H. McIsaac,,,,2026-11-17 15:41
+mcl-jwpic-001129,f46,,,event/people,,,,,Jesse F. McDonald,,,,2026-11-17 15:41
+mcl-jwpic-001130,,,,event/people,,,,,Charles E. McDonell,,,,2026-11-17 15:42
+mcl-jwpic-001131,,,,event/people,,,,,Dr. Kenneth A.J. Mackenzie,,,,2026-11-17 15:42
+mcl-jwpic-001132,,,,event/people,,,,,W. R. Mackenzie,,,,2026-11-17 15:42
+mcl-jwpic-001133,,,,,,,,,Rufus Mallory,,,,2026-11-17 15:42
+mcl-jwpic-001134,,,,event/people,,,,,Albert E. Mead,,,,2026-11-17 15:43
+mcl-jwpic-001135,,,,,,,,,S.M. Mears,,,,2026-11-17 15:43
+mcl-jwpic-001136,,,,event/people,,,,,Frank L. Merrick,,,,2026-11-17 15:43
+mcl-jwpic-001137,41,,,event/people,,,,,William H. Michael,,,,2026-11-17 15:44
+mcl-jwpic-001138,,,,event/people,,,,,John H. Mickey,,,,2026-11-17 15:44
+mcl-jwpic-001139,,,,event/people,,,,,O.L. Miller,,,,2026-11-17 15:44
+mcl-jwpic-001140,,,,event/people,,,,,A.L. Mills,,,,2026-11-17 15:44
+mcl-jwpic-001141,,,,event/people,,,,,John H. Mitchell,,,,2026-11-17 15:44
+mcl-jwpic-001142,,,,event/people,,,,,The Right Reverend D.H. Moore,,,,2026-11-17 15:44
+mcl-jwpic-001143,,,,event/people,,,,,George T. Myers,,,,2026-11-17 15:45
+mcl-jwpic-001144,,,,event/people,,,,,Jefferson Myers,,,,2026-11-17 15:45
+mcl-jwpic-001145,,,,event/people,,,,,John F. O'Shea,,,,2026-11-17 15:45
+mcl-jwpic-001146,,,,event/people,,,,,Clifford J. Owen,,,,2026-11-17 15:45
+mcl-jwpic-001147,,,,event/people,,,,,George C. Pardee,,,,2026-11-17 15:45
+mcl-jwpic-001148,,,,event/people,,,,,B.F. Peters,,,,2026-11-17 15:45
+mcl-jwpic-001149,,,,event/people,,,,,Dr. Dav Raffety,,,,2026-11-17 15:46
+mcl-jwpic-001150,,,,event/people,,,,,James H. Raley,,,,2026-11-17 15:46
+mcl-jwpic-001151,,,,event/people,,,,,Henry E. Reed,,,,2026-11-17 15:46
+mcl-jwpic-001152,,,,event/people,,,,,George W. Riddle,,,,2026-11-17 15:46
+mcl-jwpic-001153,,,,event/people,,,,,Elmore Y. Sarles,,,,2026-11-17 15:46
+mcl-jwpic-001154,41,,,event/people,,,,,John C. Scofield,,,,2026-11-17 15:47
+mcl-jwpic-001155,,,,event/people,,,,,Exposition President H.W. Scott,,,,2026-11-17 15:47
+mcl-jwpic-001156,,,,event/people,,,,,Richard Scott,,,,2026-11-17 15:47
+mcl-jwpic-001157,,,,event/people,,,,,F.A. Spencer,,,,2026-11-17 15:47
+mcl-jwpic-001158,,,,event/people,,,,,James A. Tawney,,,,2026-11-17 15:47
+mcl-jwpic-001159,41,,,event/people,,,,,H. A. Taylor,,,,2026-11-17 15:47
+mcl-jwpic-001160,,,,event/people,,,,,Warren E. Thomas,,,,2026-11-17 15:48
+mcl-jwpic-001161,6,,,event/people,,,,,J. R. Thompson,,,,2026-11-17 15:48
+mcl-jwpic-001162,,,,event/people,,,,,J.K. Toole,,,,2026-11-17 15:48
+mcl-jwpic-001163,41,,,event/people,,,,,Frank W. True,,,,2026-11-17 15:48
+mcl-jwpic-001164,,,,event/people,,,,,John A. Wakefield,,,,2026-11-17 15:48
+mcl-jwpic-001165,,,,event/people,,,,,B. Van Dusen,,,,2026-11-17 15:49
+mcl-jwpic-001166,,,,event/people,,,,,Paul Wessinger,,,,2026-11-17 15:49
+mcl-jwpic-001167,,,,event/people,,,,,William D. Wheelwright,,,,2026-11-17 15:50
+mcl-jwpic-001168,,,,event/people,,,,,Theo. B. Wilcox,,,,2026-11-17 15:50
+mcl-jwpic-001169,,,,event/people,,,,,Frank Williams,,,,2026-11-17 15:50
+mcl-jwpic-001170,,,,event/people,,,,,George H. Williams,,,,2026-11-17 15:50
+mcl-jwpic-001171,,,,event/people,,,,,J.N. Williamson,,,,2026-11-17 15:50
+mcl-jwpic-001172,,,,event/people,,,,,P.L. Willis,,,,2026-11-17 15:51
+mcl-jwpic-001173,,,,event/people,,,,,Reverend J. R. Wilson,,,,2026-11-17 15:51
+mcl-jwpic-001174,,,,event/people,,,,,M.D. Wisdom,,,,2026-11-17 15:51
+mcl-jwpic-001175,,,,event/people,,,,,H. Wittenberg,,,,2026-11-17 15:51
+mcl-jwpic-001176,,,,event/people,,,,,Adolphe Wolfe,,,,2026-11-17 15:51
+mcl-jwpic-001177,,,,event/people,,,,,F. G. Young,,,,2026-11-17 15:56
+mcl-jwpic-001178,,,,event/people,,,,,Joseph Gurney Cannon,,,,2026-11-17 15:57
+mcl-jwpic-001179,,,,event/people,,,,,"George E. Chamberlain, Sr.",,,,2026-11-17 15:57
+mcl-jwpic-001180,41,,,event/people,,,,,Merrit O. Chance,,,,2026-11-17 15:57
+mcl-jwpic-001181,,,,event/people,,,,,Most Reverend A. Christie,,,,2026-11-17 15:57
+mcl-jwpic-001294,,,,,,,,1,,,,,2026-11-17 20:15
+mcl-jwpic-001295,,,,,,,,1,,,,,2026-11-17 20:15
+mcl-jwpic-001296,,,,,,,,1,,,,,2026-11-17 20:15
+mcl-jwpic-001301,,,,,,,,1,,,,,2026-11-17 20:16
+mcl-jwpic-001313,,,,,,,,1,,,,,2026-11-17 20:19
+mcl-jwpic-001313-001,,,,,,,,1,,,,,2026-11-17 20:16
+mcl-jwpic-001313-002,,,,,,,,1,,,,,2026-11-17 20:16
+mcl-jwpic-001316,3,,,interior/exhibit,,,,,British Empire Exhibit,,,,2026-11-17 20:18
+mcl-jwpic-001317,3,,,interior/exhibit,,,,,British Empire Exhibit,,,,2026-11-17 20:19
+mcl-jwpic-001318,3,cat:302,,interior/exhibit,sure,,,,,,,,2026-11-17 20:19
+misc-westover-1921,,,,view,,,,,Westover Terraces,7636233,686640,354,2026-11-18 20:44
+news-oregonian-1905-05-21-p31,,,,,,,,1,,,,,2026-11-18 20:45
+news-oregonian-1907-03-11-p12,41,,,view,,,,,Scotch Nubbin,7634272,687636,1,2026-11-18 20:45
+ohs-ba018041,4; 3,,,view,,,crowds,,,7636840,690494,193,2026-11-17 22:54
+ohs-ba018894,1,,,exterior,sure,,,,,,,,2026-11-17 22:54
+ohs-ba018900,4; 3,,,view,sure,,crowds,,,7636859,690458,207,2026-11-17 22:54
+ohs-ba020845,10,,,exterior,sure,,,,,7636186,689766,223,2026-11-17 22:54
+ohs-ba020846,17,,,exterior,sure,,,,,7636839,690458,4,2026-11-17 22:56
+ohs-ba020847,9,,,exterior,sure,,,,,7636811,689395,262,2026-11-17 22:58
+ohs-ba020848,66,,,event/people,sure,,,,,7635396,690596,203,2026-11-17 22:58
+ohs-ba020849,41,,,view,,,,,,7636060,689970,335,2026-11-18 06:52
+ohs-bb000259,9,,,exterior,sure,,,,,7636775,689458,234,2026-11-18 06:53
+ohs-bb000377,,,,,,,,,,7636435,690232,195,2026-11-18 18:42
+ohs-bb000378,,,,,,,,,,7636337,690072,187,2026-11-18 18:42
+ohs-bb000379,,,,,,,,,,7636513,690253,324,2026-11-18 18:43
+ohs-bb000381,11,,,view,,,,,,7636140,690167,163,2026-11-18 18:44
+ohs-bb000382,82; 9,,,view,sure,,,,,7637113,689667,237,2026-11-18 18:45
+ohs-bb000383,12,,,exterior,sure,,,,,7637297,689937,145,2026-11-18 18:46
+ohs-bb000384,,,,event/people,,,,,German Day,,,,2026-11-18 18:46
+ohs-bb000385,f140; 41; 77,,,view,sure,,,,,7636480,690497,305,2026-11-18 18:47
+ohs-bb000386,1,,,exterior,sure,,,,,,,,2026-11-18 18:48
+ohs-bb000390,76,,,view,sure,,,,,7635579,690215,345,2026-11-18 18:48
+ohs-bb000392,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 18:48
+ohs-bb000393,41,,,view,sure,,,,,7635266,690976,357,2026-11-18 18:49
+ohs-bb000394,9; 3; 2,,,view,sure,,,,,7636824,689653,213,2026-11-18 18:51
+ohs-bb000395,,,,event/people,,,,,,,,,2026-11-18 18:51
+ohs-bb000396,,,,interior/exhibit,,,,,,,,,2026-11-18 18:51
+ohs-bb000397,,,,interior/exhibit,,,,,,,,,2026-11-18 18:51
+ohs-bb000398,,,,interior/exhibit,,,,,,,,,2026-11-18 18:52
+ohs-bb000399,82,,,exterior,sure,,,,,7637036,689399,343,2026-11-18 18:52
+ohs-bb000400,82,,,event/people,sure,,,,,7637026,689459,319,2026-11-18 18:53
+ohs-bb000401,41,,,view,sure,,,,,7636276,690715,334,2026-11-18 18:53
+ohs-bb000403,20; 84,,,view,sure,,gardens,,,7636776,690859,214,2026-11-18 18:55
+ohs-bb000404,3; 4; 41; 89,,,exterior,sure,,gardens,,,7636964,689568,326,2026-11-18 18:56
+ohs-bb000405,89; 51,,,view,sure,,,,,,,,2026-11-18 18:56
+ohs-bb000408,77,,,view,sure,,,,,7633214,690574,69,2026-11-18 18:57
+ohs-bb000409,2; 3; 9,,,exterior,sure,,,,,7636875,689473,265,2026-11-18 18:58
+ohs-bb000410,41,,,view,sure,,,,,7636755,690948,291,2026-11-18 18:58
+ohs-bb000411,2,,,exterior,sure,,,,,7636419,689814,174,2026-11-18 19:02
+ohs-bb000442,1,,,exterior,sure,,,,,,,,2026-11-18 19:02
+ohs-bb000443,1,,,construction,sure,,construction,,,,,,2026-11-18 19:02
+ohs-bb000444,109,,,view,sure,1,Guild's Lake,,Guilds Lake before the fair,7636128,688809,11,2026-11-18 19:05
+ohs-bb000445,,,,view,,,,,,,,,2026-11-18 19:08
+ohs-orglot19-b3-002,5,,,construction,sure,,construction,,,7637022,690204,93,2026-11-18 19:09
+ohs-orglot19-b3-003,2,,,construction,sure,,construction,,,7636253,689717,143,2026-11-18 19:10
+ohs-orglot19-b3-004,4; 5,,,construction,probable,,construction,,,7636650,690151,114,2026-11-18 23:10
+ohs-orglot19-b3-005,1,,,construction,sure,,construction,,,,,,2026-11-18 23:10
+ohs-orglot19-b3-006,4; 5,,,construction,probable,,construction,,,7636440,690328,108,2026-11-18 23:11
+ohs-orglot64-b1f1-001,41; 27,,,interior/exhibit,,,,,,,,,2026-11-18 23:11
+ohs-orglot64-b1f1-002,41,,,interior/exhibit,,,,,,,,,2026-11-18 23:11
+ohs-orglot64-b1f1-003,41; 27,,,interior/exhibit,,,,,,,,,2026-11-18 23:11
+ohs-orglot64-b1f1-004,41,,,interior/exhibit,,,,,,,,,2026-11-18 23:11
+ohs-orglot64-b1f1-005,41,,,interior/exhibit,,,,,,,,,2026-11-18 23:11
+ohs-orglot64-b2-001,,,,,,,,1,,,,,2026-11-18 23:12
+ohs-orglot64-b2-002,,,,,,,Guild's Lake,1,,,,,2026-11-18 23:12
+ohs-orglot64-b2-004,,,,,,,Guild's Lake,1,,,,,2026-11-18 23:12
+ohs-orglot64-b2-005,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-006,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-007,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-008,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-010,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-011,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-012,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-013,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-016,,,,,,,,1,,,,,2026-11-18 21:51
+ohs-orglot64-b2-018,,,,,,,,1,shows pittock mansion,,,,2026-11-18 21:52
+ohs-orglot64-b2-019,,,,,,,,1,,,,,2026-11-18 21:52
+ohs-orglot64-b2-pano,,,,,,,Guild's Lake,1,,,,,2026-11-18 22:12
+ohs-orglot64-b3-018,,,,,,,Guild's Lake,,,,,,2026-11-18 21:52
+ohs-orglot64-b3-019,,,,,,,Guild's Lake,,,,,,2026-11-18 21:53
+ohs-orglot64-b3-020,,,,,,,Guild's Lake,,,,,,2026-11-18 21:53
+ohs-orglot64-b3-021,39,,,view,sure,,,,,7634824,689900,337,2026-11-18 21:53
+ohs-orglot64-b3-022,,,,,,,Guild's Lake,,,,,,2026-11-18 21:54
+ohs-orglot64-b3-023,,,,view,,,Guild's Lake,,,,,,2026-11-18 21:54
+ohs-orglot64-b3-024,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-025,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-026,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-027,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-028,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-029,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-030,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-031,,,,,,,,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-032,,,,,,,,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-033,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-034,,,,,,,,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-035,,,,,,,Guild's Lake,,,,,,2026-11-18 21:55
+ohs-orglot64-b3-040,41,,,construction,sure,,construction,,,7633931,691305,38,2026-11-18 21:56
+ohs-orglot64-b3-041,41,,,view,sure,,,,,7633956,691305,35,2026-11-18 21:56
+ohs-orglot64-b3-042,41; 39,,,view,sure,,,,,7633982,690014,21,2026-11-18 21:57
+ohs-orglot64-b3-043,41,,,view,sure,,,,,7634695,690183,3,2026-11-18 21:57
+ohs-orglot64-b3-044,41,,,view,sure,,,,,7634838,689975,5,2026-11-18 21:58
+ohs-orglot64-b3-045,41; 39,,,view,sure,,,,,7633710,690151,32,2026-11-18 21:59
+ohs-orglot64-b4-001,41,,,view,sure,,,,,7633833,690416,37,2026-11-18 21:59
+ohs-orglot64-b4-002,41; 39,,,view,sure,,,,,7634001,690228,28,2026-11-18 21:59
+ohs-orglot64-b4-003,76; 3; 4; 11,,,view,sure,,,,,7633988,691272,112,2026-11-18 22:01
+ohs-orglot64-b4-004,41; 39,,,view,sure,,,,,7634838,690164,6,2026-11-18 22:01
+ohs-orglot64-b4-005,41,,,view,sure,,,,,7633457,691194,56,2026-11-18 22:02
+ohs-orglot64-b4-006,77; 3; 4; 41,,,view,sure,,,,,7634941,692477,151,2026-11-18 22:11
+ohs-orhi36769,,,,view,sure,,Guild's Lake,,,7634813,690024,324,2026-11-18 22:12
+ohs-orhi64447,,,,,,,Guild's Lake,1,,,,,2026-11-18 22:12
+osu-set049-slide-001,f140; 41,,,view,sure,,,,,7636494,690311,322,2026-11-17 22:37
+osu-set049-slide-002,82; 13,,,exterior,sure,,,,,7637108,689550,239,2026-11-17 22:38
+osu-set049-slide-003,41; 42,,,view,,,,,,7633873,691323,42,2026-11-17 22:39
+osu-set049-slide-004,42; 39,,,view,sure,,,,,7634709,692220,190,2026-11-17 22:39
+osu-set049-slide-005,4,,,exterior,sure,,,,,7637194,689893,300,2026-11-17 22:41
+osu-set049-slide-006,4,,,exterior,sure,,,,,,,,2026-11-17 22:42
+osu-set049-slide-007,10,,,exterior,sure,,,,,7636189,689772,205,2026-11-17 22:43
+osu-set049-slide-008,15,,,exterior,sure,,,,,7636515,689398,148,2026-11-17 22:43
+osu-set049-slide-009,,,,,,,statuary,,,,,,2026-11-17 22:44
+osu-set049-slide-010,,,,,,,statuary,,,,,,2026-11-17 22:44
+osu-set049-slide-011,,,,,,,statuary,,,,,,2026-11-17 22:44
+osu-set049-slide-012,3,,,,,,,,,,,,2026-11-17 22:45
+osu-set049-slide-013,3,,,exterior,sure,,,,,7637020,689614,277,2026-11-17 22:45
+osu-set049-slide-014,2,,,exterior,sure,,,,,7636628,689501,265,2026-11-17 22:46
+osu-set049-slide-015,1,,,exterior,sure,,,,,,,,2026-11-17 22:47
+osu-set049-slide-016,1,,,exterior,sure,,,,,,,,2026-11-17 22:47
+osu-set049-slide-017,1,,,interior/exhibit,sure,,,,,,,,2026-11-17 22:47
+osu-set049-slide-018,7,,,exterior,sure,,,,,7637513,690255,7,2026-11-17 22:47
+osu-set049-slide-019,4; 3,,,view,sure,,,,,7636716,690239,181,2026-11-17 22:48
+osu-set049-slide-020,4; 3,,,view,sure,,,,,7636782,690446,190,2026-11-17 22:50
+osu-set049-slide-021,97; 3; 4,,,view,sure,,,,,7636860,690424,208,2026-11-17 22:51
+osu-set049-slide-022,,,,,,,,1,,,,,2026-11-17 22:51
+osu-set049-slide-023,84,,,view,sure,,,,,7636186,690438,327,2026-11-17 22:52
+osu-set049-slide-024,79,,,exterior,sure,1,,,,7635517,690637,256,2026-11-17 22:53
+osu-set049-slide-025,110,,,view,sure,,balloon aerials,,,,,,2026-11-17 22:53
+pdx-archives-a2004-001-284,1,,,exterior,sure,,,,,,,,2026-11-18 19:42
+pdx-archives-a2004-001-285,1,,,interior/exhibit,,,,,,,,,2026-11-18 19:43
+pdx-archives-a2004-001-328,,,,,,,statuary,,,,,,2026-11-18 19:43
+pdx-archives-a2004-002-1001,84,,,view,sure,,,,,7635853,690793,120,2026-11-18 20:37
+pdx-archives-a2004-002-1409,1,,,,sure,,,,,,,,2026-11-18 20:38
+pdx-archives-a2004-002-2,1,,,exterior,sure,,,,,,,,2026-11-18 19:43
+pdx-archives-a2004-002-2268,3; 4; 19,,,view,sure,,gardens,,,7636847,690453,211,2026-11-18 20:39
+pdx-archives-a2004-002-2269,41; 77,,,view,sure,,,,includes view of the beer garden,7635739,690710,346,2026-11-18 20:40
+pdx-archives-a2004-002-2361,,,,,,,statuary,,,,,,2026-11-18 20:40
+pdx-archives-a2004-002-290,112,,,exterior,sure,,,,,7637235,689893,150,2026-11-18 19:44
+pdx-archives-a2004-002-295,5,conc:45,,interior/exhibit,sure,,,,,,,,2026-11-18 19:45
+pdx-archives-a2004-002-309,54,,,view,sure,1,,,,7635636,691061,147,2026-11-18 19:46
+pdx-archives-a2004-002-311,69,,,exterior,sure,1,,,,7635547,690416,260,2026-11-18 19:47
+pdx-archives-a2004-002-312,78,,,exterior,sure,1,,,,7635494,690688,262,2026-11-18 19:53
+pdx-archives-a2004-002-764,76,,,view,sure,,,,,7635696,689975,342,2026-11-18 20:22
+pdx-archives-a2004-002-765,11; 3; 4,,,view,,,gardens,,,7635654,690188,115,2026-11-18 20:23
+pdx-archives-a2004-002-768,82,,,view,sure,,,,,7636563,689540,104,2026-11-18 20:25
+pdx-archives-a2004-002-775,4,,,exterior,sure,,,,,7636978,689690,358,2026-11-18 20:25
+pdx-archives-a2004-002-778,1,,,exterior,sure,,,,,,,,2026-11-18 20:25
+pdx-archives-a2004-002-781,3; 4,,,view,sure,,gardens,,,7636199,690331,112,2026-11-18 20:26
+pdx-archives-a2004-002-7825,1,,,view,,,,,totem poles,7635550,692860,142,2026-11-18 20:40
+pdx-archives-a2004-002-783,10,,,exterior,sure,,,,,7636177,689773,206,2026-11-18 20:27
+pdx-archives-a2004-002-789,17,,,exterior,sure,,,,,7636703,690590,110,2026-11-18 20:28
+pdx-archives-a2004-002-796,2,,,aerial,,,,,,,,,2026-11-18 20:29
+pdx-archives-a2004-002-797,,,,view,sure,,,,Balch Gulch Bridge,7635737,689397,226,2026-11-18 20:30
+pdx-archives-a2004-002-8159,41,,,view,sure,,,,,7636819,691037,311,2026-11-18 20:41
+pdx-archives-a2004-002-8168,1,,,exterior,sure,,,,,,,,2026-11-18 20:41
+pdx-archives-a2004-002-8174,1,,,exterior,sure,,,,,,,,2026-11-18 20:42
+pdx-archives-a2004-002-999,4; 3; 11,,,view,sure,,gardens,,,7635783,689983,98,2026-11-18 20:30
+pdx-archives-a2009-009-3473,,,,,,,,1,,,,,2026-11-18 20:42
+pdx-archives-a2009-009-3474,,,,,,,,1,,,,,2026-11-18 20:42
+sigma-chi-quarterly-v12-pence-portrait,,,,event/people,,,,1,,,,,2026-11-18 20:45
+umd-umd-65713,1,,,exterior,sure,,,,,,,,2026-11-18 20:45
+uo-copy-uo-westover-1,2,,,view,,,,,Westover Terraces,7635310,686941,35,2026-11-18 20:43
+uo-copy-uo-westover-2,2,,,,,,,,,,,,2026-11-18 20:43
+uo-ph037-b009-am00139-entrance-plaza-panorama-colonnade,82,,,view,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b018-b00103-forestry-building-exterior-portico,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b018-b00104-forestry-building-exterior-arched-gable,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b027-b00563-forestry-building-interior-empty,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b027-b00564-forestry-building-interior-balcony-exhibits,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b027-b00565-forestry-building-log-corner-crib-base,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b027-b00572-forestry-building-gallery-stair-head,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b027-b00573-forestry-building-taxidermy-habitat,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b027-b00574-forestry-building-nave-full-length,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b028-b00593-forestry-building-exterior,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b043-z01326-forestry-building-autos-trestle-bent,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b044-23368-forestry-building-portland-development-co-sign,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b044-23369-forestry-building-lewis-wiley-flume-trestle,1,,,exterior,sure,,,,,,,,2026-11-18 20:46
+uo-ph037-b050-06198-plate-portland-panorama-southeast-city-river-west-hil,,,,view,,,,1,,,,,2026-11-18 20:46
+uo-ph037-b050-ct00117-plate-portland-panorama-east-nw-portland-rail-yards,,,,view,,,,1,,,,,2026-11-18 20:46
+uo-ph037-b050-four-plate-panorama-portland-3-of-4-plates-montage-n-to-se,,,,view,,,,1,,,,,2026-11-18 20:47
+uo-ph037-b050-z01337-plate-portland-panorama-north-guilds-lake-expo-palac,,,,view,,,Guild's Lake,1,,,,,2026-11-18 20:47
+uo-ph037-b144-70081-lewis-clark-statue-balustrade,,,,,,,statuary,,,,,,2026-11-18 20:47
+uo-ph037-b144-h00520-fair-lights-at-night-fireworks,,,,night,,,,,,,,,2026-11-18 20:47
+uo-ph037-b144-h00521-government-building-reflection,41,,,exterior,sure,,,,,,,,2026-11-18 20:47
+uo-ph037-b144-h00522-fair-general-view-from-lake,,,,view,,,,,,,,,2026-11-18 20:47
+uo-ph037-b144-h00523-fair-domed-palace-burpee-lawn,4,,,exterior,probable,,,,,7636753,689443,24,2026-11-18 20:55
+uo-ph037-b144-h00524-fair-crowds-palaces-forested-hill,17; 4,,,event/people,sure,,gardens,,,7636793,690835,181,2026-11-18 20:57
+uo-ph037-b144-h00525-liberal-arts-grand-stairway-1905-03-08,3,,,exterior,sure,,,,Angelus 'Liberal Arts' = Foreign Palace,7636403,690573,176,2026-11-18 20:58
+uo-ph037-b144-h00527-lewis-clark-statue-2-balustrade,,,,,,,statuary,,,7636538,690115,275,2026-11-18 20:59
+uo-ph037-b144-h00529-trail-jabours-wild-animals-cafe,58,,,exterior,sure,,,,,7635506,690706,358,2026-11-18 21:00
+uo-ph037-b144-h00530-oregon-building-group-on-steps,9,,,event/people,sure,,,,,7636761,689437,237,2026-11-18 21:00
+uo-ph037-b144-h00531-fair-ceremony-troops-liberal-arts,3,,,event/people,probable,,,,title says Liberal Arts = Foreign Palace,7636850,690643,215,2026-11-18 21:05
+uo-ph037-b148-am00165-view-to-government-building-bandstand,41; f140; 102,,,view,probable,,,,"bandstand, landing, esplanade, Trail, Govt Bldg",7636408,690457,309,2026-11-18 21:06
+uo-ph037-b148-z01275-lake-view-troops-band-sculpture-hills,f140,,,event/people,sure,,crowds,,,7636477,690616,271,2026-11-18 21:06
+uo-ph037-b156-s00489-guilds-lake-from-west-hills-prefair-streetcar,,,St. Helens Road bridge,view,,,Guild's Lake,,"board fence from the waterline along the fir knoll east of the lake = the Walnut St fence on the Sanborn (user, 2026-11-19); white column behind = mill smokestack; clear side view of the St. Helens Road bridge over Balch Creek: short timber truss span at the west (left) end, then a long pile trestle of ~14-15 bents with railings, poles alongside (user, 2026-11-19)",,,,2026-11-18 21:07
+uo-ph037-b213-08109-print-westover-from-kings-heights-1921-11-17,,,,view,sure,,,,westover terraces,7636162,686346,356,2026-11-18 21:07
+uo-ph037-b216-00008-print-crowds-palace-walk-olympic-flour-beyond,,,,event/people,,,crowds,,,7636371,689975,50,2026-11-18 21:08
+uo-ph037-b216-00022-print-group-portrait-trail-stairway,,,,event/people,sure,,,,,7635644,690197,126,2026-11-18 22:51
+uo-ph037-b216-00033-print-national-cash-register-exhibit,112,,,interior/exhibit,probable,,,,,,,,2026-11-18 22:52
+uo-ph037-b216-00037-print-native-blankets-baskets-booth,5,,,interior/exhibit,sure,,,,Official Catalogue: Navajo Indian Booth (Docharty),,,,2026-11-18 22:52
+uo-ph037-b216-00040-print-vip-group-government-building-ordnance,41,,,event/people,sure,,,,,,,,2026-11-18 22:52
+uo-ph037-b216-00053-print-american-inn-across-lake-hillside,39,,,exterior,sure,,,,,,,,2026-11-18 21:09
+uo-ph037-b216-00063-print-forestry-building-nave-from-gallery,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:09
+uo-ph037-b216-00075-print-crowd-washington-building-hillside,11,,,event/people,sure,,,,,7636124,690111,151,2026-11-18 21:09
+uo-ph037-b216-00077-print-underwood-typewriter-exhibit,5,,,interior/exhibit,sure,,,,Official Catalogue: Underwood,,,,2026-11-18 21:09
+uo-ph037-b216-00086-print-california-fruit-exhibit,10,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:09
+uo-ph037-b216-00124-print-triceratops-stegosaurus-smithsonian-government-,41,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:09
+uo-ph037-b216-00144-print-linn-county-exhibit,4,,,interior/exhibit,sure,,,,Official Catalogue: Linn County (no. 3),,,,2026-11-18 21:09
+uo-ph037-b216-00471-print-government-building-peninsula-lifesaving-drill,42; 41,,,event/people,sure,,,,,,,,2026-11-18 21:10
+uo-ph037-b216-00472-print-captive-balloon-government-building-bridge-of-n,110; 41,,,exterior,sure,,balloon aerials,,captive balloon,,,,2026-11-18 21:10
+uo-ph037-b216-00473-print-captive-balloon-launch-american-inn,110; 39,,,exterior,sure,,balloon aerials,,balloon launch platform,,,,2026-11-18 21:10
+uo-ph037-b216-00474-print-trail-ramp-act-alaska-placer-mine-willamette-he,71,,,exterior,sure,,,,,7635564,690257,151,2026-11-18 21:11
+uo-ph037-b216-00476-print-trail-street-toward-government-building,76,,,view,sure,,,,,7635582,690212,353,2026-11-18 21:11
+uo-ph037-b216-00478-print-california-exhibit-bottle-towers-fruit,10,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:11
+uo-ph037-b216-00484-print-peninsular-restaurant-american-inn-west-hills,151; 39,,,exterior,sure,1,,,Peninsular Restaurant,7635020,692225,211,2026-11-18 21:13
+uo-ph037-b216-00487-print-mj-brandenstein-coffee-windmill-booth,4,,,interior/exhibit,sure,,,,Official Catalogue: M. J. Brandenstein & Co.,,,,2026-11-18 21:13
+uo-ph037-b216-00488-print-paraffine-paint-malthoid-dome-pavilion-lakeshor,,,,,,,,,,,,,2026-11-18 21:15
+uo-ph037-b216-00489-print-crane-bros-paper-booth,5,,,interior/exhibit,sure,,,,Official Catalogue: Crane Bros. (no. 253),,,,2026-11-18 21:15
+uo-ph037-b216-00491-print-crane-bros-paper-booth-ledger-miehle-presses,5,,,interior/exhibit,sure,,,,Official Catalogue: Crane Bros.,,,,2026-11-18 21:15
+uo-ph037-b216-00494-print-heinz-welfare-work-photo-exhibit,4,,,interior/exhibit,sure,,,,"Official Catalogue: H. J. Heinz Co. (no. 371, block 16)",,,,2026-11-18 21:15
+uo-ph037-b216-00496-print-heinz-57-arch-pavilion-agricultural-bldg,4,,,exterior,probable,,,,,,,,2026-11-18 21:15
+uo-ph037-b216-00501-print-union-county-oregon-exhibit,4,,,interior/exhibit,sure,,,,Official Catalogue: Union County (no. 10),,,,2026-11-18 21:15
+uo-ph037-b216-00514-print-auto-climbing-trail-ramp,,,,view,,,,,,7635594,690190,169,2026-11-18 21:16
+uo-ph037-b216-00515-print-auto-at-top-of-trail-ramp,,,,,,,,,,7635601,690173,166,2026-11-18 21:16
+uo-ph037-b216-00591-print-montana-educational-exhibit,2,,,interior/exhibit,sure,,,,directory sign: Montana education in the Oriental Bldg gallery,,,,2026-11-18 21:16
+uo-ph037-b216-00595-print-new-york-state-hospitals-old-and-new-care,5,,,exterior,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-18 21:16
+uo-ph037-b216-00596-print-old-joe-gideon-rye-greenbaum-bros,4,,,exterior,sure,,,,Official Catalogue: Greenbaum Bros. (Old Joe Gideon),,,,2026-11-18 21:16
+uo-ph037-b216-00597-print2-national-cash-register-domed-pavilion,112,,,exterior,sure,,,,,7637296,689906,206,2026-11-18 21:17
+uo-ph037-b216-00598-print-wyoming-state-exhibit-agricultural-bldg,4,,,interior/exhibit,probable,,,,Wyoming state exhibit,,,,2026-11-18 21:17
+uo-ph037-b216-00603-print-mineral-cases-mining-hall-adamant-co,7,,,interior/exhibit,probable,,,,mining hall,,,,2026-11-18 21:17
+uo-ph037-b216-00608-print-libby-mcneill-libby-canned-meats-factory-model,5,,,interior/exhibit,sure,,,,"Official Catalogue: Libby, McNeill & Libby (no. 462)",,,,2026-11-18 21:17
+uo-ph037-b216-00629-print-group-missouri-building-steps-ezra-meeker,12,,,event/people,sure,,,,Ezra Meeker group,,,,2026-11-18 21:17
+uo-ph037-b216-00630-print-grain-sheaves-potato-tower-room,4,,,exterior,possible,,,,hall not shown; Oregon county / state agricultural / food exhibit,,,,2026-11-18 21:17
+uo-ph037-b216-00646-print1-umatilla-county-exhibit-man-with-corn,4,,,interior/exhibit,sure,,,,Official Catalogue: Umatilla County,,,,2026-11-18 21:17
+uo-ph037-b216-00647-print-lewis-county-washington-exhibit,11,,,interior/exhibit,probable,,,,Washington county exhibit,,,,2026-11-18 21:17
+uo-ph037-b216-00651-print-hot-roast-beef-sandwich-spit-roaster,67,,,,sure,,,,,,,,2026-11-18 22:52
+uo-ph037-b216-00653-print-hot-roast-beef-sandwich-stand-front-staff,67,,,event/people,sure,1,,,,7635523,690515,255,2026-11-18 21:20
+uo-ph037-b216-00654-print-columbia-county-exhibit-giant-plank,4,,,interior/exhibit,sure,,,,Official Catalogue: Columbia County (no. 21),,,,2026-11-18 21:20
+uo-ph037-b216-00655-print2-welchs-grape-juice-rustic-booth,4,,,interior/exhibit,sure,,,,Official Catalogue: Welch Grape Juice,,,,2026-11-18 21:20
+uo-ph037-b216-00658-print-lady-maccabees-rest-room,5,,,exterior,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-18 21:21
+uo-ph037-b216-00659-print-adamant-co-plaster-pavilion,7,,,exterior,sure,,,,Official Catalogue: The Adamant Company (no. 443),,,,2026-11-18 21:21
+uo-ph037-b216-00660-print-school-exhibit-circus-day-frieze,5,,,interior/exhibit,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-18 21:21
+uo-ph037-b216-00661-print-pacific-steel-wire-co-booth,5,,,interior/exhibit,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-18 21:21
+uo-ph037-b216-00662-print-women-group-california-capitol-nut-model,10,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:21
+uo-ph037-b216-00666-print-golden-gate-cement-faux-bois-booth,5,,,interior/exhibit,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-18 21:21
+uo-ph037-b216-00667-print-north-pacific-ballbearing-hotel-register,5,,,exterior,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-18 21:21
+uo-ph037-b216-00673-print-monarch-malleable-range-booth,5,,,interior/exhibit,sure,,,,"Official Catalogue: Malleable Iron Range Co., Monarch (no. 331)",,,,2026-11-18 21:21
+uo-ph037-b216-00772-print-forestry-building-interior-empty-1905-02-18,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:21
+uo-ph037-b216-00784-print-liberal-arts-building-side-tower-1905-02-24,3,,,exterior,sure,,,,Angelus 'Liberal Arts' = Foreign Palace,7636405,689960,128,2026-11-18 21:22
+uo-ph037-b216-00790-print-government-building-bridge-of-nations-construct,41; 77,,,construction,sure,,construction,,,7635165,690964,1,2026-11-18 21:22
+uo-ph037-b216-00795-print-forestry-building-log-stair-woman-1905-03-03,1,,,exterior,sure,,,,,,,,2026-11-18 21:22
+uo-ph037-b216-00825-print-government-building-court-colonnade-1905-03-11,41,,,construction,sure,,construction,,,7635406,692964,269,2026-11-18 21:23
+uo-ph037-b216-00826-print-life-saving-station-tower-in-scaffold-boat-bays,42,,,construction,sure,,construction,,,7634717,692202,247,2026-11-18 21:23
+uo-ph037-b216-00831-print-american-inn-frame-on-piles-over-lake-plank-dec,39,,,construction,sure,,construction,,,7634783,690881,238,2026-11-18 21:24
+uo-ph037-b216-00832-print-american-inn-full-length-frame-shoreline-big-oa,39,,,construction,sure,,construction,,,,,,2026-11-18 21:26
+uo-ph037-b216-00836-print-government-bldg-twin-towers-in-scaffold-colonna,41,,,construction,sure,,construction,,,7635064,692277,349,2026-11-18 21:26
+uo-ph037-b216-00837-print-manufacturers-bldg-frame-sheathing-round-corner,5,,,construction,sure,,construction,,,7637507,690090,295,2026-11-18 21:27
+uo-ph037-b216-00838-print-copy2-govt-bldg-site-graded-field-oak-line-wate,41,,,construction,sure,,construction,,,7635302,692570,333,2026-11-18 21:28
+uo-ph037-b216-00850-print-dodge-mfg-power-transmitting-machinery,6,,,interior/exhibit,sure,,,,Official Catalogue machinery section: Dodge Mfg. Co.,,,,2026-11-18 21:28
+uo-ph037-b216-00857-print1-western-electric-600kw-alternator,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-18 21:28
+uo-ph037-b216-00864-print-mines-building-exterior-1905-03-19,7,,,exterior,sure,,,,,,,,2026-11-18 21:28
+uo-ph037-b216-00865-print-womens-drill-team-entrance-plaza-colonnade,82,,,event/people,sure,,,,,7636872,689448,35,2026-11-18 21:34
+uo-ph037-b216-00871-print-airship-flight-over-airship-shed,110,,,exterior,sure,,,,,7634914,690272,85,2026-11-18 21:35
+uo-ph037-b216-00876-print-cement-machinery-normandin-block-pavilion,7,,,exterior,probable,,,,"Official Catalogue: Normandin block machines, exhibit 'adjoining Mines Building' (no. 620 1/2 A)",,,,2026-11-18 21:37
+uo-ph037-b216-00886-print-oregon-smelting-refining-sumpter-booth,7,,,interior/exhibit,probable,,,,Sumpter booth,,,,2026-11-18 21:37
+uo-ph037-b216-00887-print-geiser-hendryx-sumpter-rotunda-mines-bldg,7,,,interior/exhibit,sure,,,,Official Catalogue: Sumpter / Geiser exhibit in the Mines section,,,,2026-11-18 21:37
+uo-ph037-b216-00888-print1-hungarian-gypsy-band-cimbalom,20,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:38
+uo-ph037-b216-00890-print-washington-state-building-gallery-welcome-crowd,11,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:38
+uo-ph037-b216-00891-print-bandstand-lakefront-launch-ticket-office,f140; 102,,,exterior,probable,1,,,lakeshore bandstand,7636320,690526,342,2026-11-18 21:39
+uo-ph037-b216-00898-print-two-airships-on-field-bridge-of-nations,110,,,exterior,probable,,balloon aerials,,,7634964,690316,30,2026-11-18 21:39
+uo-ph037-b216-00899-print-gelatine-airship-captive-balloon-office,110,,,exterior,sure,,balloon aerials,,,7634960,690502,120,2026-11-18 21:39
+uo-ph037-b216-00903-print-family-group-forestry-building-log-corner,1,,,event/people,sure,,,,,,,,2026-11-18 21:40
+uo-ph037-b216-00904-print-forestry-building-end-gable-corner-fairtime,1,,,exterior,sure,,,,,,,,2026-11-18 21:40
+uo-ph037-b216-00905-print-ncr-pavilion-trip-to-ncr-motion-pictures-free,112,,,exterior,probable,,,,,7637216,689862,94,2026-11-18 21:40
+uo-ph037-b216-00914-print-government-building-curved-colonnade-west-hills,41,,,exterior,sure,,,,,7635450,692949,287,2026-11-18 21:40
+uo-ph037-b216-00922-print-grand-stairway-from-bandstand-1905-04-04,f140,,,view,probable,,construction,,,7636344,690517,156,2026-11-18 21:41
+uo-ph037-b216-00923-print-cowboys-sculpture-liberal-arts-agricultural-pla,51; 4; 3,,,exterior,sure,,,,plaza between the domed palace and the towered hall,7636980,689567,326,2026-11-18 21:41
+uo-ph037-b216-00924-print-liberal-arts-corner-agricultural-palace-dome,3; 4,,,exterior,sure,,,,towered hall corner with the domed palace,7636766,689421,19,2026-11-18 21:42
+uo-ph037-b216-00928-print2-gelatine-airship-american-inn-west-hills,110,,,exterior,sure,,balloon aerials,,,7635124,690500,254,2026-11-18 21:43
+uo-ph037-b216-00930-print-airship-over-american-inn-west-hills,110; 39,,,exterior,sure,,balloon aerials,,,7634898,690449,283,2026-11-18 21:43
+uo-ph037-b216-00933-print-evangelists-party-autos-palace-towers-1905-04-0,41; 3,,,construction,sure,,construction,,,7635116,692410,354,2026-11-18 21:44
+uo-ph037-b216-00936-print-evangelists-party-autos-forestry-portico-1905-0,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:44
+uo-ph037-b216-45463-print-grand-electric-co-mazda-lighting-booth-not-1905,,,,interior/exhibit,,,,,,,,,2026-11-18 21:44
+uo-ph037-b216-z01505-print-sweeney-surgical-hospital-furniture-booth,5,,,interior/exhibit,sure,,,,Official Catalogue: Sweeney Surgical,,,,2026-11-18 21:44
+uo-ph037-b216-z01508-print-washington-bldg-grain-kiosk-gothic-dome,11,,,interior/exhibit,sure,,,,,,,,2026-11-18 21:44
+uo-ph037-b216-z01516-print-trail-ramp-figure-alaska-placer-mine,71,,,exterior,sure,,,,,7635598,690169,159,2026-11-18 21:44
+uo-ph037-b216-z01531-print-night-illumination-fireworks-government-bldg-b,41,,,night,sure,,night,,night,7636497,690122,323,2026-11-18 21:45
+uo-ph037-b216-z01534-print-govt-bldg-towers-scaffold-trail-deck-on-piles-,76; 41,,,construction,sure,,construction,,,7635597,690290,343,2026-11-18 21:45
+uo-ph037-b216-z01540-print-womens-drill-team-entrance-plaza-2,82,,,event/people,sure,,,,,,,,2026-11-18 21:46
+uo-ph037-b216-z01551-print-clackamas-county-iron-pipe-paper-roll,4,,,interior/exhibit,sure,,,,Official Catalogue: Clackamas County (no. 4),,,,2026-11-18 21:46
+uo-ph037-b216-z01553-print-917-sunken-gardens-states-bldg-lamp-standard-1,4; 89,,,construction,sure,,construction,,,7636499,690076,105,2026-11-18 21:47
+uo-ph037-b216-z01554-print-clackamas-county-exhibit-produce-counter,4,,,interior/exhibit,sure,,,,Official Catalogue: Clackamas County,,,,2026-11-18 21:47
+uo-ph037-b216-z01555-print-clackamas-county-exhibit-no-irrigation-needed,4,,,interior/exhibit,sure,,,,Official Catalogue: Clackamas County,,,,2026-11-18 21:47
+uo-ph037-b216-z01556-print-domed-palace-end-pavilion-urn-lawn-hill,4,,,exterior,probable,,,,,,,,2026-11-18 22:52
+uo-ph037-b220-08104-print-westover-south-from-fairfax-1921-11-17,,,,view,,,,,westover terraces,,,,2026-11-18 22:52
+uo-ph037-b220-14168-print-birds-eye-view-engraving,,,,view,,,,,,,,,2026-11-18 19:06
+uo-ph037-b225-00020-print1-jabours-wild-animal-arena-trail-cafe-de-lapaix,58; 57,,,exterior,sure,,,,,7635494,690716,2,2026-11-18 19:07
+uo-ph037-b225-00025-print-lake-panorama-terrace-bandstand-bridge-governme,f140; 41,,,view,probable,,,,,7636469,690080,338,2026-11-18 19:08
+uo-ph037-b225-00079-print-american-woolen-co-pavilion-eagle,5,,,interior/exhibit,sure,,,,Official Catalogue: American Woolen Co. (no. 201),,,,2026-11-18 22:52
+uo-ph037-b225-00122-print-linn-county-exhibit-1805-lewis-clark-1905-fasci,4,,,interior/exhibit,sure,,,,Official Catalogue: Linn County,,,,2026-11-18 22:52
+uo-ph037-b225-00127-print-government-bldg-finished-twin-towers-arcade-col,41,,,exterior,sure,,,,,,,,2026-11-18 22:52
+uo-ph037-b225-00141-print-graton-knight-leather-belting-byron-jackson-pum,,,,interior/exhibit,,,,,,,,,2026-11-18 22:52
+uo-ph037-b225-00486-print-american-woolen-co-window-army-navy-uniforms,5,,,interior/exhibit,sure,,,,Official Catalogue: American Woolen Co.,,,,2026-11-18 22:53
+uo-ph037-b225-00511-print-swiss-section-chalet-watches-embroideries,3,,,interior/exhibit,sure,,,,Official Catalogue: Swiss section,,,,2026-11-18 22:53
+uo-ph037-b225-00569-print-broderick-bascom-wire-rope-giant-reel-aerial-tr,5,,,interior/exhibit,sure,,,,"Official Catalogue: Broderick & Bascom Rope Co. (no. 116, block 23)",,,,2026-11-18 22:53
+uo-ph037-b225-00570-print-charter-oak-ranges-stoves-pavilion,5,,,interior/exhibit,sure,,,,Official Catalogue: Charter Oak Stove & Range (no. 352),,,,2026-11-18 22:53
+uo-ph037-b225-00589-print-ncr-booth-crowd-lecture-dayton-plant-painting,112,,,interior/exhibit,probable,,,,,,,,2026-11-18 22:53
+uo-ph037-b225-00590-print-montana-mines-exhibit-section-176-carbon-county,7,,,interior/exhibit,sure,,,,"directory sign: Mining Building, section 176",,,,2026-11-18 22:53
+uo-ph037-b225-00592-print-felt-tarrant-comptometer-booth,5,,,interior/exhibit,sure,,,,Official Catalogue: Felt & Tarrant,,,,2026-11-18 22:53
+uo-ph037-b225-00597-print1-ncr-pavilion-interior-welfare-work-cabinet,112,,,interior/exhibit,probable,,,,,,,,2026-11-18 22:53
+uo-ph037-b225-00601-print-wyoming-mines-exhibit-space-325-state-seal-gran,7,,,interior/exhibit,sure,,,,"Official Catalogue: Wyoming State Commission mineral exhibit (no. 325, block 1)",,,,2026-11-18 22:53
+uo-ph037-b225-00602-print-colorado-mines-exhibit-van-briggle-pottery-case,7,,,interior/exhibit,sure,,,,Official Catalogue: Colorado State Commission (no. 445A),,,,2026-11-18 22:53
+uo-ph037-b225-00640-print-sham-battle-grandstand-field-domed-palace-arcad,4,,,event/people,probable,,,,sham battle field below the domed palace,7635592,693113,156,2026-11-18 22:53
+uo-ph037-b225-00644-print-fair-japan-restaurant-staff-gambrinus-beer,75,,,event/people,probable,,,,,,,,2026-11-18 22:54
+uo-ph037-b225-00645-print-cafe-de-la-paix-staff-weinhard-beer,57; 58,,,event/people,sure,,,,,7635475,690806,75,2026-11-18 22:55
+uo-ph037-b225-00648-print-lewis-county-washington-exhibit-centralia-cheha,11,,,interior/exhibit,probable,,,,Washington county exhibit,,,,2026-11-18 22:55
+uo-ph037-b225-00652-print-hot-roast-beef-sandwich-stand-staff-group,67,,,event/people,probable,,,,,,,,2026-11-18 22:55
+uo-ph037-b225-00671-print-utah-literature-kiosk-lakeside-promenade-frater,84,conc:33,,interior/exhibit,sure,,,,Fraternal hall sign,7636705,690893,20,2026-11-18 22:57
+uo-ph037-b225-00714-print-forestry-bldg-long-side-planted-firs-towered-ha,1; 2,,,exterior,sure,,,,towered hall beyond = Oriental (Angelus Foreign Exhibits),,,,2026-11-18 22:57
+uo-ph037-b225-00715-print-foreign-exhibits-bldg-barrel-vault-lunette-dome,2; 1,,,interior/exhibit,sure,,,,Angelus 'Foreign Exhibits Bldg.' = Oriental Building by June 1905,,,,2026-11-18 22:57
+uo-ph037-b225-00718-print-government-island-from-agricultural-bldg-bridge,84; 41,,,construction,sure,,construction,,taken from the Agricultural Bldg,7636401,690004,345,2026-11-18 22:58
+uo-ph037-b225-00719-print-oregon-bldg-frame-foreign-exhibits-bldg-right-w,9; 2,,,construction,sure,,construction,,Oregon frame; Angelus 'Foreign Exhibits' at right = Oriental,7636738,689471,217,2026-11-18 22:58
+uo-ph037-b225-00721-print-manufacturers-bldg-floor-platform-laid-hipped-h,5; 7,,,construction,sure,,construction,,,7637181,689970,35,2026-11-18 23:00
+uo-ph037-b225-00724-print-life-saving-station-frame-lake-shore-govt-end-p,42,,,construction,sure,,construction,,,7634761,692225,249,2026-11-18 23:00
+uo-ph037-b225-00725-print-foreign-exhibits-bldg-apse-end-half-dome-towere,2; 3,,,construction,sure,,construction,,Angelus 'Foreign Exhibits Bldg.' (apse end) = Oriental; towered hall at left = Foreign Palace,7636189,689732,90,2026-11-18 23:01
+uo-ph037-b225-00730-print-government-bldg-group-framing-towers-drum-end-p,41,,,construction,sure,,construction,,,,,,2026-11-18 23:07
+uo-ph037-b225-00731-print-government-bldg-front-scaffold-tower-frames-clo,41,,,construction,sure,,construction,,,7634964,692739,51,2026-11-18 23:08
+uo-ph037-b225-00732-print-metropolitan-construction-co-field-office-four-,41,,,construction,sure,,construction,,,,,,2026-11-18 23:08
+uo-ph037-b225-00733-print-metropolitan-construction-co-office-three-men-s,41,,,construction,sure,,construction,,Metropolitan Construction Co. office by the Govt Bldg,,,,2026-11-18 23:09
+uo-ph037-b225-00740-print-inside-inn-site-pile-deck-west-hills-face-logge,39,,,construction,sure,,construction,,hillside baseline (Inside Inn site),7635595,690560,276,2026-11-18 23:13
+uo-ph037-b225-00743-print-manufacturers-frame-foreground-states-bldg-dome,4; 5,,,construction,sure,,construction,,Manufacturers frame; finished States Bldg (domed palace),7637510,690107,270,2026-11-18 23:13
+uo-ph037-b225-00761-print-states-bldg-domed-palace-front-sunken-gardens-f,4; 89,,,construction,probable,,construction,,,7636659,689845,58,2026-11-18 23:14
+uo-ph037-b225-00765-print-government-bldg-towers-scaffold-colonnade-end-p,41,,,construction,sure,,construction,,,7635417,692830,261,2026-11-18 23:14
+uo-ph037-b225-00773-print1-sculpture-workers-states-bldg-1905-02-24,4,,,construction,probable,,statuary,,,,,,2026-11-18 23:15
+uo-ph037-b225-00774-print-sculpture-worker-meriwether-lewis-statue-1905-0,,,,construction,,,construction; statuary,,,,,,2026-11-18 23:15
+uo-ph037-b225-00775-print-machinery-bldg-long-hall-hipped-metal-roof-latt,6,,,construction,sure,,construction,,,7637629,690230,93,2026-11-18 23:15
+uo-ph037-b225-00776-print-auditorium-festival-hall-front-scaffold-same-vi,8,,,construction,sure,,construction,,,7637699,690148,223,2026-11-18 23:16
+uo-ph037-b225-00777-print-government-bldg-end-pavilion-colonnade-drum-tow,41,,,construction,sure,,construction,,,,,,2026-11-18 23:16
+uo-ph037-b225-00778-print-government-bldg-end-elevation-drum-dome-ribs-ga,41,,,construction,sure,,construction,,,,,,2026-11-18 23:16
+uo-ph037-b225-00780-print-american-inn-architects-drawing-bc-sutton-wurst,39,,,view,sure,,,,,,,,2026-11-18 23:17
+uo-ph037-b225-00785-print-california-bldg-floor-framing-bluff-firs-view-t,10; 41,,,construction,sure,,construction,,,7636179,689531,331,2026-11-18 23:17
+uo-ph037-b225-00786-print-mines-bldg-hipped-metal-roof-scaffold-sheathing,7,,,construction,sure,,construction,,,7637579,690211,349,2026-11-18 23:17
+uo-ph037-b225-00788-print-statuary-sunken-gardens-cougar-bison-fountain-1,89,,,,,,statuary,,,,,,2026-11-19 16:59
+uo-ph037-b225-00794-print-liberal-arts-bldg-main-entrance-arch-lettered-a,3,,,interior/exhibit,sure,,,,arch lettered LIBERAL ARTS in Mar 1905; relettered FOREIGN EXHIBITS by fair time,,,,2026-11-19 16:59
+uo-ph037-b225-00796-print-american-inn-floor-framing-from-slope-above-lak,39,,,construction,sure,,,,,,,,2026-11-19 17:00
+uo-ph037-b225-00797-print-government-island-bridge-trail-deck-experimenta,41; 76,,,construction,sure,,,,Experimental Gardens,,,,2026-11-19 17:00
+uo-ph037-b225-00799-print-liberal-arts-bldg-towers-grand-stairway-curved-,3; 2,,,interior/exhibit,sure,,,,Angelus 'Liberal Arts' = Foreign Palace; Angelus 'Foreign Exhibits' beyond = Oriental,7636462,690502,176,2026-11-19 17:01
+uo-ph037-b225-00802-print-main-entrance-curved-ionic-colonnade-westward-t,82; 13,,,construction,sure,,,,,7637098,689538,229,2026-11-19 17:02
+uo-ph037-b225-00835-print-california-bldg-stud-frame-arched-openings-reta,10,,,construction,sure,,,,,,,,2026-11-19 17:02
+uo-ph037-b225-00848-print-fairbanks-morse-exhibit-engines-mining-machiner,6,,,interior/exhibit,sure,,,,"Official Catalogue machinery section: Fairbanks, Morse & Co.",,,,2026-11-19 17:02
+uo-ph037-b225-00849-print-willamette-iron-steel-works-yarder-gang-mill-ba,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-19 17:02
+uo-ph037-b225-00858-print-scott-munsell-booth-auburn-wagon-buggy-works-im,6,,,interior/exhibit,sure,,,,Official Catalogue: Scott-Munsell / Auburn Wagon,,,,2026-11-19 17:02
+uo-ph037-b225-00859-print-kiblinger-auburn-ind-wagons-buggies-fosston-gra,6,,,interior/exhibit,sure,,,,Official Catalogue: Kiblinger Co.,,,,2026-11-19 17:02
+uo-ph037-b225-00861-print-california-bldg-sheathed-domed-towers-arcades-h,10,,,construction,sure,,construction,,hillside baseline,7636193,689769,224,2026-11-19 17:03
+uo-ph037-b225-00870-print-fairgrounds-from-govt-island-states-liberal-art,4; 3; 2; 10,,,view,sure,,construction,,from Government Island,7635448,692514,150,2026-11-19 17:04
+uo-ph037-b225-00892-print-washington-state-bldg-stud-frame-tall-gabled-bl,11,,,construction,sure,,,,,,,,2026-11-19 17:05
+uo-ph037-b225-00893-print-massachusetts-bldg-frame-on-bank-steps-rail-tra,15,,,construction,sure,,construction,,frame,,,,2026-11-19 17:09
+uo-ph037-b225-00901-print-indian-village-theatre-curio-counter-staff-nati,,,,interior/exhibit,,,,,,,,,2026-11-19 17:09
+uo-ph037-b225-00909-print-rustic-log-gazebo-man-on-steps-domed-palace-cor,2,,,exterior,probable,,,,gazebo garden between Oregon and Oriental,,,,2026-11-19 17:10
+uo-ph037-b225-00912-print-liberal-arts-corner-tower-terrace-balustrade-la,3; 10,,,construction,sure,,construction,,Angelus 'Liberal Arts' corner = Foreign Palace,7636419,690032,197,2026-11-19 17:13
+uo-ph037-b225-00921-print-government-bldg-towers-scaffold-arcade-colonnad,41,,,construction,sure,,construction,,,7634962,692783,71,2026-11-19 17:13
+uo-ph037-b225-00925-print-entrance-from-oregon-bldg-curved-colonnade-admi,82; 9,,,construction,sure,,construction,,,7636711,689477,102,2026-11-19 17:14
+uo-ph037-b225-z00324-print-domed-palace-framing-construction,4,,,construction,probable,,construction,,domed palace frame,,,,2026-11-19 17:15
+uo-ph037-b225-z00324-print-palace-timber-frame-nave-domed-crossing-under-,4,,,construction,probable,,construction,,domed palace frame,,,,2026-11-19 17:15
+uo-ph037-b225-z00325-print-forestry-bldg-interior-empty-nave-bark-log-col,1,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:15
+uo-ph037-b225-z01265-print-festival-hall-finished-flags-lawn-young-fir-vi,8,,,exterior,sure,,,,,,,,2026-11-19 17:26
+uo-ph037-b225-z01511-print-walla-walla-county-exhibit-whitman-portrait-ri,11,,,interior/exhibit,probable,,,,Washington county exhibit,,,,2026-11-19 17:26
+uo-ph037-b225-z01523-print-sham-battle-skirmish-line-grandstand-gatling-d,4,,,event/people,probable,,,,sham battle below the domed palace,7635635,692889,163,2026-11-19 17:27
+uo-ph037-b225-z01524-print-liberal-arts-interior-missouri-exhibit-crated-,3,,,construction,probable,,construction,,Angelus 'Liberal Arts' interior (Feb 1905) = Foreign Palace,,,,2026-11-19 17:27
+uo-ph037-b225-z01525-print-liberal-arts-interior-california-exhibit-crate,3,,,construction,probable,,construction,,Angelus 'Liberal Arts' interior (Feb 1905) = Foreign Palace,,,,2026-11-19 17:27
+uo-ph037-b225-z01528-print-machinery-bldg-interior-empty-nave-skylight-mo,6,,,construction,sure,,construction,,,,,,2026-11-19 17:27
+uo-ph037-b225-z01539-print-washington-bldg-foundation-california-dome-fra,11; 10,,,construction,sure,,construction,,hillside baseline,7636326,690033,229,2026-11-19 17:29
+uo-ph037-b225-z01546-print-california-bldg-sheathed-mission-gables-tower-,10,,,construction,probable,,construction,,,,,,2026-11-19 17:29
+uo-ph037-b225-z01550-print-manufacturers-bldg-stuccoed-corner-arched-wind,5,,,construction,sure,,construction,,,,,,2026-11-19 17:30
+uo-ph037-b225-z01552-print-machinery-bldg-front-mission-gable-statue-bein,6,,,construction,sure,,construction,,,7637635,690225,97,2026-11-19 17:30
+uo-ph037-b228-00001-print-main-gate-from-inside-hotel-fairmount-outside-i,82,,,view,sure,,,,gate from inside,7637039,689432,142,2026-11-19 17:31
+uo-ph037-b228-00002-print-lake-front-cavalry-parade,84,,,view,sure,,,,cavalry parade,7636926,690406,289,2026-11-19 17:32
+uo-ph037-b228-00003-print-military-review-below-main-terrace-reviewing-te,3; 11,,,event/people,sure,,,,military review below the terrace,7636617,690433,216,2026-11-19 17:33
+uo-ph037-b228-00010-print-main-entrance-gate-ticket-windows-domed-palaces,82; 4,,,exterior,sure,,,,domed palaces beyond the gate,7637086,689266,14,2026-11-19 17:33
+uo-ph037-b228-00015-print-oregon-state-bldg-portico-police-station-water-,9; 2,,,exterior,sure,,,,tower building at right = Oriental,7636851,689396,260,2026-11-19 17:34
+uo-ph037-b228-00019-print-yucca-artificial-limbs-booth-sweeney-surgical-m,5,cat:467,,interior/exhibit,sure,,,,Official Catalogue: Sweeney Surgical / Yucca limbs,,,,2026-11-19 17:34
+uo-ph037-b228-00023-print-clarke-bros-florists-289-morrison-flower-displa,,,,interior/exhibit,,,,,,,,,2026-11-19 17:35
+uo-ph037-b228-00027-print-grand-stair-view-bandstand-bridge-of-nations-go,f140; 41,,,view,sure,,,,"bandstand, Bridge of Nations, Govt Bldg",7636452,690349,333,2026-11-19 17:35
+uo-ph037-b228-00030-print-forestry-bldg-nave-from-gallery-log-columns-gam,1,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:35
+uo-ph037-b228-00034-print-ncr-palace-booth-register-row-clown-automaton-u,5; 112,cat:183,,interior/exhibit,probable,,,,,,,,2026-11-19 17:35
+uo-ph037-b228-00038-print-california-state-board-of-trade-pavilion-lancet,4,,,interior/exhibit,probable,,,,California Board of Trade; the catalogue puts California's few outside exhibits 'in the northern part of the Agricultural Building',,,,2026-11-19 17:36
+uo-ph037-b228-00039-print-california-state-board-of-trade-pavilion-benton,4,,,interior/exhibit,probable,,,,California Board of Trade; the catalogue puts California's few outside exhibits 'in the northern part of the Agricultural Building',,,,2026-11-19 17:36
+uo-ph037-b228-00042-print-libby-mcneill-libby-chicago-factory-model-metal,5,,,interior/exhibit,sure,,,,"Official Catalogue: Libby, McNeill & Libby",,,,2026-11-19 17:36
+uo-ph037-b228-00048-print-idaho-state-bldg-bungalow-hipped-roofs-veranda-,19,,,construction,sure,,construction,,,7636827,690656,36,2026-11-19 17:36
+uo-ph037-b228-00049-print-idaho-falls-public-schools-booth-from-one-examp,,,,interior/exhibit,,,,,,,,,2026-11-19 17:37
+uo-ph037-b228-00052-print-american-inn-finished-lake-front-esplanade-clus,39,,,exterior,sure,,,,hillside baseline,7634793,690893,232,2026-11-19 17:37
+uo-ph037-b228-00054-print-american-inn-full-length-from-shore-field-lake-,39,,,view,sure,,,,hillside baseline,7634833,690410,283,2026-11-19 17:37
+uo-ph037-b228-00055-print-massachusetts-bldg-interior-hall-arms-shields-g,15,,,interior/exhibit,sure,,,,interior,,,,2026-11-19 17:37
+uo-ph037-b228-00060-print-forestry-bldg-game-animal-display-floor-view-lo,1,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:37
+uo-ph037-b228-00064-print-washington-grain-arches-big-bend-palouse-wheat-,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:37
+uo-ph037-b228-00065-print-washington-bldg-apple-pagoda-tower-gallery-chen,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:37
+uo-ph037-b228-00067-print-washington-bldg-mineral-cases-ore-pile-stone-ar,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:37
+uo-ph037-b228-00069-print-terrace-garden-view-west-hills-guilds-lake-trai,84,,,event/people,,,statuary,,,7636886,690334,291,2026-11-19 17:38
+uo-ph037-b228-00070-print-troops-resting-terrace-slope-states-bldg-ogee-q,4,,,event/people,probable,,,,ogee/quatrefoil facade,,,,2026-11-19 17:39
+uo-ph037-b228-00071-print-rooftop-view-ne-reviewing-tent-guilds-lake-will,3; 89; 20,,,event/people,sure,,,,"rooftop view NE, probably from the towered hall",7636561,689940,346,2026-11-19 17:40
+uo-ph037-b228-00072-print-domed-palace-sunken-garden,4; 89; 3,,,exterior,sure,,,,,7636896,689462,357,2026-11-19 17:40
+uo-ph037-b228-00072-print-domed-palace-sunken-gardens-ogee-quatrefoil-fac,4; 3,,,exterior,probable,,,,,,,,2026-11-19 17:41
+uo-ph037-b228-00074-print-grand-stair-looking-up-crowd-reviewing-tent-dom,4; 3,,,event/people,probable,,,,reviewing tent at the stair head,7636460,690324,145,2026-11-19 17:41
+uo-ph037-b228-00076-print-trail-crowd-alaska-klondike-placer-mine-in-oper,71,,,event/people,sure,,,,,7635625,690116,334,2026-11-19 17:42
+uo-ph037-b228-00081-print-schalitz-morris-copper-brass-works-booth-domed-,5,,,interior/exhibit,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-19 17:42
+uo-ph037-b228-00082-print-san-diego-gem-county-of-california-mineral-case,10,,,interior/exhibit,probable,,,,San Diego county mineral case (cf. Z01519),,,,2026-11-19 17:42
+uo-ph037-b228-00083-print-elderly-couple-newberg-ribbons-wicker-settee-po,,,,,,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00084-print-gallery-view-stepped-fruit-jar-pyramid-pergolas,4,,,interior/exhibit,possible,,,,hall not shown; Oregon county / state agricultural / food exhibit,,,,2026-11-19 17:42
+uo-ph037-b228-00085-print-california-bldg-nut-elephant-capitol-model-frui,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00087-print-seattle-booth-washington-bldg-pedimented-case-f,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00088-print-california-bldg-san-diego-gem-case-nut-elephant,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00089-print-washington-bldg-apple-pagoda-cornucopia-snohomi,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00090-print-washington-bldg-big-bend-wheat-arch-booth-fruit,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00091-print-washington-bldg-the-palouse-whitman-county-whea,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00092-print-washington-bldg-walla-walla-county-booth-grain-,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:42
+uo-ph037-b228-00095-print-oregon-state-bldg-front-ionic-portico-terrace-s,9; 1,,,exterior,sure,,,,,7636757,689463,230,2026-11-19 17:42
+uo-ph037-b228-00096-print-massachusetts-state-bldg-front-two-storey-porti,13; 15,,,exterior,sure,,,,,7636501,689392,140,2026-11-19 17:43
+uo-ph037-b228-00098-print-general-electric-domed-pavilion-motors-fans-cur,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-19 17:43
+uo-ph037-b228-00106-print-mining-bldg-exterior-hipped-roof-triple-entranc,7,,,exterior,sure,,,,,,,,2026-11-19 17:43
+uo-ph037-b228-00107-print-machinery-bldg-finished-front-mission-gable-let,6,,,exterior,sure,,,,,7637548,690277,93,2026-11-19 17:44
+uo-ph037-b228-00110-print-missouri-state-bldg-round-corinthian-portico-gl,12,,,exterior,sure,,,,,7637237,689918,110,2026-11-19 17:44
+uo-ph037-b228-00111-print-restaurant-twin-bell-cupolas-striped-awnings-ve,55,,,exterior,sure,1,,,,7635625,691052,211,2026-11-19 17:45
+uo-ph037-b228-00112-print-trail-beautiful-orient-streets-of-cairo-pylon-g,60,,,exterior,sure,1,,,,,,,2026-11-19 17:45
+uo-ph037-b228-00113-print-forestry-bldg-prob-side-elevation-giant-log-wal,1,,,exterior,probable,,,,'Log buildings' = Forestry long side,,,,2026-11-19 17:45
+uo-ph037-b228-00115-print-entrance-plaza-colonnade-administration-restaur,82; 3; 154,,,exterior,sure,,,,,7636444,689654,117,2026-11-19 17:46
+uo-ph037-b228-00116-print-trail-jabours-trained-wild-animal-arena-show-fr,58,,,exterior,sure,,,,,,,,2026-11-19 17:46
+uo-ph037-b228-00117-print-machinery-hall-gallery-view-general-electric-wi,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-19 17:46
+uo-ph037-b228-00123-print-wasco-county-arch-ram-wool-pedestal-apples-wyom,4,,,interior/exhibit,probable,,,,Oregon county booths with Wyoming: domed crossing,,,,2026-11-19 17:46
+uo-ph037-b228-00126-print-manufactures-liberal-arts-varied-industries-pal,5,,,exterior,sure,,,,,7637273,689910,356,2026-11-19 17:47
+uo-ph037-b228-00131-print-main-boulevard-massachusetts-bldg-motto-twin-to,3; 4; 15,,,exterior,sure,,,,,7636538,689398,52,2026-11-19 17:47
+uo-ph037-b228-00132-print-coos-county-bldg-lettered-portico-arched-window,111,,,event/people,sure,1,,,Coos County Building,7636779,689392,194,2026-11-19 17:48
+uo-ph037-b228-00133-print-entrance-colonnade-westward-the-course-of-empir,82,,,exterior,sure,,,,,7637122,689540,255,2026-11-19 17:49
+uo-ph037-b228-00134-print-night-illuminated-restaurant-twin-bell-cupolas-,55,,,night,probable,,night,,,,,,2026-11-19 17:49
+uo-ph037-b228-00136-print-night-illumination-across-guilds-lake-bandstand,f140; 4; 3,,,night,sure,,,,twin-tower building = Foreign Palace,,,,2026-11-19 17:50
+uo-ph037-b228-00142-print-wasco-county-booth-second-view-washington-count,4,,,interior/exhibit,probable,,,,Oregon county booth,,,,2026-11-19 17:53
+uo-ph037-b228-00143-print-linn-county-booth-jar-tables-grain-sheaves-phea,4,,,interior/exhibit,sure,,,,Official Catalogue: Linn County,,,,2026-11-19 17:53
+uo-ph037-b228-00145-print-wasco-county-booth-front-two-attendants-apple-b,4,cat:550-13,,interior/exhibit,sure,,,,Official Catalogue: Wasco County,,,,2026-11-19 17:53
+uo-ph037-b228-00479-print-california-honey-comb-pavilion-wine-bottle-aisl,10,,,interior/exhibit,probable,,,,California honey pavilion,,,,2026-11-19 17:53
+uo-ph037-b228-00480-print-california-bldg-gallery-view-sacramento-valley-,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:53
+uo-ph037-b228-00481-print-california-bldg-floor-view-golden-state-gold-ca,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:53
+uo-ph037-b228-00482-print-california-bldg-alameda-county-case-canned-good,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:53
+uo-ph037-b228-00483-print-colorado-agricultural-exhibit-bldg-ionic-porch-,f46,,,interior/exhibit,sure,,,,Colorado building; flag at half staff,7637427,690003,89,2026-11-19 17:55
+uo-ph037-b228-00492-print-wm-powell-co-cincinnati-valves-whistles-lubrica,6,,,interior/exhibit,sure,,,,Official Catalogue machinery section: Wm. Powell Co.,,,,2026-11-19 17:56
+uo-ph037-b228-00493-print-wm-powell-co-booth-angle-gauld-kline-portland-a,6,,,interior/exhibit,sure,,,,Official Catalogue machinery section: Wm. Powell Co.,,,,2026-11-19 17:56
+uo-ph037-b228-00495-print-hj-heinz-57-varieties-pavilion-arch-colonnade-p,4,cat:371,,interior/exhibit,sure,,,,Official Catalogue: H. J. Heinz Co. (no. 371),,,,2026-11-19 17:56
+uo-ph037-b228-00498-print-womans-college-of-baltimore-goucher-arch-booth-,2,,,interior/exhibit,sure,,,,"Official Catalogue: Woman's College of Baltimore, no. 517, Oriental gallery",,,,2026-11-19 17:56
+uo-ph037-b228-00499-print-womans-college-baltimore-booth-interior-marylan,2,,,interior/exhibit,sure,,,,"Official Catalogue: Woman's College of Baltimore, no. 517, Oriental gallery",,,,2026-11-19 17:56
+uo-ph037-b228-00500-print-william-e-wall-grainer-somerville-faux-wood-mar,5,,,exterior,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-19 17:56
+uo-ph037-b228-00502-print-jackson-county-oregon-booth-balustrade-cougar-w,4,,,interior/exhibit,probable,,,,Oregon county booth,,,,2026-11-19 17:56
+uo-ph037-b228-00506-print-eastern-oregon-experiment-station-grain-tower-u,4,,,interior/exhibit,probable,,,,"grain tower under a dome, Pacific Coast Biscuit",,,,2026-11-19 17:56
+uo-ph037-b228-00507-print-nebraska-corn-colonnade-booth-free-moving-pictu,4,,,interior/exhibit,sure,,,,Official Catalogue: Nebraska,,,,2026-11-19 17:56
+uo-ph037-b228-00512-print-edmund-gurney-ladies-tailor-case-tailored-suits,5,,,interior/exhibit,sure,,,,Official Catalogue: Edmund Gurney,,,,2026-11-19 17:56
+uo-ph037-b228-00560-print-livestock-barns-horses-pens-hill-behind-goldsmi,32,,,view,sure,,,,Goldsmith hill behind,7635383,690160,168,2026-11-19 17:57
+uo-ph037-b228-00561-print-livestock-poultry-yard-wire-pens-rustic-pole-si,32,,,exterior,sure,,,,,7635450,690049,314,2026-11-19 17:57
+uo-ph037-b228-00562-print-trappers-log-cabin-pelts-game-pens-riders-white,32,,,interior/exhibit,sure,,,,trapper's log cabin and game pens,7635394,690071,347,2026-11-19 17:58
+uo-ph037-b228-00571-print-tillamook-rock-lighthouse-model-derrick-govt-bl,41,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:58
+uo-ph037-b228-00573-print-fresnel-lighthouse-lens-govt-bldg-dome-oval-ocu,41,,,interior/exhibit,sure,,,,,,,,2026-11-19 17:58
+uo-ph037-b228-00575-print-dempster-pumps-beatrice-nebraska-hand-pumps-cyl,6,cat:232A-1,,interior/exhibit,sure,,,,Official Catalogue: Dempster Mill Mfg. Co.,,,,2026-11-19 18:02
+uo-ph037-b228-00576-print-washington-bldg-the-palouse-whitman-county-boot,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 18:02
+uo-ph037-b228-00579-print-california-bldg-wine-bottle-towers-cases-preser,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 18:02
+uo-ph037-b228-00582-print-hazelwood-creamery-churn-crank-gear-train-close,4,,,interior/exhibit,sure,,,,"Official Catalogue floor plan: Hazelwood model creamery, no. 137, dairy section",,,,2026-11-19 18:02
+uo-ph037-b228-00583-print-np-ballbearing-hotel-registers-booth-hotel-whit,5,,,interior/exhibit,possible,,,,hall not shown; manufactures / liberal arts exhibit,,,,2026-11-19 18:02
+uo-ph037-b228-00587-print-fairbanks-morse-mining-dept-nissen-stamp-batter,6,,,interior/exhibit,sure,,,,"Official Catalogue machinery section: Fairbanks, Morse & Co.",,,,2026-11-19 18:02
+uo-ph037-b228-00588-print-fairbanks-morse-booth-scales-sheffield-motor-ca,6,,,interior/exhibit,sure,,,,"Official Catalogue machinery section: Fairbanks, Morse & Co.",,,,2026-11-19 18:02
+uo-ph037-b228-00599-print-wyoming-grains-wool-cases-montana-north-dakota-,4,,,interior/exhibit,probable,,,,Wyoming agricultural exhibit is no. 324 in the Agricultural Bldg (catalogue),,,,2026-11-19 18:02
+uo-ph037-b228-00600-print-wyoming-mines-kemmerer-coal-block-doane-rambler,7,,,interior/exhibit,sure,,,,Official Catalogue: Wyoming State Commission mineral exhibit (no. 325),,,,2026-11-19 18:02
+uo-ph037-b228-00610-print-libby-mcneill-libby-chicago-plant-model-chamber,5,,,interior/exhibit,sure,,,,"Official Catalogue: Libby, McNeill & Libby",,,,2026-11-19 18:02
+uo-ph037-b228-00611-print-libby-mcneill-libby-booth-pickles-olives-condim,5,,,interior/exhibit,sure,,,,"Official Catalogue: Libby, McNeill & Libby",,,,2026-11-19 18:02
+uo-ph037-b228-00615-print-utah-minerals-silver-shield-bingham-ore-salt-la,7,,,interior/exhibit,probable,,,,Utah minerals,,,,2026-11-19 18:02
+uo-ph037-b228-00616-print-malleable-steel-range-south-bend-booth-tull-gib,5,,,interior/exhibit,sure,,,,"Official Catalogue: Malleable Steel Range Mfg. Co., South Bend (no. 105)",,,,2026-11-19 18:02
+uo-ph037-b228-00841-print-lenoble-paris-toy-animals-bourgeois-aine-paint-,3,,,interior/exhibit,sure,,,,"Official Catalogue: French section (Lenoble, Bourgeois aine)",,,,2026-11-19 18:02
+uo-ph037-b228-00843-print-kratz-boussac-paris-eureka-dart-guns-targets-to,3,,,interior/exhibit,sure,,,,Official Catalogue: French section (Kratz-Boussac),,,,2026-11-19 18:03
+uo-ph037-b228-00844-print-louis-vuitton-monogram-trunks-french-section-ta,3,,,interior/exhibit,sure,,,,Official Catalogue: French section (Louis Vuitton),,,,2026-11-19 18:03
+uo-ph037-b228-00853-print-westinghouse-electric-mfg-co-aisle-motors-gener,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-19 18:03
+uo-ph037-b228-00856-print-machinery-aisle-reierson-machinery-sarvent-mari,6,,,interior/exhibit,sure,,,,Official Catalogue machinery section: Reierson Machinery; Sarvent engines,,,,2026-11-19 18:03
+uo-ph037-b228-00866-print-ladies-sword-drill-entrance-plaza-curved-colonn,82,,,event/people,sure,,,,,7636786,689421,56,2026-11-19 18:04
+uo-ph037-b228-00867-print-ladies-sword-drill-line-entrance-plaza-curved-c,82,,,event/people,sure,,,,,7636792,689444,62,2026-11-19 18:05
+uo-ph037-b228-00868-print-ladies-drill-team-staffs-entrance-plaza-curved-,82,,,event/people,sure,,,,,7636811,689434,56,2026-11-19 18:05
+uo-ph037-b228-00869-print-pratt-lambert-varnishes-heath-milligan-paint-ka,5,,,interior/exhibit,sure,,,,Official Catalogue: Pratt & Lambert (no. 389-2),,,,2026-11-19 18:05
+uo-ph037-b228-00872-print-airship-flight-over-hangar-crowd-on-grassy-rise,110,,,event/people,sure,,,,,7634944,690263,64,2026-11-19 18:05
+uo-ph037-b228-00878-print-california-bldg-entrance-bell-towers-uniformed-,10,,,event/people,sure,,,,firemen's delegation,,,,2026-11-19 18:06
+uo-ph037-b228-00879-print-night-govt-bldg-twin-towers-illuminated-across-,41,,,night,sure,,,,night,,,,2026-11-19 18:06
+uo-ph037-b228-00882-print-r-hoe-co-saws-tatum-bowen-woodworking-machinery,6,,,interior/exhibit,sure,,,,Official Catalogue machinery section: R. Hoe & Co.,,,,2026-11-19 18:06
+uo-ph037-b228-00894-print-benton-county-grain-panels-no-cyclones-no-droug,4,,,interior/exhibit,sure,,,,Official Catalogue: Benton County,,,,2026-11-19 18:06
+uo-ph037-b228-00895-print-guttman-schiffner-nuremberg-pforzheim-german-se,3,,,interior/exhibit,sure,,,,"Official Catalogue: German section (Guttman, Pforzheim)",,,,2026-11-19 18:06
+uo-ph037-b228-00910-print-western-electric-arc-lamps-electrose-line-mater,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-19 18:06
+uo-ph037-b228-00917-print-igorrote-village-bontoc-men-spears-shields-cook,,,,,,,,,,,,,2026-11-19 18:06
+uo-ph037-b228-00953-print-trail-bldgs-from-trail-lake-domed-palace-bandst,55; 4; 3; f140; 72; 57,,,view,sure,,,,from the Trail; cupola restaurant at the bridge end,7635388,691617,162,2026-11-19 18:08
+uo-ph037-b228-00955-print-hungarian-bldg-site-deck-on-piles-over-lake-sho,20,,,construction,sure,,construction,,,7636346,690685,79,2026-11-19 18:08
+uo-ph037-b228-00999-print-forestry-bldg-end-gable-arched-loggia-balcony-l,1; 10,,,exterior,sure,,,,mission bells at right: California?,7636210,689580,234,2026-11-19 18:09
+uo-ph037-b228-h00520-print-fair-lights-at-night,,,,night,sure,,night,,,7636518,690102,304,2026-11-19 18:10
+uo-ph037-b228-z00398-print-new-york-state-building-front-lawn-curved-port,17,,,exterior,sure,,,,,7636704,690485,69,2026-11-19 18:10
+uo-ph037-b228-z01503-print-view-down-sunken-gardens-to-guilds-lake-govt-b,89; 51; 41,,,event/people,sure,,crowds,,,7636969,689591,313,2026-11-19 18:10
+uo-ph037-b228-z01506-print-idaho-grain-decorated-pavilion-ogee-arch-colon,19,,,interior/exhibit,probable,,,,Idaho grain pavilion; hall unconfirmed,,,,2026-11-19 18:11
+uo-ph037-b228-z01507-print-massachusetts-building-interior-stair-gallery-,15,,,interior/exhibit,sure,,,,interior,,,,2026-11-19 18:11
+uo-ph037-b228-z01510-print-washington-bldg-gallery-educational-clark-lewi,11,,,interior/exhibit,sure,,,,,,,,2026-11-19 18:11
+uo-ph037-b228-z01513-print-trail-barnes-princess-trixie-educated-horse-di,63,,,exterior,sure,1,,,,,,,2026-11-19 18:11
+uo-ph037-b228-z01517-print-wm-powell-co-booth-third-view-official-photogr,6,,,interior/exhibit,sure,,,,Official Catalogue machinery section: Wm. Powell Co.,,,,2026-11-19 18:11
+uo-ph037-b228-z01518-print-california-bldg-fruit-jar-tower-mission-bells-,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 18:11
+uo-ph037-b228-z01519-print-california-bldg-mineral-shelves-big-boulder-as,10,,,interior/exhibit,sure,,,,,,,,2026-11-19 18:11
+uo-ph037-b228-z01529-print-night-illumination-italianate-tower-palace-cig,3,,,night,probable,,night,,Italianate tower palace = Foreign Palace,,,,2026-11-19 18:12
+uo-ph037-b228-z01530-print-night-foreign-exhibits-bldg-entrance-lettered-,3,,,night,sure,,night,,arch lettered FOREIGN EXHIBITS,,,,2026-11-19 18:12
+uo-ph037-b228-z01535-print-french-bronzes-only-place-in-exposition-art-no,3,,,interior/exhibit,sure,,,,Official Catalogue: French section (bronzes),,,,2026-11-19 18:12
+uo-ph037-b228-z01536-print-kratz-boussac-paris-eureka-case-second-view-ro,3,,,interior/exhibit,sure,,,,Official Catalogue: French section (Kratz-Boussac),,,,2026-11-19 18:12
+uo-ph037-b228-z01537-print-french-bronzes-stand-wide-view-counters-art-no,3,,,interior/exhibit,sure,,,,Official Catalogue: French section (bronzes),,,,2026-11-19 18:12
+uo-ph037-b228-z01545-print-burroughs-adding-machine-co-formerly-american-,5,,,interior/exhibit,sure,,,,Official Catalogue: Burroughs Adding Machine,,,,2026-11-19 18:12
+uo-ph037-b228-z01547-print-main-gate-japan-day-crossed-flags-lanterns-tic,82,,,exterior,sure,,,,Japan Day,7637145,689310,322,2026-11-19 18:13
+uo-ph037-b228-z01548-print-benton-county-booth-front-flour-sacks-prunes-d,4,,,interior/exhibit,sure,,,,Official Catalogue: Benton County,,,,2026-11-19 18:13
+uo-ph037-b228-z01549-print-alaska-tlingit-curio-jewelry-booth-four-men-lo,,,,interior/exhibit,,,,,,,,,2026-11-19 18:13
+uo-ph037-b228-z01557-print-govt-bldg-front-towers-scaffolded-dome-colonna,41,,,construction,sure,,construction,,,7635113,692277,338,2026-11-19 18:13
+uo-ph037-b228-z01893-print-northern-electrical-mfg-madison-booth-motors-t,6,,,interior/exhibit,probable,,,,machinery hall,,,,2026-11-19 18:13
+uo-ph037-b229-00020-print-copy2-jabours-trained-wild-animal-show-trail-ca,58; 57,,,exterior,sure,,,,,,,,2026-11-19 18:14
+uo-ph037-b229-00460-print-domed-palace-end-pavilion-ywca-bldg-rose-lawn-f,4; 153,,,event/people,sure,,,,flags at half staff,7636623,690316,89,2026-11-19 18:15
+uo-ph037-b229-00773-print-copy2-sculpture-workers-states-bldg-staff-shop-,4,,,construction,probable,,,,,,,,2026-11-19 18:16
+uo-ph037-b229-00900-print-copy1-oregon-bldg-portico-delegation-with-badge,9; 2,,,event/people,sure,,,,tower building at right = Oriental,7636780,689440,242,2026-11-19 18:16
+uo-ph037-b229-01116-print-forestry-bldg-front-gable-balconies-badged-dele,1,,,event/people,sure,,,,,,,,2026-11-19 18:16
+uo-ph037-b229-01167-print-forestry-bldg-taxidermy-habitat-fish-jars-log-t,1,,,interior/exhibit,sure,,,,,,,,2026-11-19 18:16
+uo-ph037-b229-h00520-print2-fair-lights-at-night,,,,night,,,night,,,,,,2026-11-19 18:16
+uo-ph037-b229-z01234-print-oriental-bldg-japan-section-below-oregon-educa,2,,,interior/exhibit,sure,,,,"Japan section, Oregon educational exhibit in the gallery",,,,2026-11-19 18:16
+uo-ph037-b229-z01235-print-domed-palace-bowed-portico-towered-hall-review,17; 4; 3,,,event/people,sure,,,,reviewing tent at the stair head,7636924,690711,203,2026-11-19 18:17
+uo-ph037-b229-z01237-print-festival-hall-auditorium-water-tanks-construct,8,,,construction,sure,,,,,,,,2026-11-19 18:17
+uo-ph037-df71zw770-westover-giant-group-visit,,,,event/people,,,,,westover terrace,,,,2026-11-19 18:18
+uo-ph037-df71zw89s-fn-clark-sales-office-model-sign,,,,interior/exhibit,,,,,westover terrace,,,,2026-11-19 18:18
+uo-ph037-df735536q-main-entrance-colonnade-westward,82,,,exterior,sure,,,,,7637131,689537,257,2026-11-19 18:18
+uo-ph037-uncaptioned-j3860m21w-eureka-congregational-cadets-banner-washin,11,,,exterior,sure,,,,,,,,2026-11-19 18:18
+uo-ph037-uncaptioned-j3860q53s-crane-bros-paper-booth-staffed-front,5,,,interior/exhibit,sure,,,,Official Catalogue: Crane Bros.,,,,2026-11-19 18:18
+uw-awc2300,60; 2; 76,,,,probable,,,,,,,,2026-11-18 22:13
+uw-awc2301,60; 2; 76,,,exterior,sure,,,,,7635637,690642,17,2026-11-18 22:13
+uw-awc2302,66; 76,,,view,sure,,,,,7635377,690228,325,2026-11-18 22:14
+uw-awc2303,66; 76,,,view,sure,,,,,7635361,690319,277,2026-11-18 22:15
+uw-awc2304,74; 76,,,exterior,sure,1,,,,7635464,690852,254,2026-11-18 22:15
+uw-awc2305,76,,,,,,,,,,,,2026-11-18 22:15
+uw-awc2306,,,,,,,,,,,,,2026-11-18 22:16
+uw-awc2307,76,,,,,,,,,,,,2026-11-18 22:16
+uw-awc2308,76; 66,,,event/people,,,,,,,,,2026-11-18 22:16
+uw-awc2772,110; 41,,,view,sure,,balloon aerials,,,7634881,690276,348,2026-11-18 22:16
+uw-awc2773,110; 41,,,view,,,balloon aerials,,,7634794,690325,357,2026-11-18 22:16
+uw-awc2774,110,,,view,sure,,balloon aerials,,,7635002,690497,164,2026-11-18 22:17
+uw-awc2775,110,,,view,sure,,balloon aerials,,,7634924,690403,163,2026-11-18 22:18
+uw-awc2776,110; 41,,,view,sure,,balloon aerials,,,7635063,690380,1,2026-11-18 22:18
+uw-awc2777,110,,,view,sure,,balloon aerials,,,7634954,690381,75,2026-11-18 22:19
+uw-awc2778,41,,,view,sure,,,,,7635119,690923,356,2026-11-18 22:19
+uw-awc2779,2; 3,,,view,sure,,,,,7636307,689852,123,2026-11-18 22:20
+uw-awc2780,8,,,construction,sure,,construction,,Festival Hall,7637730,690125,252,2026-11-18 22:21
+uw-awc2781,4,,,view,sure,,,,,,,,2026-11-18 22:21
+uw-awc2782,,,,view,sure,1,,,Press Office,7636979,689407,172,2026-11-18 22:23
+uw-awc2783,f299,,,exterior,sure,,,,,7635438,689687,338,2026-11-18 22:23
+uw-awc2784,f299,,,exterior,sure,,,,,7635475,689702,303,2026-11-18 22:24
+uw-awc2785,3; 51,,,view,sure,,,,,7637058,689633,272,2026-11-18 22:24
+uw-awc2786,41; 82,,,view,sure,,,,,7635449,692960,278,2026-11-18 22:24
+uw-awc2788,42; 41,,,exterior,sure,,,,,7634734,692208,243,2026-11-18 22:25
+uw-awc2789,f129,,,exterior,sure,,,,,7636405,689357,152,2026-11-18 22:25
+uw-awc2790,7,,,exterior,sure,,,,,,,,2026-11-18 22:26
+uw-awc2791,1,,,exterior,sure,,,,,,,,2026-11-18 22:26
+uw-awc2792,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 22:26
+uw-awc2793,1,,,exterior,sure,,,,,,,,2026-11-18 22:26
+uw-awc2794,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 22:26
+uw-awc2795,1,,,interior/exhibit,sure,,,,,,,,2026-11-18 22:26
+uw-awc2796,153,,,exterior,sure,,,,,,,,2026-11-18 22:27
+uw-awc2797,2,,,view,sure,,,,,,,,2026-11-18 22:27
+uw-awc2798,2,,,view,sure,,,,,7636382,689333,359,2026-11-18 22:28
+uw-awc2799,f140; 41,,,night,sure,,night,,,7636471,690327,324,2026-11-18 22:29
+uw-awc2800,1,,,night,sure,,night,,,,,,2026-11-18 22:29
+uw-awc2801,3,,,night,sure,,night,,,,,,2026-11-18 22:29
+uw-awc2802,,,,night,,,night,,,7635322,691681,133,2026-11-18 22:30
+uw-awc2803,41,,,night,sure,,night,,,,,,2026-11-18 22:30
+uw-awc2804,41; f140,,,night,sure,,night,,,,,,2026-11-18 22:30
+uw-awc2805,,,,,sure,,,,Maine State Building,,,,2026-11-18 22:31
+uw-awc2806,f46; 4,,,view,sure,,,,,,,,2026-11-18 22:31
+uw-awc2807,22,,,view,sure,,,,,7636916,690573,141,2026-11-18 22:33
+uw-awc2808,19,,,exterior,sure,,,,,,,,2026-11-18 22:33
+uw-awc2809,19,,,interior/exhibit,sure,,,,,,,,2026-11-18 22:33
+uw-awc2810,15,,,exterior,sure,,,,,,,,2026-11-18 22:33
+uw-awc2811,12,,,exterior,sure,,,,,,,,2026-11-18 22:33
+uw-awc2812,10,,,exterior,sure,,,,,,,,2026-11-18 22:33
+uw-awc2813,10,,,exterior,sure,,,,,,,,2026-11-18 22:34
+uw-awc2814,10,,,exterior,sure,,,,,,,,2026-11-18 22:34
+uw-awc2815,10,,,exterior,sure,,,,,,,,2026-11-18 22:34
+uw-awc2816,21,,,exterior,sure,,,,,7636807,690804,20,2026-11-18 22:34
+uw-awc2817,11,,,view,sure,,,,,7636406,689773,284,2026-11-18 22:35
+uw-awc2818,17,,,exterior,sure,,,,,7636866,690421,352,2026-11-18 22:36
+uw-awc2819,17,,,view,sure,,,,,7636748,690465,46,2026-11-18 22:36
+uw-awc2820,9,,,exterior,sure,,,,,7636745,689429,236,2026-11-18 22:36
+uw-awc2821,9; 2,,,view,sure,,,,,7636892,689450,270,2026-11-18 22:37
+uw-awc2822,9,,,exterior,sure,,,,,7636752,689441,242,2026-11-18 22:37
+uw-awc2823,,,,event/people,sure,,,,,7635644,690206,120,2026-11-18 22:37
+uw-awc2824,,,,event/people,sure,,,,,7635623,690187,125,2026-11-18 22:38
+uw-awc2825,,,,view,,,,,,7635622,690197,119,2026-11-18 22:38
+uw-awc2826,11,,,view,,,gardens,,,7635646,690167,94,2026-11-18 22:38
+uw-awc2828,,,,view,,,gardens,,,,,,2026-11-18 22:38
+uw-awc2829,77; 76,,,construction,sure,,construction,,,7635069,692227,138,2026-11-18 22:39
+uw-awc2830,,,,construction,sure,,construction,,,7636362,690499,153,2026-11-18 22:39
+uw-awc2831,89; 4; 3; 51,,,construction,sure,,construction,,,7636964,689545,331,2026-11-18 22:40
+uw-awc2832,41; 84,,,construction,sure,,construction,,,7635875,690432,345,2026-11-18 22:41
+uw-awc2833,82,,,view,sure,1,,,,7637192,689093,337,2026-11-18 22:41
+uw-awc2834,82; 13,,,construction,sure,,construction,,,7637124,689554,237,2026-11-18 22:42
+uw-awc2835,82,,,view,sure,,,,,7637192,689246,324,2026-11-18 22:42
+uw-awc2836,82; 13,,,view,sure,,,,,7637103,689538,258,2026-11-18 22:43
+uw-awc2838,63; 76,,,exterior,sure,1,,,,,,,2026-11-18 22:43
+uw-awc2840,,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2841,,,,night,,,night,,,,,,2026-11-18 22:43
+uw-awc2842,41,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2843,41,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2845,,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2846,10,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2847,41,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2848,41; 44,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2849,41,,,interior/exhibit,,,,,,,,,2026-11-18 22:43
+uw-awc2850,41,,,interior/exhibit,,,,,,,,,2026-11-18 22:44
+uw-awc2852,,,,,,,,,,,,,2026-11-18 22:44
+uw-awc2853,79; 76,,,exterior,sure,1,,,,7635503,690632,257,2026-11-18 22:44
+uw-awc2854,84; 4,,,view,sure,,,,,7635332,691607,136,2026-11-18 22:45
+uw-awc2855,f140; 41,,,view,sure,,,,,7636449,690391,338,2026-11-18 22:46
+uw-awc2856,77; 41,,,view,sure,,,,,7635398,690974,351,2026-11-18 22:46
+uw-awc2857,77; 76; 11,,,view,sure,,,,,7635308,692070,156,2026-11-18 22:49
+uw-awc2858,39,,,view,sure,,,,,7635314,690783,258,2026-11-18 22:49
+uw-awc2859,17,,,construction,sure,,construction,,,7636786,690634,134,2026-11-18 22:51
+uw-awc2860,41,,,view,sure,,,,,7635536,692848,145,2026-11-18 22:51
+uw-awc2861,41,,,,,,,,,,,,2026-11-18 20:52
+uw-awc2862,4,,,,,,opening day,,,,,,2026-11-18 20:53
+uw-awc2863,12,,,exterior,sure,,,,,7637282,689945,139,2026-11-18 20:53
+uw-awc2864,10,,,,,,,,,,,,2026-11-18 20:54
+uw-awc2865,,,,event/people,,,,,,,,,2026-11-18 20:55
+uw-awc2866,,,,event/people,,,,,,,,,2026-11-18 19:14
+uw-awc2867,17,,,exterior,sure,,,,,7636799,690619,145,2026-11-18 19:15
+uw-awc2868,3; 4,,,view,sure,,,,,7636258,690062,98,2026-11-18 19:16
+uw-awc2869,1; 76,,,exterior,sure,,,,,,,,2026-11-18 19:17
+uw-awc2870,,,,,,,,,,,,,2026-11-18 19:18
+uw-awc2871,,,,,,,statuary,,,,,,2026-11-18 19:19
+uw-awc2872,,,,,,,statuary,,,,,,2026-11-18 19:19
+uw-awc2873,89,,Sacajawea Statue,view,sure,,statuary,,,7636530,690238,149,2026-11-18 19:20
+uw-awc2874,,,Meriwether Lewis Statue,exterior,sure,,statuary,,,7636542,690119,281,2026-11-18 19:21
+uw-awc2875,,,William Clark Statue,exterior,sure,,statuary,,,7636628,690157,3,2026-11-18 19:21
+uw-awc2876,89; 91,,,view,sure,,gardens,,,7636798,689957,220,2026-11-18 19:23
+uw-awc2877,51,,,exterior,sure,,statuary,,,7636971,689589,324,2026-11-18 19:23
+uw-awc2878,,,,view,,,statuary,,,,,,2026-11-18 19:23
+uw-awc2879,89; 51,,,view,sure,,gardens,,,7637003,689537,321,2026-11-18 19:24
+uw-awc2880,66; 76,,,exterior,sure,,,,,7635419,690622,207,2026-11-18 19:25
+uw-awc2882,58; 76,,,exterior,sure,,,,,7635499,690690,5,2026-11-18 19:25
+uw-awc2883,32; 76,,,exterior,sure,,,,,7635372,690192,142,2026-11-18 19:25
+uw-awc2884,76,,,,,,,1,,,,,2026-11-18 19:33
+uw-awc2885,76,,,,,,,1,,,,,2026-11-18 19:33
+uw-awc2886,61; 76,,Wild White Swan,exterior,sure,,,,,7635523,690547,132,2026-11-18 19:35
+uw-awc2887,58; 76,,,exterior,sure,,,,,7635474,690745,82,2026-11-18 19:35
+uw-awc2888,75; 76; 74,,,exterior,sure,,,,,7635490,690695,327,2026-11-18 19:39
+uw-awc2889,76,,,event/people,,,,,153 / 561 · uw-awc2889 + − Fit ⇱ Clear Click where the camera stood Mrs. H.W. Goode,,,,2026-11-18 19:39
+uw-awc2890,76; 66,,,event/people,,,,,,,,,2026-11-18 19:39
+uw-awc2891,76,,,,,,,,,,,,2026-11-18 19:39
+uw-awc2892,76,,,,,,,,,,,,2026-11-18 19:41
+uw-awc2893,76,,,,,,,,,,,,2026-11-18 19:41
+uw-awc2894,76,,,,,,,,,,,,2026-11-18 19:41
+uw-awc2895,76,,,,,,,,,,,,2026-11-18 19:41
+uw-awc2896,76; 66,,,event/people,,,,,,,,,2026-11-18 19:41
+uw-awc2897,76; 71; 69,,,view,sure,,,,,7635590,690183,347,2026-11-18 19:42
+uw-awc2898,60; 76,,,exterior,sure,,,,,7635513,690591,73,2026-11-18 19:42
+uw-awc2899,76,,,event/people,,,,,,,,,2026-11-18 19:42

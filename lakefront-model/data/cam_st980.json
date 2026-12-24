@@ -1,0 +1,19 @@
+{
+ "what": "LoC 2022653980 (LOT 11035-1, no. 650), left picture of the full scan 1s46399u.tif, cropped to rows 227:2636, columns 430:2950 of the 5842 px scan",
+ "q": [
+  7635632.210138,
+  690448.144983,
+  105.318638,
+  1.545833,
+  0.006185,
+  0.003133,
+  5044.313575
+ ],
+ "order": "e, n, level, azimuth, pitch, roll, f (px)",
+ "principal_px": [
+  1260,
+  1208
+ ],
+ "held_by": "13 points of the Agricultural Building's north-west end and the Grand Stairway's lamps",
+ "fit_px": "mostly under 6, the platform lamps 11"
+}

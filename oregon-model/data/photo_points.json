@@ -1,0 +1,27 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in the plan.py frame (x along the front toward the Oriental, z out of the front, y up)",
+ "JW120": {"points": [
+  {"name": "column 1 base", "px": [405, 935], "ft": ["-24.5", "FL", "35"]},
+  {"name": "column 6 base", "px": [1210, 935], "ft": ["24.5", "FL", "35"]},
+  {"name": "column 1 capital top", "px": [405, 545], "ft": ["-24.5", "FL+CAP", "35"]},
+  {"name": "column 6 capital top", "px": [1210, 545], "ft": ["24.5", "FL+CAP", "35"]},
+  {"name": "west wing parapet top", "px": [172, 422], "ft": ["-46", "WP", "23"]},
+  {"name": "east wing parapet top", "px": [1460, 420], "ft": ["46", "WP", "23"]},
+  {"name": "west wing wall under cornice", "px": [170, 525], "ft": ["-46", "WC", "23"]},
+  {"name": "east wing wall under cornice", "px": [1462, 525], "ft": ["46", "WC", "23"]},
+  {"name": "west wing wall at terrace", "px": [172, 942], "ft": ["-46", "FL", "23"]},
+  {"name": "east wing wall at terrace", "px": [1460, 942], "ft": ["46", "FL", "23"]},
+  {"name": "attic top west", "px": [383, 356], "ft": ["-27", "AT", "AZ"]},
+  {"name": "attic top east", "px": [1232, 356], "ft": ["27", "AT", "AZ"]}
+ ]},
+ "BA847": {"points": [
+  {"name": "column 1 base", "px": [838, 750], "ft": ["-24.5", "FL", "35"]},
+  {"name": "column 6 base", "px": [1370, 748], "ft": ["24.5", "FL", "35"]},
+  {"name": "column 1 capital top", "px": [840, 357], "ft": ["-24.5", "FL+CAP", "35"]},
+  {"name": "column 6 capital top", "px": [1372, 432], "ft": ["24.5", "FL+CAP", "35"]},
+  {"name": "west wing front corner, under cornice", "px": [465, 300], "ft": ["-46", "WC", "23"]},
+  {"name": "west wing back corner, under cornice", "px": [218, 368], "ft": ["-46", "WC", "-23"]},
+  {"name": "west wing front corner, parapet top", "px": [478, 172], "ft": ["-46", "WP", "23"]},
+  {"name": "west wing at the centre, parapet top", "px": [725, 212], "ft": ["-27", "WP", "23"]}
+ ]}
+}

@@ -1,0 +1,3 @@
+== castle cost 45.7 {'TU': -131.0, 'TV': 11.0, 'TR': 6.6, 'CT': 76.7, 'UN': -152.6, 'WT': 42.5, 'EI': 40.7, 'BB': 74.2}
+castle pos [-139.1   36.4  -65.5] f/w 1.85 c [-0.1    0.028] roll 1.1
+    tower S -12,0  tower N 1,0  merlon top -2,-1  band foot front 3,-10  band S 30,6  band N -3,4  wall N foot 1,-2  wall N top -0,-0  inc eave -22,-1  inc foot 15,2

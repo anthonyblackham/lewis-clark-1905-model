@@ -1,0 +1,333 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] = plan (u, up from the porch floor / terrace, v); see scripts/plan.py. +u (north-east) is on the viewer's LEFT. CU = 48.35 centre line; PH = half the pediment; CO, CI = the outer and inner columns' offsets from the centre line; MU0, MU1 = the main block's south-west and north-east walls.",
+ "O24": {
+  "cam_uv": [
+   40,
+   -45
+  ],
+  "points": [
+   {
+    "name": "pediment apex",
+    "px": [
+     827,
+     285
+    ],
+    "ft": [
+     "CU",
+     "PA",
+     "0"
+    ]
+   },
+   {
+    "name": "pediment, north-east foot",
+    "px": [
+     504,
+     432
+    ],
+    "ft": [
+     "CU+PH",
+     "PB",
+     "0"
+    ]
+   },
+   {
+    "name": "pediment, south-west foot",
+    "px": [
+     1165,
+     429
+    ],
+    "ft": [
+     "CU-PH",
+     "PB",
+     "0"
+    ]
+   },
+   {
+    "name": "main block, north-east corner, cornice",
+    "px": [
+     205,
+     460
+    ],
+    "ft": [
+     "MU1",
+     "CM",
+     "11.8"
+    ]
+   },
+   {
+    "name": "main block, south-west corner, cornice",
+    "px": [
+     1500,
+     455
+    ],
+    "ft": [
+     "MU0",
+     "CM",
+     "11.8"
+    ]
+   },
+   {
+    "name": "column NE outer, capital top",
+    "px": [
+     545,
+     500
+    ],
+    "ft": [
+     "CU+CO",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column NE outer, base",
+    "px": [
+     545,
+     882
+    ],
+    "ft": [
+     "CU+CO",
+     "CB",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column NE inner, capital top",
+    "px": [
+     736,
+     500
+    ],
+    "ft": [
+     "CU+CI",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column NE inner, base",
+    "px": [
+     736,
+     882
+    ],
+    "ft": [
+     "CU+CI",
+     "CB",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW inner, capital top",
+    "px": [
+     928,
+     500
+    ],
+    "ft": [
+     "CU-CI",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW inner, base",
+    "px": [
+     928,
+     882
+    ],
+    "ft": [
+     "CU-CI",
+     "CB",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW outer, capital top",
+    "px": [
+     1122,
+     500
+    ],
+    "ft": [
+     "CU-CO",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW outer, base",
+    "px": [
+     1122,
+     882
+    ],
+    "ft": [
+     "CU-CO",
+     "CB",
+     "1.2"
+    ]
+   }
+  ],
+  "probe": []
+ },
+ "U96": {
+  "cam_uv": [
+   33,
+   -40
+  ],
+  "points": [
+   {
+    "name": "pediment apex",
+    "px": [
+     795,
+     312
+    ],
+    "ft": [
+     "CU",
+     "PA",
+     "0"
+    ]
+   },
+   {
+    "name": "pediment, north-east foot",
+    "px": [
+     624,
+     392
+    ],
+    "ft": [
+     "CU+PH",
+     "PB",
+     "0"
+    ]
+   },
+   {
+    "name": "pediment, south-west foot",
+    "px": [
+     973,
+     390
+    ],
+    "ft": [
+     "CU-PH",
+     "PB",
+     "0"
+    ]
+   },
+   {
+    "name": "main block, north-east corner, cornice",
+    "px": [
+     440,
+     413
+    ],
+    "ft": [
+     "MU1",
+     "CM",
+     "11.8"
+    ]
+   },
+   {
+    "name": "main block, south-west corner, cornice",
+    "px": [
+     1139,
+     413
+    ],
+    "ft": [
+     "MU0",
+     "CM",
+     "11.8"
+    ]
+   },
+   {
+    "name": "column NE outer, capital top",
+    "px": [
+     653,
+     424
+    ],
+    "ft": [
+     "CU+CO",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column NE outer, base",
+    "px": [
+     653,
+     595
+    ],
+    "ft": [
+     "CU+CO",
+     "CB",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column NE inner, capital top",
+    "px": [
+     752,
+     424
+    ],
+    "ft": [
+     "CU+CI",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column NE inner, base",
+    "px": [
+     752,
+     595
+    ],
+    "ft": [
+     "CU+CI",
+     "CB",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW inner, capital top",
+    "px": [
+     853,
+     424
+    ],
+    "ft": [
+     "CU-CI",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW inner, base",
+    "px": [
+     853,
+     595
+    ],
+    "ft": [
+     "CU-CI",
+     "CB",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW outer, capital top",
+    "px": [
+     955,
+     424
+    ],
+    "ft": [
+     "CU-CO",
+     "CC",
+     "1.2"
+    ]
+   },
+   {
+    "name": "column SW outer, base",
+    "px": [
+     955,
+     595
+    ],
+    "ft": [
+     "CU-CO",
+     "CB",
+     "1.2"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

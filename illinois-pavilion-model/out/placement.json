@@ -1,0 +1,158 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7636942.05,
+ "origin_n": 690623.67,
+ "origin_note": "GLB origin = the Lincoln Homestead's (homestead-model/scripts/plan.py): its south-west corner at its floor line",
+ "rotation_ccw_deg": 98.09,
+ "glb_axes": "GLB +X = the homestead's plan u (north along the front), +Y up, +Z = plan v (east). Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "spot_surfaces_2913": [
+  {
+   "ring": [
+    [
+     7636947.28,
+     690561.43
+    ],
+    [
+     7636940.12,
+     690609.33
+    ],
+    [
+     7636979.39,
+     690615.2
+    ],
+    [
+     7636986.55,
+     690567.3
+    ]
+   ],
+   "spots": [
+    [
+     7636948.63,
+     690563.25,
+     67.3
+    ],
+    [
+     7636946.65,
+     690576.5,
+     67.3
+    ],
+    [
+     7636944.87,
+     690588.37,
+     67.3
+    ],
+    [
+     7636943.1,
+     690600.24,
+     67.3
+    ],
+    [
+     7636941.87,
+     690608.48,
+     67.35
+    ],
+    [
+     7636957.93,
+     690564.64,
+     67.4
+    ],
+    [
+     7636966.83,
+     690565.97,
+     67.5
+    ],
+    [
+     7636975.73,
+     690567.3,
+     67.7
+    ],
+    [
+     7636984.27,
+     690568.98,
+     67.9
+    ],
+    [
+     7636982.05,
+     690583.82,
+     68.0
+    ],
+    [
+     7636979.98,
+     690597.66,
+     68.1
+    ],
+    [
+     7636977.63,
+     690613.42,
+     68.2
+    ],
+    [
+     7636949.21,
+     690609.37,
+     67.45
+    ],
+    [
+     7636959.1,
+     690610.85,
+     67.7
+    ],
+    [
+     7636967.02,
+     690612.03,
+     68.0
+    ],
+    [
+     7636960.2,
+     690576.5,
+     67.4
+    ],
+    [
+     7636956.94,
+     690598.26,
+     67.4
+    ],
+    [
+     7636974.04,
+     690578.57,
+     67.6
+    ],
+    [
+     7636970.79,
+     690600.33,
+     67.7
+    ]
+   ],
+   "pins": [],
+   "feather_ft": 6
+  }
+ ],
+ "grade_order": 2,
+ "grade_ft": 69.8,
+ "grade_note": "the homestead's floor line (city datum); the pavilion's floor is 0.6 ft below it",
+ "footprint_2913": [
+  [
+   7636950.5,
+   690565.7
+  ],
+  [
+   7636944.4,
+   690606.6
+  ],
+  [
+   7636975.3,
+   690611.3
+  ],
+  [
+   7636981.4,
+   690570.4
+  ]
+ ],
+ "heights_ft_above_grade": {
+  "floor": -0.59,
+  "column_top": 9.66,
+  "eave": 12.56,
+  "ridge": 17.88
+ },
+ "plan_source": "Sanborn June 1905 sheet 1 (Pavilion), refined with photos"
+}

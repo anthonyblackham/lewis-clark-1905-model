@@ -1,0 +1,104 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7636806.0,
+ "origin_n": 690385.4,
+ "origin_note": "the pedestal's middle",
+ "rotation_ccw_deg": 232.0,
+ "glb_axes": "GLB +X = the chief's left, +Y up, +Z = the way he faces. Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "grade_ft": 71.8,
+ "grade_note": "the lawn below the upper walk (lakefront-model slope1905.py), levelled under the pedestal",
+ "spot_surfaces_2913": [
+  {
+   "ring": [
+    [
+     7636823.0,
+     690383.59
+    ],
+    [
+     7636811.87,
+     690369.35
+    ],
+    [
+     7636789.0,
+     690387.21
+    ],
+    [
+     7636800.13,
+     690401.45
+    ]
+   ],
+   "spots": [
+    [
+     7636818.98,
+     690384.14,
+     71.8
+    ],
+    [
+     7636810.31,
+     690390.92,
+     71.8
+    ],
+    [
+     7636801.64,
+     690397.69,
+     71.8
+    ],
+    [
+     7636814.67,
+     690378.63,
+     71.8
+    ],
+    [
+     7636806.0,
+     690385.4,
+     71.8
+    ],
+    [
+     7636797.33,
+     690392.17,
+     71.8
+    ],
+    [
+     7636810.36,
+     690373.11,
+     71.8
+    ],
+    [
+     7636801.69,
+     690379.88,
+     71.8
+    ],
+    [
+     7636793.02,
+     690386.66,
+     71.8
+    ]
+   ],
+   "feather_ft": 12.0,
+   "grade_order": 4
+  }
+ ],
+ "roads_2913": [
+  [
+   [
+    [
+     7636819.91,
+     690383.21
+    ],
+    [
+     7636811.49,
+     690372.43
+    ],
+    [
+     7636792.09,
+     690387.59
+    ],
+    [
+     7636800.51,
+     690398.37
+    ]
+   ]
+  ]
+ ]
+}

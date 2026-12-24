@@ -1,0 +1,198 @@
+[
+ {
+  "id": "street",
+  "label": "The street from the shore end (UO PH037 b216 00476)",
+  "title": "The street from the shore end (UO PH037 b216 00476)",
+  "w": 1600,
+  "h": 1187
+ },
+ {
+  "id": "japan",
+  "label": "Fair Japan to the bridge (UW AWC2888)",
+  "title": "Fair Japan to the bridge (UW AWC2888)",
+  "w": 1600,
+  "h": 1183
+ },
+ {
+  "id": "jabour",
+  "label": "Jabour's to the bridge (UW AWC2882)",
+  "title": "Jabour's to the bridge (UW AWC2882)",
+  "w": 1600,
+  "h": 1210
+ },
+ {
+  "id": "east",
+  "label": "East backs and the beer garden (City of Portland Archives AP/7592)",
+  "title": "East backs and the beer garden (City of Portland Archives AP/7592)",
+  "w": 1600,
+  "h": 1090
+ },
+ {
+  "id": "west",
+  "label": "West backs from the hill (Multnomah County Library JWpic-000171)",
+  "title": "West backs from the hill (Multnomah County Library JWpic-000171)",
+  "w": 1600,
+  "h": 1054
+ },
+ {
+  "id": "far",
+  "label": "The pier from Willamette Heights (OHS bb000408)",
+  "title": "The pier from Willamette Heights (OHS bb000408)",
+  "w": 1600,
+  "h": 690
+ },
+ {
+  "id": "hill",
+  "label": "From the hill to the south (LoC 2022654047)",
+  "title": "From the hill to the south (LoC 2022654047)",
+  "w": 1600,
+  "h": 1734
+ },
+ {
+  "id": "north",
+  "label": "The bridge end from the Government Building (LoC 2022654051)",
+  "title": "The bridge end from the Government Building (LoC 2022654051)",
+  "w": 1600,
+  "h": 607
+ },
+ {
+  "id": "south",
+  "label": "South from the bridge end (LoC 2022654016)",
+  "title": "South from the bridge end (LoC 2022654016)",
+  "w": 1600,
+  "h": 1658
+ },
+ {
+  "id": "bis",
+  "label": "Bismarck Cafe (UO PH037 b228 00111)",
+  "title": "Bismarck Cafe (UO PH037 b228 00111)",
+  "w": 1600,
+  "h": 1163
+ },
+ {
+  "id": "jab",
+  "label": "Jabour's arena (UO PH037 b228 00116)",
+  "title": "Jabour's arena (UO PH037 b228 00116)",
+  "w": 1600,
+  "h": 1281
+ },
+ {
+  "id": "scene",
+  "label": "Scene on the Trail (Sights and Scenes, p. 73)",
+  "title": "Scene on the Trail (Sights and Scenes, p. 73)",
+  "w": 1600,
+  "h": 1110
+ },
+ {
+  "id": "sib",
+  "label": "A Trip to Siberia (Sights and Scenes, p. 87)",
+  "title": "A Trip to Siberia (Sights and Scenes, p. 87)",
+  "w": 1600,
+  "h": 1110
+ },
+ {
+  "id": "parade",
+  "label": "Parade on the Trail (OHS bb000390)",
+  "title": "Parade on the Trail (OHS bb000390)",
+  "w": 1600,
+  "h": 1168
+ },
+ {
+  "id": "cairo",
+  "label": "Streets of Cairo gate (UO PH037 b228 00112)",
+  "title": "Streets of Cairo gate (UO PH037 b228 00112)",
+  "w": 1600,
+  "h": 1305
+ },
+ {
+  "id": "casc",
+  "label": "The Cascades (UW AWC2886)",
+  "title": "The Cascades (UW AWC2886)",
+  "w": 1600,
+  "h": 1146
+ },
+ {
+  "id": "elk",
+  "label": "Princess Trixie and the Diving Elk (UO PH037 Z01513)",
+  "title": "Princess Trixie and the Diving Elk (UO PH037 Z01513)",
+  "w": 1600,
+  "h": 1233
+ },
+ {
+  "id": "chute",
+  "label": "Shooting the Chutes (City of Portland Archives A2004-002.309)",
+  "title": "Shooting the Chutes (City of Portland Archives A2004-002.309)",
+  "w": 1600,
+  "h": 870
+ },
+ {
+  "id": "tower",
+  "label": "The Chutes tower from the Washington Building (LoC 2022653997)",
+  "title": "The Chutes tower from the Washington Building (LoC 2022653997)",
+  "w": 1600,
+  "h": 896
+ },
+ {
+  "id": "street1",
+  "label": "Inside the Streets of Cairo (LoC 2022653972)",
+  "title": "Inside the Streets of Cairo (LoC 2022653972)",
+  "w": 1600,
+  "h": 1531
+ },
+ {
+  "id": "camels",
+  "label": "Camel parade, Streets of Cairo (LoC 2022653981)",
+  "title": "Camel parade, Streets of Cairo (LoC 2022653981)",
+  "w": 1600,
+  "h": 1553
+ },
+ {
+  "id": "rest",
+  "label": "Fair Japan restaurant staff (UO PH037 b225 00644)",
+  "title": "Fair Japan restaurant staff (UO PH037 b225 00644)",
+  "w": 1600,
+  "h": 1293
+ },
+ {
+  "id": "castle",
+  "label": "Haunted Castle (City of Portland Archives A2004-002.312)",
+  "title": "Haunted Castle (City of Portland Archives A2004-002.312)",
+  "w": 1600,
+  "h": 2219
+ },
+ {
+  "id": "inc",
+  "label": "Infant Incubators (OSU set 049, slide 24)",
+  "title": "Infant Incubators (OSU set 049, slide 24)",
+  "w": 1600,
+  "h": 1052
+ },
+ {
+  "id": "sun",
+  "label": "Land of the Midnight Sun (Sights and Scenes, p. 81)",
+  "title": "Land of the Midnight Sun (Sights and Scenes, p. 81)",
+  "w": 1600,
+  "h": 1112
+ },
+ {
+  "id": "mirth",
+  "label": "Temple of Mirth (City of Portland Archives A2004-002.311)",
+  "title": "Temple of Mirth (City of Portland Archives A2004-002.311)",
+  "w": 1600,
+  "h": 1074
+ },
+ {
+  "id": "galv",
+  "label": "The Galveston Flood (Sights and Scenes, p. 89)",
+  "title": "The Galveston Flood (Sights and Scenes, p. 89)",
+  "w": 1600,
+  "h": 2270
+ },
+ {
+  "id": "klon",
+  "label": "Alaska-Klondike mine (Sights and Scenes, p. 90)",
+  "title": "Alaska-Klondike mine (Sights and Scenes, p. 90)",
+  "w": 1600,
+  "h": 1115
+ }
+]

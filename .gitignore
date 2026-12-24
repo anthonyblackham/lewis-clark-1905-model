@@ -1,0 +1,23 @@
+__pycache__/
+logs/
+dist/
+clean_build.txt
+# generated: python scripts/build_all.py makes these again. Placements are kept: the models read each other's.
+**/out/*
+!**/out/placement.json
+qgis/terrain/combined_block_*
+# review pages use archive photos: not in the repository
+**/review/**/*.jpg
+**/review/**/*.png
+**/viewer/photos/
+# QGIS side files
+*.gpkg-wal
+*.gpkg-shm
+# optional add-ons, 46 MB, kept beside the repository (release files): today's lidar ground and the 1906 hills
+qgis/terrain/lidar_city_block_model.glb
+qgis/terrain/hills_1906_block_model.glb
+# the City of Portland's summer 2025 aerial: licence not confirmed. scripts/fetch_basemaps.py fetches it for your own copy
+qgis/terrain/basemap_aerial_2025.jpg
+*.tmp
+*.aux.xml
+qgis/*.qgz~

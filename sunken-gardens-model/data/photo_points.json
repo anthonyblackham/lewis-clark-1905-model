@@ -1,0 +1,20 @@
+{
+ "_note": "px in viewer/photos (1600 px copies); ft = model frame (plan.py) with free dims D (garden depth), ZC (the side flights' centre, |z|), RUN (bank run). The near (southeast) rim row: a lamp at each corner and six urn pedestals between, evenly spaced (Z01503).",
+ "Z1503": {
+  "points": [
+   {"name": "near row, W corner lamp base", "px": [205, 822], "ft": ["-63.7", "0", "244.1"]},
+   {"name": "near row, ped 1 base", "px": [377, 830], "ft": ["-45.5", "0", "244.1"]},
+   {"name": "near row, ped 2 base", "px": [555, 835], "ft": ["-27.3", "0", "244.1"]},
+   {"name": "near row, ped 5 base", "px": [1077, 852], "ft": ["27.3", "0", "244.1"]},
+   {"name": "near row, ped 6 base", "px": [1252, 860], "ft": ["45.5", "0", "244.1"]},
+   {"name": "near row, E corner lamp base", "px": [1415, 865], "ft": ["63.7", "0", "244.1"]},
+   {"name": "statue fountain, top front edge", "px": [805, 680], "ft": ["0", "3.2", "53+RUN"]},
+   {"name": "W flight top centre", "px": [410, 735], "ft": ["-63.7", "0", "ZC"]},
+   {"name": "W flight foot centre", "px": [482, 770], "ft": ["-63.7+RUN", "-D", "ZC"]},
+   {"name": "E flight top centre", "px": [1200, 765], "ft": ["63.7", "0", "ZC"]},
+   {"name": "E flight foot centre", "px": [1125, 790], "ft": ["63.7-RUN", "-D", "ZC"]}
+  ],
+  "probe": [{"name": "Remington pedestal front base", "px": [835, 1085], "plane": ["y", "0"]},
+            {"name": "Remington lawn far edge (axis)", "px": [800, 958], "plane": ["y", "0"]}]
+ }
+}

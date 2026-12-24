@@ -1,0 +1,12 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in the plan.py frame (x south +, z from the back wall west +)",
+ "JW125": {"points": [
+  {"name": "entrance base", "px": [780, 527], "ft": ["CX", "0", "D"]},
+  {"name": "eave at north wing", "px": [285, 418], "ft": ["WN1", "EAVE", "D"]},
+  {"name": "eave at south wing", "px": [1280, 418], "ft": ["WS0", "EAVE", "D"]},
+  {"name": "S wing front inner top", "px": [1380, 400], "ft": ["WS0", "WH", "WZ"]},
+  {"name": "gable top", "px": [780, 303], "ft": ["CX", "GT", "D + 0.3"]},
+  {"name": "N pedestal top", "px": [700, 358], "ft": ["CX - 21.5", "46.5", "D + 1"]},
+  {"name": "S pedestal top", "px": [862, 358], "ft": ["CX + 21.5", "46.5", "D + 1"]}
+ ]}
+}

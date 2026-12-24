@@ -1,0 +1,447 @@
+{
+ "_note": "px in viewer/photos (1600 px copies); ft = model frame (frame.py: x NE, y up from the plaza deck at 21, z up the stair). Anchors: tops of the finished Agricultural and Foreign Exhibits models (scripts/anchors.py), fixed. Free dims (scripts/camera_match.py): ZL0/ZL1 lower flight foot/head, YL0 its foot level, WL its width, ZB the semicircle's front, YR the road / semicircle top, BLX/BLZ the twin flights' foot lamps, RPX/ZPC the parapet end lamps, ZT the stair's head on the terrace, WU the upper width, Z1L/Y1L/XU the first landing's lamps. Lamp points are the column's foot on its pedestal (4.1 ft up).",
+ "P922": {
+  "points": [
+   {
+    "name": "Agri dome finial",
+    "px": [
+     283,
+     160
+    ],
+    "ft": [
+     "233.9",
+     "236.7-21",
+     "822.1"
+    ]
+   },
+   {
+    "name": "Foreign tower NW-c",
+    "px": [
+     892,
+     252
+    ],
+    "ft": [
+     "-135.4",
+     "223-21",
+     "781.1"
+    ]
+   },
+   {
+    "name": "Foreign tower NW-f",
+    "px": [
+     970,
+     234
+    ],
+    "ft": [
+     "-137.2",
+     "202-21",
+     "599.3"
+    ]
+   },
+   {
+    "name": "Foreign tower SE-c",
+    "px": [
+     1045,
+     258
+    ],
+    "ft": [
+     "-233.5",
+     "223-21",
+     "781.3"
+    ]
+   },
+   {
+    "name": "Foreign tower SE-f",
+    "px": [
+     1152,
+     245
+    ],
+    "ft": [
+     "-232.8",
+     "202-21",
+     "599.3"
+    ]
+   },
+   {
+    "name": "Foreign NW corner base",
+    "px": [
+     822,
+     383
+    ],
+    "ft": [
+     "-62.5",
+     "94.4-21",
+     "524.3"
+    ]
+   },
+   {
+    "name": "lower foot L",
+    "px": [
+     585,
+     886
+    ],
+    "ft": [
+     "WL/2",
+     "YL0+(40-YL0)/26-21",
+     "ZL0"
+    ]
+   },
+   {
+    "name": "lower foot R",
+    "px": [
+     1003,
+     886
+    ],
+    "ft": [
+     "-WL/2",
+     "YL0+(40-YL0)/26-21",
+     "ZL0"
+    ]
+   },
+   {
+    "name": "lower head L",
+    "px": [
+     603,
+     650
+    ],
+    "ft": [
+     "WL/2",
+     "40-21",
+     "(ZL0+26*TL)"
+    ]
+   },
+   {
+    "name": "lower head R",
+    "px": [
+     932,
+     650
+    ],
+    "ft": [
+     "-WL/2",
+     "40-21",
+     "(ZL0+26*TL)"
+    ]
+   },
+   {
+    "name": "head lamp L",
+    "px": [
+     577,
+     598
+    ],
+    "ft": [
+     "WL/2+1",
+     "44.1-21",
+     "(ZL0+26*TL)"
+    ]
+   },
+   {
+    "name": "head lamp R",
+    "px": [
+     958,
+     600
+    ],
+    "ft": [
+     "-WL/2-1",
+     "44.1-21",
+     "(ZL0+26*TL)"
+    ]
+   },
+   {
+    "name": "parapet lamp L",
+    "px": [
+     284,
+     568
+    ],
+    "ft": [
+     "RPX",
+     "44.1-21",
+     "ZPC"
+    ]
+   },
+   {
+    "name": "parapet lamp R",
+    "px": [
+     1176,
+     572
+    ],
+    "ft": [
+     "-RPX",
+     "44.1-21",
+     "ZPC"
+    ]
+   },
+   {
+    "name": "twin foot lamp L",
+    "px": [
+     398,
+     534
+    ],
+    "ft": [
+     "BLX",
+     "44.1-21",
+     "BLZ"
+    ]
+   },
+   {
+    "name": "twin foot lamp R",
+    "px": [
+     1026,
+     538
+    ],
+    "ft": [
+     "-BLX",
+     "44.1-21",
+     "BLZ"
+    ]
+   },
+   {
+    "name": "semicircle rail top",
+    "px": [
+     715,
+     502
+    ],
+    "ft": [
+     "0",
+     "YR+3-21",
+     "ZB"
+    ]
+   },
+   {
+    "name": "semicircle rail base",
+    "px": [
+     715,
+     519
+    ],
+    "ft": [
+     "0",
+     "YR-21",
+     "ZB"
+    ]
+   },
+   {
+    "name": "stair head C",
+    "px": [
+     680,
+     378
+    ],
+    "ft": [
+     "0",
+     "85.5-21",
+     "ZT"
+    ]
+   },
+   {
+    "name": "stair head L",
+    "px": [
+     632,
+     378
+    ],
+    "ft": [
+     "WU/2",
+     "85.5-21",
+     "ZT"
+    ]
+   },
+   {
+    "name": "stair head R",
+    "px": [
+     728,
+     378
+    ],
+    "ft": [
+     "-WU/2",
+     "85.5-21",
+     "ZT"
+    ]
+   },
+   {
+    "name": "landing lamp L",
+    "px": [
+     617,
+     468
+    ],
+    "ft": [
+     "XU",
+     "Y1L+4.1-21",
+     "Z1L"
+    ]
+   },
+   {
+    "name": "landing lamp R",
+    "px": [
+     770,
+     468
+    ],
+    "ft": [
+     "-XU",
+     "Y1L+4.1-21",
+     "Z1L"
+    ]
+   }
+  ]
+ },
+ "_P870": {
+  "_note": "fitted separately (camera_match.fit_870): seven points cannot fix the camera's range and height alone, so it is held on Government Island at ~25 ft city datum (+-8). Y2 = the round landing's level (its side bays' coping, Y2+3). The curved white band behind the bandstand's scaffold is the lower flight's curved parapets (ends fixed from 00922, coping 43).",
+  "points": [
+   {
+    "name": "Agri dome finial",
+    "px": [
+     316,
+     194
+    ],
+    "ft": [
+     "233.9",
+     "236.7-21",
+     "822.1"
+    ]
+   },
+   {
+    "name": "Foreign tower NW-c",
+    "px": [
+     705,
+     253
+    ],
+    "ft": [
+     "-135.4",
+     "223-21",
+     "781.1"
+    ]
+   },
+   {
+    "name": "Foreign tower NW-f",
+    "px": [
+     721,
+     268
+    ],
+    "ft": [
+     "-137.2",
+     "202-21",
+     "599.3"
+    ]
+   },
+   {
+    "name": "stair head L",
+    "px": [
+     550,
+     349
+    ],
+    "ft": [
+     "14",
+     "85.5-21",
+     "444"
+    ]
+   },
+   {
+    "name": "stair head R",
+    "px": [
+     581,
+     349
+    ],
+    "ft": [
+     "-14",
+     "85.5-21",
+     "444"
+    ]
+   },
+   {
+    "name": "round landing bay L",
+    "px": [
+     530,
+     364
+    ],
+    "ft": [
+     "29",
+     "Y2+3-21",
+     "388.5"
+    ]
+   },
+   {
+    "name": "round landing bay R",
+    "px": [
+     598,
+     364
+    ],
+    "ft": [
+     "-29",
+     "Y2+3-21",
+     "388.5"
+    ]
+   },
+   {
+    "name": "parapet end L (coping)",
+    "px": [
+     506,
+     389
+    ],
+    "ft": [
+     "41",
+     "43-21",
+     "116"
+    ]
+   },
+   {
+    "name": "parapet end R (coping)",
+    "px": [
+     627,
+     390
+    ],
+    "ft": [
+     "-41",
+     "43-21",
+     "116"
+    ]
+   },
+   {
+    "name": "Agri front-right ground corner",
+    "px": [
+     438,
+     349
+    ],
+    "ft": [
+     "60",
+     "82.9-21",
+     "524"
+    ],
+    "off": true,
+    "why": "does not sit with the dome, the towers and the parapets (rms 4 -> 27 px): the towers picked are probably not the building's true ends"
+   },
+   {
+    "name": "Agri front-left ground corner",
+    "px": [
+     172,
+     347
+    ],
+    "ft": [
+     "407",
+     "82.9-21",
+     "523"
+    ],
+    "off": true,
+    "why": "does not sit with the dome, the towers and the parapets (rms 4 -> 27 px): the towers picked are probably not the building's true ends"
+   }
+  ],
+  "probe": [
+   {
+    "name": "people's feet (row 386)",
+    "px": [
+     561,
+     386
+    ]
+   },
+   {
+    "name": "band (row 375)",
+    "px": [
+     565,
+     375
+    ]
+   },
+   {
+    "name": "bays' coping (row 364)",
+    "px": [
+     530,
+     364
+    ]
+   }
+  ]
+ }
+}

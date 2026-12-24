@@ -1,0 +1,47 @@
+id,place,e,n,basis,error_ft,moved_ft,sources,note
+WN1,"Promenade west of the Grand Stairway, lake side",7636311.1,690434.7,one view,20,19.2,A2004-002.781,
+WN2,"Promenade west of the Grand Stairway, lake side",7636260.8,690410.9,one view,20,15.0,A2004-002.781,
+WN3,"Promenade west of the Grand Stairway, lake side",7636210.9,690386.7,one view,20,17.4,A2004-002.781,
+WN4,"Promenade west of the Grand Stairway, lake side",7636119.8,690358.7,one view,20,11.6,A2004-002.781,
+WN5,"Promenade west of the Grand Stairway, lake side",7636059.8,690342.4,one view,20,16.2,A2004-002.781,
+WN6,"Promenade west of the Grand Stairway, lake side",7636004.7,690325.1,two views,15,14.1,A2004-002.781; LoC 2022653985,
+WN7,"Promenade west of the Grand Stairway, lake side",7635940.0,690297.3,one view,20,10.7,A2004-002.781,
+WS1,"Promenade west of the Grand Stairway, grass wedge between path and road",7636301.8,690411.5,one view,25,15.0,A2004-002.781,
+WS2,"Promenade west of the Grand Stairway, grass wedge between path and road",7636202.9,690373.4,two views,25,15.0,A2004-002.781; Burns Cottage view,
+WS3,"Promenade west of the Grand Stairway, grass wedge between path and road",7636153.5,690348.1,one view,25,15.0,A2004-002.781,
+WS4,"Promenade west of the Grand Stairway, park side",7636097.5,690309.9,two views,20,16.5,A2004-002.781; Burns Cottage view,
+WS5,"Promenade west of the Grand Stairway, park side",7636053.4,690296.8,two views,20,3.1,A2004-002.781; Burns Cottage view,
+WS6,"Promenade west of the Grand Stairway, park side",7636004.7,690280.8,two views,15,1.1,A2004-002.781; LoC 2022653985,
+EF3,"Promenade east of the Grand Stairway, lake side",7636701.0,690612.9,two views,8,0.9,UO H00524 (P403); author's lantern slide; P524,
+EF5,"Promenade east of the Grand Stairway, lake side",7636655.2,690591.6,two views,8,2.4,UO H00524 (P403); author's lantern slide; P524,
+EF7,"Promenade east of the Grand Stairway, lake side",7636611.1,690571.1,two views,8,0.6,UO H00524 (P403); author's lantern slide; P524,
+EF9,"Promenade east of the Grand Stairway, lake side",7636570.8,690552.3,assumed spacing,25,0.0,UO H00524 (P403),lamps show here in P403 but were not measured one by one; set at the row's 45 ft spacing
+EF11,"Promenade east of the Grand Stairway, lake side",7636529.6,690533.4,assumed spacing,25,0.0,UO H00524 (P403),lamps show here in P403 but were not measured one by one; set at the row's 45 ft spacing
+EF13,"Promenade east of the Grand Stairway, lake side",7636488.0,690514.6,assumed spacing,25,0.0,UO H00524 (P403),lamps show here in P403 but were not measured one by one; set at the row's 45 ft spacing
+EB2,"Promenade east of the Grand Stairway, park side",7636712.2,690572.2,two views,10,8.9,UO H00524 (P403); author's lantern slide; P524,
+EB4,"Promenade east of the Grand Stairway, park side",7636674.6,690554.7,two views,10,15.7,UO H00524 (P403); author's lantern slide; P524,
+EB6,"Promenade east of the Grand Stairway, park side",7636640.6,690538.9,two views,10,23.6,UO H00524 (P403); author's lantern slide; P524,
+EB8,"Promenade east of the Grand Stairway, park side",7636582.8,690512.0,two views,10,10.6,UO H00524 (P403); author's lantern slide; P524,
+EB9,"Promenade east of the Grand Stairway, park side",7636528.2,690487.1,one view,20,3.2,UO H00524 (P403),
+C1,North-east corner of the promenade,7636807.2,690718.7,two views,8,0.0,UO H00524 (P403); P524; author's lantern slide,
+C2,North-east corner of the promenade,7636782.2,690647.2,two views,8,0.0,UO H00524 (P403); P524; author's lantern slide,
+C3,North-east corner of the promenade,7636741.5,690626.1,two views,8,0.0,UO H00524 (P403); P524; author's lantern slide,
+C4,North-east corner of the promenade,7636788.3,690779.4,two views,8,0.0,UO H00524 (P403); P524; author's lantern slide,
+I1,Idaho Building front walk,7636836.8,690662.7,two views,12,0.0,S38; ST10,
+I2,Idaho Building front walk,7636852.3,690669.3,one view,15,0.0,S38,foot partly hidden
+V1,Park path at Virginia Avenue,7635975,690256,one view,15,0.0,LoC 2022653985,
+V2,Park path at Virginia Avenue,7635965,690248,one view,15,0.0,LoC 2022653985,
+T1,"Trail road, park side",7635889.2,690231.1,one view,40,0.0,A2004-002.999,
+T2,"Trail road, park side",7635712,690206,one view,35,16.0,A2004-002.999,
+T3,"Trail road, park side",7635678,690200,one view,30,12.0,A2004-002.999,foot hidden
+HL4,Road past the hospital (Astor Drive),7635593.4,690153.6,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HL3,Road past the hospital (Astor Drive),7635622.0,690116.8,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HL2,Road past the hospital (Astor Drive),7635689.7,690002.8,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HL5,Road past the hospital (Astor Drive),7635695.6,689986.9,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HL6,Road past the hospital (Astor Drive),7635698.5,689974.1,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HR6,Road past the hospital (Astor Drive),7635572.8,690134.4,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HR5,Road past the hospital (Astor Drive),7635591.2,690110.3,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HR4,Road past the hospital (Astor Drive),7635605.3,690092.9,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HR3,Road past the hospital (Astor Drive),7635630.7,690058.9,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HR1,Road past the hospital (Astor Drive),7635648.0,690028.7,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"
+HR2,Road past the hospital (Astor Drive),7635655.7,690013.6,one view,40,0.0,AWC2825,"side and distance from the photo, set on the road edge"

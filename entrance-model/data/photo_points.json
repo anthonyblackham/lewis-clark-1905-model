@@ -1,0 +1,241 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in plan.py's frame (x east, z south, y up from the plaza). The Administration Building's east face is x -129.4, its north end z -3.3",
+ "GP013": {
+  "points": [
+   {
+    "name": "admin NE corner, ground",
+    "px": [
+     1048,
+     808
+    ],
+    "ft": [
+     "-129.4",
+     "0",
+     "-3.3"
+    ]
+   },
+   {
+    "name": "admin NE corner, wall top",
+    "px": [
+     1046,
+     576
+    ],
+    "ft": [
+     "-129.4",
+     "E",
+     "-3.3"
+    ]
+   },
+   {
+    "name": "admin SE corner, wall top",
+    "px": [
+     116,
+     590
+    ],
+    "ft": [
+     "-129.4",
+     "E",
+     "ZS"
+    ]
+   },
+   {
+    "name": "admin ridge, north end",
+    "px": [
+     975,
+     418
+    ],
+    "ft": [
+     "-129.4-D/2",
+     "RH",
+     "-3.3+D/2"
+    ]
+   },
+   {
+    "name": "admin ridge, south end",
+    "px": [
+     258,
+     498
+    ],
+    "ft": [
+     "-129.4-D/2",
+     "RH",
+     "ZS-D/2"
+    ]
+   },
+   {
+    "name": "admin porch centre, ground",
+    "px": [
+     503,
+     775
+    ],
+    "ft": [
+     "-129.4",
+     "0",
+     "ZP"
+    ]
+   },
+   {
+    "name": "colonnade col 1 base",
+    "px": [
+     1138,
+     842
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+0*SP)",
+     "0",
+     "-0.8-0.917*(S0+0*SP)"
+    ]
+   },
+   {
+    "name": "colonnade col 2 base",
+    "px": [
+     1212,
+     840
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+1*SP)",
+     "0",
+     "-0.8-0.917*(S0+1*SP)"
+    ]
+   },
+   {
+    "name": "colonnade col 3 base",
+    "px": [
+     1290,
+     848
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+2*SP)",
+     "0",
+     "-0.8-0.917*(S0+2*SP)"
+    ]
+   },
+   {
+    "name": "colonnade col 1 capital top",
+    "px": [
+     1138,
+     640
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+0*SP)",
+     "CH",
+     "-0.8-0.917*(S0+0*SP)"
+    ]
+   },
+   {
+    "name": "colonnade col 3 capital top",
+    "px": [
+     1290,
+     632
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+2*SP)",
+     "CH",
+     "-0.8-0.917*(S0+2*SP)"
+    ]
+   }
+  ],
+  "probe": []
+ },
+ "JW122": {
+  "points": [
+   {
+    "name": "admin SE corner, ground",
+    "px": [
+     32,
+     750
+    ],
+    "ft": [
+     "-129.4",
+     "0",
+     "ZS"
+    ]
+   },
+   {
+    "name": "admin SE corner, wall top",
+    "px": [
+     30,
+     625
+    ],
+    "ft": [
+     "-129.4",
+     "E",
+     "ZS"
+    ]
+   },
+   {
+    "name": "admin NE corner, ground",
+    "px": [
+     598,
+     762
+    ],
+    "ft": [
+     "-129.4",
+     "0",
+     "-3.3"
+    ]
+   },
+   {
+    "name": "admin NE corner, wall top",
+    "px": [
+     598,
+     618
+    ],
+    "ft": [
+     "-129.4",
+     "E",
+     "-3.3"
+    ]
+   },
+   {
+    "name": "admin ridge, north end",
+    "px": [
+     567,
+     527
+    ],
+    "ft": [
+     "-129.4-D/2",
+     "RH",
+     "-3.3+D/2"
+    ]
+   },
+   {
+    "name": "admin porch centre, ground",
+    "px": [
+     262,
+     742
+    ],
+    "ft": [
+     "-129.4",
+     "0",
+     "ZP"
+    ]
+   },
+   {
+    "name": "colonnade col 1 base",
+    "px": [
+     640,
+     765
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+0*SP)",
+     "0",
+     "-0.8-0.917*(S0+0*SP)"
+    ]
+   },
+   {
+    "name": "colonnade col 1 capital top",
+    "px": [
+     640,
+     652
+    ],
+    "ft": [
+     "-137.1+0.399*(S0+0*SP)",
+     "CH",
+     "-0.8-0.917*(S0+0*SP)"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

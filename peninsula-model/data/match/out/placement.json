@@ -1,0 +1,12 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7635000.0,
+ "origin_n": 692300.0,
+ "origin_note": "round point near the middle of the peninsula",
+ "rotation_ccw_deg": 0.0,
+ "glb_axes": "GLB +X = east, +Y up, +Z = south. Metres.",
+ "grade_ft": 0.0,
+ "grade_note": "heights in the GLB are elevations (city datum: lake 18, station floor 23.6, restaurant ground 24.4, bridge 30); scripts/grade.py is the ground",
+ "plan_source": "Sanborn June 1905 sheet 2, peninsula inset; walks from lantern slide 49-3 and MCL JWpic-000170",
+ "grade_hold": true
+}

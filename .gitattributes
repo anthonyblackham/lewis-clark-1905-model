@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gpkg binary
+*.tif binary
+*.npy binary
+*.npz binary
+*.ttf binary
+*.points -text

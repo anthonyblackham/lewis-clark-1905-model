@@ -1,0 +1,168 @@
+{
+ "_note": "px in the 1600-px viewer copy; ft = [x, y, z] = plan (u, up from the ground, v); +u (south) is on the viewer's LEFT. FL floor; OT opening top; CT cornice top; RT rail top; PA/PB the inner posts' u; SL/SR the sign's ends (u), ST/SBt its top and bottom, SV its setback.",
+ "F653": {
+  "cam_uv": [
+   25.0,
+   -58.0
+  ],
+  "points": [
+   {
+    "name": "left end post, floor",
+    "px": [
+     118,
+     843
+    ],
+    "ft": [
+     "W - 0.55",
+     "FL",
+     "0.3"
+    ]
+   },
+   {
+    "name": "left end post, opening top",
+    "px": [
+     118,
+     402
+    ],
+    "ft": [
+     "W - 0.55",
+     "OT",
+     "0.3"
+    ]
+   },
+   {
+    "name": "left inner post, floor",
+    "px": [
+     592,
+     843
+    ],
+    "ft": [
+     "PA",
+     "FL",
+     "0.3"
+    ]
+   },
+   {
+    "name": "left inner post, opening top",
+    "px": [
+     592,
+     402
+    ],
+    "ft": [
+     "PA",
+     "OT",
+     "0.3"
+    ]
+   },
+   {
+    "name": "right inner post, floor",
+    "px": [
+     1088,
+     845
+    ],
+    "ft": [
+     "PB",
+     "FL",
+     "0.3"
+    ]
+   },
+   {
+    "name": "right inner post, opening top",
+    "px": [
+     1088,
+     402
+    ],
+    "ft": [
+     "PB",
+     "OT",
+     "0.3"
+    ]
+   },
+   {
+    "name": "cornice top over the left end",
+    "px": [
+     118,
+     300
+    ],
+    "ft": [
+     "W - 0.55",
+     "CT",
+     "-0.3"
+    ]
+   },
+   {
+    "name": "cornice top over the right inner post",
+    "px": [
+     1088,
+     300
+    ],
+    "ft": [
+     "PB",
+     "CT",
+     "-0.3"
+    ]
+   },
+   {
+    "name": "rail top over the left end",
+    "px": [
+     106,
+     252
+    ],
+    "ft": [
+     "W - 0.55",
+     "RT",
+     "0.4"
+    ]
+   },
+   {
+    "name": "sign, top left",
+    "px": [
+     605,
+     125
+    ],
+    "ft": [
+     "SL",
+     "ST",
+     "SV"
+    ]
+   },
+   {
+    "name": "sign, bottom left",
+    "px": [
+     605,
+     235
+    ],
+    "ft": [
+     "SL",
+     "SBt",
+     "SV"
+    ]
+   },
+   {
+    "name": "sign, top right",
+    "px": [
+     1090,
+     125
+    ],
+    "ft": [
+     "SR",
+     "ST",
+     "SV"
+    ]
+   },
+   {
+    "name": "sign, bottom right",
+    "px": [
+     1090,
+     235
+    ],
+    "ft": [
+     "SR",
+     "SBt",
+     "SV"
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

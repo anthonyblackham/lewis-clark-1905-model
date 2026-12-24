@@ -1,0 +1,199 @@
+{
+ "_note": "px in the 1600-px viewer copies; ft = [x, y, z] in the plan.py frame (x south, z west, y up)",
+ "JW116": {
+  "points": [
+   {
+    "name": "big tower NE corner, ground",
+    "px": [
+     1354,
+     977
+    ],
+    "ft": [
+     "-99.6",
+     "0",
+     "-43.1"
+    ]
+   },
+   {
+    "name": "big tower cornice L",
+    "px": [
+     1104,
+     588
+    ],
+    "ft": [
+     "-77.1",
+     "TC",
+     "-43.1"
+    ]
+   },
+   {
+    "name": "big tower cornice R",
+    "px": [
+     1365,
+     593
+    ],
+    "ft": [
+     "-99.6",
+     "TC",
+     "-43.1"
+    ]
+   },
+   {
+    "name": "big tower top L",
+    "px": [
+     1107,
+     400
+    ],
+    "ft": [
+     "-77.1",
+     "TT",
+     "-43.1"
+    ]
+   },
+   {
+    "name": "big tower top R",
+    "px": [
+     1367,
+     402
+    ],
+    "ft": [
+     "-99.6",
+     "TT",
+     "-43.1"
+    ]
+   },
+   {
+    "name": "big dome crown",
+    "px": [
+     1267,
+     179
+    ],
+    "ft": [
+     "-88.3",
+     "TDB",
+     "-31.0"
+    ]
+   },
+   {
+    "name": "octagon tower dome (behind the front)",
+    "px": [
+     311,
+     268
+    ],
+    "ft": [
+     "90.5",
+     "TD",
+     "-27.0"
+    ]
+   },
+   {
+    "name": "eave at big tower",
+    "px": [
+     1108,
+     533
+    ],
+    "ft": [
+     "-77.1",
+     "E2",
+     "-41.0"
+    ]
+   },
+   {
+    "name": "eave at front tower",
+    "px": [
+     396,
+     550
+    ],
+    "ft": [
+     "-29.9",
+     "E2",
+     "-90.4"
+    ]
+   },
+   {
+    "name": "front gable top",
+    "px": [
+     139,
+     243
+    ],
+    "ft": [
+     "1.5",
+     "GT",
+     "-101.6"
+    ]
+   },
+   {
+    "name": "centre block top L",
+    "px": [
+     541,
+     296
+    ],
+    "ft": [
+     "24.3",
+     "CT",
+     "-29.3"
+    ]
+   },
+   {
+    "name": "centre block top near",
+    "px": [
+     800,
+     268
+    ],
+    "ft": [
+     "-24.2",
+     "CT",
+     "-29.3"
+    ]
+   },
+   {
+    "name": "centre block top R",
+    "px": [
+     1022,
+     296
+    ],
+    "ft": [
+     "-24.2",
+     "CT",
+     "19.2"
+    ]
+   },
+   {
+    "name": "front tower NE corner, ground",
+    "px": [
+     284,
+     984
+    ],
+    "ft": [
+     "-31.2",
+     "0",
+     "-101.6"
+    ]
+   },
+   {
+    "name": "front tower NE corner, band",
+    "px": [
+     284,
+     741
+    ],
+    "ft": [
+     "-31.2",
+     "B1",
+     "-101.6"
+    ]
+   },
+   {
+    "name": "wing base at front tower",
+    "px": [
+     398,
+     930
+    ],
+    "ft": [
+     "-29.9",
+     "0",
+     "-90.4"
+    ]
+   }
+  ]
+ }
+}

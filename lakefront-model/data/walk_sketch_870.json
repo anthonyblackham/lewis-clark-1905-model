@@ -1,0 +1,10 @@
+{
+ "_note": "The author's four lines on 00870 (data/ref/870_user_walk_sketch_2026-12-15.webp, 2026-12-15): each crosses one of the stair's levels. Guides in sketch px; the script snaps them to the red pixels. Top = round landing (67), then platform (58), cross road (48), Gray Boulevard (40, already in walks.gpkg, kept for the check only).",
+ "lines": {
+  "walk across the round landing": {"level": 67, "kind": "walk", "width": 10, "guide": [[360,376],[500,398],[600,410],[750,415],[900,418],[1100,415],[1250,416],[1400,417],[1550,407],[1700,393],[1732,386]]},
+  "walk across the platform": {"level": 58, "kind": "walk", "width": 10, "guide": [[755,415],[780,430],[820,436],[1000,436],[1250,440],[1450,447],[1550,446],[1640,437],[1700,423],[1725,408],[1734,390]]},
+  "cross road": {"level": 48, "kind": "road", "width": 20, "guide": [[257,378],[262,400],[290,412],[400,422],[500,430],[600,440],[700,453],[800,462],[1000,461],[1250,463],[1400,475],[1600,500],[1750,514]]},
+  "link (diagonal)": {"level": null, "kind": "walk", "width": 8, "guide": [[612,411],[605,425],[598,440]]},
+  "Gray Boulevard (check only)": {"level": 40, "kind": "check", "width": 0, "guide": [[0,446],[250,450],[350,462],[650,470],[750,485],[1000,492],[1250,502],[1500,506],[1750,515],[1880,518]]}
+ }
+}

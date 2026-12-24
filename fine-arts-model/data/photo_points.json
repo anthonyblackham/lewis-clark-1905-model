@@ -1,0 +1,320 @@
+{
+ "J164": {
+  "cam_uv": [
+   100.2,
+   -58.4
+  ],
+  "points": [
+   {
+    "name": "NE corner, wall top",
+    "px": [
+     122,
+     478
+    ],
+    "ft": [
+     "U1",
+     "EH",
+     0
+    ]
+   },
+   {
+    "name": "NW corner, wall top",
+    "px": [
+     678,
+     474
+    ],
+    "ft": [
+     "U0",
+     "EH",
+     0
+    ]
+   },
+   {
+    "name": "NE corner, foot",
+    "px": [
+     125,
+     848
+    ],
+    "ft": [
+     "U1",
+     0,
+     0
+    ]
+   },
+   {
+    "name": "NW corner, foot",
+    "px": [
+     680,
+     828
+    ],
+    "ft": [
+     "U0",
+     0,
+     0
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "portal cornice top, left",
+    "px": [
+     135,
+     510
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "portal cornice top, right",
+    "px": [
+     660,
+     505
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "portal cornice bottom",
+    "px": [
+     400,
+     545
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "door frame top (lintel)",
+    "px": [
+     400,
+     622
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "door opening left",
+    "px": [
+     262,
+     720
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "door opening right",
+    "px": [
+     512,
+     720
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "door opening top",
+    "px": [
+     400,
+     648
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "pier left of door, outer",
+    "px": [
+     205,
+     620
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "pier right of door, outer",
+    "px": [
+     600,
+     600
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "S wing wall top at x 1300",
+    "px": [
+     1300,
+     628
+    ],
+    "plane": [
+     "z",
+     170.5
+    ]
+   },
+   {
+    "name": "S wing wall foot at x 1300",
+    "px": [
+     1300,
+     714
+    ],
+    "plane": [
+     "z",
+     170.5
+    ]
+   }
+  ]
+ },
+ "_S74": {
+  "cam_uv": [
+   -195.8,
+   419.6
+  ],
+  "points": [
+   {
+    "name": "SE corner, wall top",
+    "px": [
+     752,
+     1214
+    ],
+    "ft": [
+     "U1",
+     "EH",
+     "LEN"
+    ]
+   },
+   {
+    "name": "SE corner, foot",
+    "px": [
+     752,
+     1255
+    ],
+    "ft": [
+     "U1",
+     0,
+     "LEN"
+    ]
+   },
+   {
+    "name": "SW corner, wall top",
+    "px": [
+     440,
+     1214
+    ],
+    "ft": [
+     "UW",
+     "EH",
+     "LEN"
+    ]
+   },
+   {
+    "name": "water tank 144, top",
+    "px": [
+     280,
+     1040
+    ],
+    "ft": [
+     -43.25,
+     69,
+     -9.9
+    ]
+   },
+   {
+    "name": "water tank 144, trestle top",
+    "px": [
+     280,
+     1072
+    ],
+    "ft": [
+     -44.2,
+     44,
+     -7.15
+    ]
+   },
+   {
+    "name": "water tank 145, top",
+    "px": [
+     350,
+     1040
+    ],
+    "ft": [
+     -13.6,
+     69,
+     8.8
+    ]
+   },
+   {
+    "name": "water tank 145, trestle top",
+    "px": [
+     350,
+     1075
+    ],
+    "ft": [
+     -14.8,
+     44,
+     11.4
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "north wing ridge, near",
+    "px": [
+     740,
+     1205
+    ],
+    "plane": [
+     "x",
+     118.35
+    ]
+   },
+   {
+    "name": "north wing ridge, mid",
+    "px": [
+     690,
+     1185
+    ],
+    "plane": [
+     "x",
+     118.35
+    ]
+   },
+   {
+    "name": "north wing ridge, far",
+    "px": [
+     640,
+     1163
+    ],
+    "plane": [
+     "x",
+     118.35
+    ]
+   },
+   {
+    "name": "north wing ridge, farthest",
+    "px": [
+     610,
+     1150
+    ],
+    "plane": [
+     "x",
+     118.35
+    ]
+   }
+  ],
+  "note": "used by eye only: its two-point wall and the tanks do not fix a camera"
+ }
+}

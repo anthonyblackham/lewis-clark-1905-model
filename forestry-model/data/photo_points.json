@@ -1,0 +1,726 @@
+{
+ "B00103": {
+  "note": "south end block + porch from the west (camera at -X, south of the building); picks from review/m_B00103*.jpg",
+  "points": [
+   {
+    "name": "S porch corner top log",
+    "px": [
+     588,
+     555
+    ],
+    "ft": [
+     "-HW",
+     "LOGTOP",
+     "BS"
+    ],
+    "off": true
+   },
+   {
+    "name": "S porch corner base",
+    "px": [
+     588,
+     750
+    ],
+    "ft": [
+     "-HW",
+     0.8,
+     "BS"
+    ]
+   },
+   {
+    "name": "S block corner top log",
+    "px": [
+     942,
+     551
+    ],
+    "ft": [
+     "-HW",
+     "LOGTOP",
+     "L-VD"
+    ]
+   },
+   {
+    "name": "S vestibule corner top",
+    "px": [
+     1090,
+     543
+    ],
+    "ft": [
+     "-VW",
+     "LOGTOP",
+     "L"
+    ]
+   },
+   {
+    "name": "S end eave west",
+    "px": [
+     1165,
+     385
+    ],
+    "ft": [
+     "-EAVE_X",
+     "EAVE",
+     "L+OVER"
+    ]
+   },
+   {
+    "name": "S end eave east",
+    "px": [
+     1419,
+     516
+    ],
+    "ft": [
+     "EAVE_X",
+     "EAVE",
+     "L+OVER"
+    ]
+   },
+   {
+    "name": "S cross apex",
+    "px": [
+     665,
+     258
+    ],
+    "ft": [
+     "-CV",
+     "CR",
+     "ZS"
+    ]
+   },
+   {
+    "name": "S cross rake foot N",
+    "px": [
+     481,
+     507
+    ],
+    "ft": [
+     "-CV",
+     "EAVE",
+     "ZS-CW"
+    ]
+   },
+   {
+    "name": "N cross apex",
+    "px": [
+     153,
+     477
+    ],
+    "ft": [
+     "-CV",
+     "CR",
+     "ZN"
+    ]
+   },
+   {
+    "name": "N cross rake foot S",
+    "px": [
+     227,
+     563
+    ],
+    "ft": [
+     "-CV",
+     "EAVE",
+     "ZN+CW"
+    ]
+   },
+   {
+    "name": "N cross rake foot N",
+    "px": [
+     103,
+     600
+    ],
+    "ft": [
+     "-CV",
+     "EAVE",
+     "ZN-CW"
+    ]
+   },
+   {
+    "name": "N porch corner top log",
+    "px": [
+     253,
+     640
+    ],
+    "ft": [
+     "-HW",
+     "LOGTOP",
+     "BN"
+    ]
+   },
+   {
+    "name": "N porch corner base",
+    "px": [
+     253,
+     750
+    ],
+    "ft": [
+     "-HW",
+     0.8,
+     "BN"
+    ]
+   },
+   {
+    "name": "S clip corner near (W)",
+    "px": [
+     1300,
+     252
+    ],
+    "ft": [
+     -20,
+     "RIDGE-20*(RIDGE-EAVE)/EAVE_X",
+     "L+OVER"
+    ]
+   },
+   {
+    "name": "S clip corner far (E)",
+    "px": [
+     1395,
+     345
+    ],
+    "ft": [
+     20,
+     "RIDGE-20*(RIDGE-EAVE)/EAVE_X",
+     "L+OVER"
+    ]
+   },
+   {
+    "name": "S hip apex",
+    "px": [
+     1183,
+     243
+    ],
+    "ft": [
+     0,
+     "RIDGE",
+     "L-5.5"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "porch eave far (x=-48)",
+    "px": [
+     280,
+     560
+    ],
+    "plane": [
+     "x",
+     -48
+    ]
+   },
+   {
+    "name": "porch eave near (x=-48)",
+    "px": [
+     520,
+     510
+    ],
+    "plane": [
+     "x",
+     -48
+    ]
+   },
+   {
+    "name": "porch col top",
+    "px": [
+     471,
+     565
+    ],
+    "plane": [
+     "x",
+     "-PC"
+    ]
+   },
+   {
+    "name": "porch col base",
+    "px": [
+     471,
+     753
+    ],
+    "plane": [
+     "x",
+     "-PC"
+    ]
+   },
+   {
+    "name": "porch col 6?",
+    "px": [
+     580,
+     700
+    ],
+    "plane": [
+     "x",
+     "-PC"
+    ]
+   },
+   {
+    "name": "porch rail",
+    "px": [
+     440,
+     590
+    ],
+    "plane": [
+     "x",
+     "-MW-4"
+    ]
+   },
+   {
+    "name": "ridge pt",
+    "px": [
+     1083,
+     270
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "S cross belt eave",
+    "px": [
+     700,
+     462
+    ],
+    "plane": [
+     "x",
+     "-HW"
+    ]
+   }
+  ]
+ },
+ "00904": {
+  "note": "north end gable (left) and the west long side (right), fair time; picks from review/m_00904_*.jpg",
+  "points": [
+   {
+    "name": "N end eave east (far)",
+    "px": [
+     32,
+     518
+    ],
+    "ft": [
+     "EAVE_X",
+     "EAVE",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "N end eave west (near)",
+    "px": [
+     500,
+     372
+    ],
+    "ft": [
+     "-EAVE_X",
+     "EAVE",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "N cross apex",
+    "px": [
+     921,
+     267
+    ],
+    "ft": [
+     "-CV",
+     "CR",
+     "ZN"
+    ]
+   },
+   {
+    "name": "N cross rake foot S",
+    "px": [
+     1092,
+     504
+    ],
+    "ft": [
+     "-CV",
+     "EAVE",
+     "ZN+CW"
+    ]
+   },
+   {
+    "name": "S cross apex",
+    "px": [
+     1444,
+     473
+    ],
+    "ft": [
+     "-CV",
+     "CR",
+     "ZS"
+    ]
+   },
+   {
+    "name": "S cross rake foot S",
+    "px": [
+     1502,
+     615
+    ],
+    "ft": [
+     "-CV",
+     "EAVE",
+     "ZS+CW"
+    ]
+   },
+   {
+    "name": "N clip corner near (W)",
+    "px": [
+     298,
+     248
+    ],
+    "ft": [
+     -20,
+     "RIDGE-20*(RIDGE-EAVE)/EAVE_X",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "N clip corner far (E)",
+    "px": [
+     135,
+     318
+    ],
+    "ft": [
+     20,
+     "RIDGE-20*(RIDGE-EAVE)/EAVE_X",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "N hip apex",
+    "px": [
+     378,
+     224
+    ],
+    "ft": [
+     0,
+     "RIDGE",
+     5.5
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "N corner crib top",
+    "px": [
+     515,
+     503
+    ],
+    "plane": [
+     "x",
+     -52.5
+    ]
+   },
+   {
+    "name": "N corner crib base",
+    "px": [
+     515,
+     726
+    ],
+    "plane": [
+     "x",
+     -52.5
+    ]
+   }
+  ]
+ },
+ "PC1960": {
+  "note": "1960s colour postcard (author): north end + EAST long side (+X); end-gable apex used only as a probe",
+  "points": [
+   {
+    "name": "N cross apex E",
+    "px": [
+     419,
+     98
+    ],
+    "ft": [
+     "CV",
+     "CR",
+     "ZN"
+    ]
+   },
+   {
+    "name": "N cross rake foot S",
+    "px": [
+     305,
+     398
+    ],
+    "ft": [
+     "CV",
+     "EAVE",
+     "ZN+CW"
+    ]
+   },
+   {
+    "name": "porch corner top log",
+    "px": [
+     405,
+     479
+    ],
+    "ft": [
+     "HW",
+     "LOGTOP",
+     "BN"
+    ]
+   },
+   {
+    "name": "porch corner base",
+    "px": [
+     405,
+     690
+    ],
+    "ft": [
+     "HW",
+     0.8,
+     "BN"
+    ]
+   },
+   {
+    "name": "block front corner top",
+    "px": [
+     695,
+     447
+    ],
+    "ft": [
+     "HW",
+     "LOGTOP",
+     "VD"
+    ]
+   },
+   {
+    "name": "block front corner base",
+    "px": [
+     695,
+     700
+    ],
+    "ft": [
+     "HW",
+     0.8,
+     "VD"
+    ]
+   },
+   {
+    "name": "vestibule corner top",
+    "px": [
+     847,
+     453
+    ],
+    "ft": [
+     "VW",
+     "LOGTOP",
+     0
+    ]
+   },
+   {
+    "name": "vestibule corner base",
+    "px": [
+     847,
+     716
+    ],
+    "ft": [
+     "VW",
+     0.8,
+     0
+    ]
+   },
+   {
+    "name": "far vestibule corner base",
+    "px": [
+     1484,
+     726
+    ],
+    "ft": [
+     "-VW",
+     0.8,
+     0
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "apex at z=-OVER",
+    "px": [
+     1211,
+     47
+    ],
+    "plane": [
+     "z",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "apex at z=-2",
+    "px": [
+     1211,
+     47
+    ],
+    "plane": [
+     "z",
+     -2
+    ]
+   }
+  ]
+ },
+ "PA1956": {
+  "note": "Portland Archives A2001-030.2739, 1956 (author). px in the 1600 copy",
+  "points": [
+   {
+    "name": "N cross apex E",
+    "px": [
+     432.0,
+     152.0
+    ],
+    "ft": [
+     "CV",
+     "CR",
+     "ZN"
+    ]
+   },
+   {
+    "name": "N cross rake foot S",
+    "px": [
+     278.4,
+     417.6
+    ],
+    "ft": [
+     "CV",
+     "EAVE",
+     "ZN+CW"
+    ]
+   },
+   {
+    "name": "porch corner top log",
+    "px": [
+     376.0,
+     489.6
+    ],
+    "ft": [
+     "HW",
+     "LOGTOP",
+     "BN"
+    ]
+   },
+   {
+    "name": "porch corner base",
+    "px": [
+     376.0,
+     716.0
+    ],
+    "ft": [
+     "HW",
+     0.8,
+     "BN"
+    ]
+   },
+   {
+    "name": "block front corner top",
+    "px": [
+     696.0,
+     480.0
+    ],
+    "ft": [
+     "HW",
+     "LOGTOP",
+     "VD"
+    ]
+   },
+   {
+    "name": "block front corner base",
+    "px": [
+     696.0,
+     716.0
+    ],
+    "ft": [
+     "HW",
+     0.8,
+     "VD"
+    ]
+   },
+   {
+    "name": "vestibule corner top",
+    "px": [
+     872.0,
+     480.0
+    ],
+    "ft": [
+     "VW",
+     "LOGTOP",
+     0
+    ]
+   },
+   {
+    "name": "vestibule corner base",
+    "px": [
+     872.0,
+     716.0
+    ],
+    "ft": [
+     "VW",
+     0.8,
+     0
+    ]
+   },
+   {
+    "name": "far vestibule corner base",
+    "px": [
+     1484.0,
+     704.0
+    ],
+    "ft": [
+     "-VW",
+     0.8,
+     0
+    ]
+   },
+   {
+    "name": "end eave corner far",
+    "px": [
+     1588.0,
+     416.0
+    ],
+    "ft": [
+     "-EAVE_X",
+     "EAVE",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "S clip corner near",
+    "px": [
+     1160.0,
+     120.80000000000001
+    ],
+    "ft": [
+     20,
+     "RIDGE-20*(RIDGE-EAVE)/EAVE_X",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "S clip corner far",
+    "px": [
+     1417.6000000000001,
+     198.4
+    ],
+    "ft": [
+     -20,
+     "RIDGE-20*(RIDGE-EAVE)/EAVE_X",
+     "-OVER"
+    ]
+   },
+   {
+    "name": "hip apex",
+    "px": [
+     1121.6000000000001,
+     77.60000000000001
+    ],
+    "ft": [
+     0,
+     "RIDGE",
+     5.5
+    ]
+   }
+  ],
+  "probe": []
+ }
+}

@@ -1,0 +1,663 @@
+{
+ "_note": "ft = [u - X0, y, w] in the plan.py frame; OSU12 picked on the 2335 px scan and scaled",
+ "JW128": {
+  "points": [
+   {
+    "name": "E tower corner, ground",
+    "px": [
+     952,
+     842
+    ],
+    "ft": [
+     "473.2-X0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "E tower corner, corbel",
+    "px": [
+     952,
+     488
+    ],
+    "ft": [
+     "473.2-X0",
+     "TC",
+     "0"
+    ]
+   },
+   {
+    "name": "E tower SW edge, corbel",
+    "px": [
+     793,
+     488
+    ],
+    "ft": [
+     "473.2-X0",
+     "TC",
+     "29.8"
+    ]
+   },
+   {
+    "name": "E tower cap apex",
+    "px": [
+     890,
+     300
+    ],
+    "ft": [
+     "458.3-X0",
+     "TAP",
+     "14.9"
+    ]
+   },
+   {
+    "name": "S tower SW edge, corbel",
+    "px": [
+     275,
+     497
+    ],
+    "ft": [
+     "473.2-X0",
+     "TC",
+     "125.2"
+    ]
+   },
+   {
+    "name": "S tower cap apex",
+    "px": [
+     390,
+     333
+    ],
+    "ft": [
+     "458.3-X0",
+     "TAP",
+     "110.3"
+    ]
+   },
+   {
+    "name": "loggia front S end, eave",
+    "px": [
+     410,
+     552
+    ],
+    "ft": [
+     "473.2-X0",
+     "LE",
+     "95.4"
+    ]
+   },
+   {
+    "name": "loggia front E end, eave",
+    "px": [
+     785,
+     552
+    ],
+    "ft": [
+     "473.2-X0",
+     "LE",
+     "29.8"
+    ]
+   },
+   {
+    "name": "eave at pavilion",
+    "px": [
+     1205,
+     557
+    ],
+    "ft": [
+     "284.2-X0",
+     "EAVE",
+     "12.9-OV"
+    ]
+   },
+   {
+    "name": "pavilion arch crown",
+    "px": [
+     1240,
+     565
+    ],
+    "ft": [
+     "236.6-X0",
+     "ARCH",
+     "8.5"
+    ]
+   },
+   {
+    "name": "pavilion near tower apex",
+    "px": [
+     1180,
+     318
+    ],
+    "ft": [
+     "276.7-X0",
+     "PTAP",
+     "13.5"
+    ]
+   },
+   {
+    "name": "N tower cap apex",
+    "px": [
+     1325,
+     483
+    ],
+    "ft": [
+     "14.9-X0",
+     "TAP",
+     "14.9"
+    ]
+   },
+   {
+    "name": "S tower E corner, corbel",
+    "px": [
+     405,
+     492
+    ],
+    "ft": [
+     "473.2-X0",
+     "TC",
+     "95.4"
+    ]
+   },
+   {
+    "name": "E tower N edge, corbel",
+    "px": [
+     998,
+     485
+    ],
+    "ft": [
+     "443.4-X0",
+     "TC",
+     "0"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "monitor top",
+    "px": [
+     700,
+     425
+    ],
+    "plane": [
+     "z",
+     "62.6"
+    ]
+   },
+   {
+    "name": "monitor base",
+    "px": [
+     700,
+     470
+    ],
+    "plane": [
+     "z",
+     "62.6"
+    ]
+   },
+   {
+    "name": "main roof top at pavilion",
+    "px": [
+     1100,
+     495
+    ],
+    "plane": [
+     "z",
+     "62.6"
+    ]
+   }
+  ]
+ },
+ "OSU12": {
+  "points": [
+   {
+    "name": "N tower cap apex",
+    "px": [
+     1165,
+     206
+    ],
+    "ft": [
+     "14.9-X0",
+     "TAP",
+     "14.9"
+    ]
+   },
+   {
+    "name": "eave at N tower",
+    "px": [
+     1035,
+     419
+    ],
+    "ft": [
+     "29.8-X0",
+     "EAVE",
+     "12.9-OV"
+    ]
+   },
+   {
+    "name": "N tower NE face SE edge, corbel",
+    "px": [
+     1040,
+     380
+    ],
+    "ft": [
+     "29.8-X0",
+     "TC",
+     "0"
+    ]
+   },
+   {
+    "name": "N tower corner, corbel",
+    "px": [
+     1195,
+     380
+    ],
+    "ft": [
+     "0-X0",
+     "TC",
+     "0"
+    ]
+   },
+   {
+    "name": "N tower NW face W edge, corbel",
+    "px": [
+     1300,
+     385
+    ],
+    "ft": [
+     "0-X0",
+     "TC",
+     "29.8"
+    ]
+   },
+   {
+    "name": "N tower corner, ground",
+    "px": [
+     1195,
+     775
+    ],
+    "ft": [
+     "0-X0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "W tower cap apex",
+    "px": [
+     1468,
+     352
+    ],
+    "ft": [
+     "14.9-X0",
+     "TAP",
+     "110.3"
+    ]
+   },
+   {
+    "name": "pavilion arch crown",
+    "px": [
+     428,
+     602
+    ],
+    "ft": [
+     "236.6-X0",
+     "ARCH",
+     "8.5"
+    ]
+   },
+   {
+    "name": "pavilion front SE tower apex",
+    "px": [
+     395,
+     426
+    ],
+    "ft": [
+     "276.7-X0",
+     "PTAP",
+     "13.5"
+    ]
+   },
+   {
+    "name": "pavilion front NW tower apex",
+    "px": [
+     518,
+     363
+    ],
+    "ft": [
+     "197.1-X0",
+     "PTAP",
+     "13.5"
+    ]
+   },
+   {
+    "name": "pavilion back NW tower apex",
+    "px": [
+     813,
+     437
+    ],
+    "ft": [
+     "197.1-X0",
+     "PTAP",
+     "PD"
+    ]
+   },
+   {
+    "name": "pavilion NW front corner, ground",
+    "px": [
+     495,
+     767
+    ],
+    "ft": [
+     "189.2-X0",
+     "0",
+     "6"
+    ]
+   },
+   {
+    "name": "pavilion NW front corner, top",
+    "px": [
+     505,
+     449
+    ],
+    "ft": [
+     "189.2-X0",
+     "PTOP",
+     "6"
+    ]
+   },
+   {
+    "name": "pavilion NW back corner, top",
+    "px": [
+     759,
+     467
+    ],
+    "ft": [
+     "189.2-X0",
+     "PTOP",
+     "PD"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "roof top x700",
+    "px": [
+     700,
+     497
+    ],
+    "plane": [
+     "z",
+     "62.6"
+    ]
+   },
+   {
+    "name": "roof top x850",
+    "px": [
+     850,
+     470
+    ],
+    "plane": [
+     "z",
+     "62.6"
+    ]
+   },
+   {
+    "name": "roof top x950",
+    "px": [
+     950,
+     446
+    ],
+    "plane": [
+     "z",
+     "62.6"
+    ]
+   },
+   {
+    "name": "window crown",
+    "px": [
+     978,
+     585
+    ],
+    "plane": [
+     "z",
+     "12.9"
+    ]
+   },
+   {
+    "name": "window sill",
+    "px": [
+     978,
+     690
+    ],
+    "plane": [
+     "z",
+     "12.9"
+    ]
+   },
+   {
+    "name": "window left",
+    "px": [
+     958,
+     640
+    ],
+    "plane": [
+     "z",
+     "12.9"
+    ]
+   },
+   {
+    "name": "window right",
+    "px": [
+     1002,
+     640
+    ],
+    "plane": [
+     "z",
+     "12.9"
+    ]
+   },
+   {
+    "name": "window next",
+    "px": [
+     895,
+     640
+    ],
+    "plane": [
+     "z",
+     "12.9"
+    ]
+   },
+   {
+    "name": "medallion",
+    "px": [
+     980,
+     525
+    ],
+    "plane": [
+     "z",
+     "12.9"
+    ]
+   },
+   {
+    "name": "arch left",
+    "px": [
+     362,
+     700
+    ],
+    "plane": [
+     "z",
+     "8.5"
+    ]
+   },
+   {
+    "name": "arch right",
+    "px": [
+     492,
+     700
+    ],
+    "plane": [
+     "z",
+     "8.5"
+    ]
+   },
+   {
+    "name": "tower belv top",
+    "px": [
+     1195,
+     300
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "tower cap eave",
+    "px": [
+     1000,
+     300
+    ],
+    "plane": [
+     "z",
+     "-5"
+    ]
+   }
+  ]
+ },
+ "OSU13": {
+  "points": [
+   {
+    "name": "E tower corner, corbel",
+    "px": [
+     436,
+     578
+    ],
+    "ft": [
+     "473.2-X0",
+     "TC",
+     "0"
+    ]
+   },
+   {
+    "name": "E tower N edge, corbel",
+    "px": [
+     538,
+     582
+    ],
+    "ft": [
+     "443.4-X0",
+     "TC",
+     "0"
+    ]
+   },
+   {
+    "name": "E tower cap apex",
+    "px": [
+     449,
+     462
+    ],
+    "ft": [
+     "458.3-X0",
+     "TAP",
+     "14.9"
+    ]
+   },
+   {
+    "name": "S tower cap apex",
+    "px": [
+     249,
+     519
+    ],
+    "ft": [
+     "458.3-X0",
+     "TAP",
+     "110.3"
+    ]
+   },
+   {
+    "name": "E tower corner, ground",
+    "px": [
+     436,
+     842
+    ],
+    "ft": [
+     "473.2-X0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "pavilion front SE tower apex",
+    "px": [
+     1062,
+     442
+    ],
+    "ft": [
+     "276.7-X0",
+     "PTAP",
+     "13.5"
+    ]
+   },
+   {
+    "name": "pavilion front NW tower apex",
+    "px": [
+     1248,
+     470
+    ],
+    "ft": [
+     "197.1-X0",
+     "PTAP",
+     "13.5"
+    ]
+   },
+   {
+    "name": "pavilion back SE tower apex",
+    "px": [
+     827,
+     493
+    ],
+    "ft": [
+     "276.7-X0",
+     "PTAP",
+     "PD"
+    ]
+   },
+   {
+    "name": "pavilion back NW tower apex",
+    "px": [
+     1001,
+     509
+    ],
+    "ft": [
+     "197.1-X0",
+     "PTAP",
+     "PD"
+    ]
+   },
+   {
+    "name": "pavilion arch crown",
+    "px": [
+     1185,
+     650
+    ],
+    "ft": [
+     "236.6-X0",
+     "ARCH",
+     "8.5"
+    ]
+   },
+   {
+    "name": "eave at pavilion",
+    "px": [
+     1077,
+     661
+    ],
+    "ft": [
+     "283.6-X0",
+     "EAVE",
+     "12.9-OV"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "crs": "EPSG:2913 (NAD83(HARN) / Oregon North, ft)",
+ "origin_e": 7636675.829,
+ "origin_n": 689387.806,
+ "origin_note": "GLB origin = model (x 0, z 0) at grade (the Sanborn footprint centroid)",
+ "rotation_ccw_deg": 121.85,
+ "plan_top_bearing_deg": 238.2,
+ "glb_axes": "GLB +X = model X (along the front toward the Oriental), +Y up, +Z = out of the front. Metres.",
+ "how_to_place": "easting/northing = origin + R(rotation_ccw) * (X_m/0.3048, -Z_m/0.3048) in ft; elevation = grade + Y",
+ "fit": {
+  "against": "expo-model.gpkg buildings fid 63 (Oregon Building)",
+  "iou": 0.9652,
+  "hausdorff_ft": 2.2,
+  "note": "read from the Sanborn in the building's own axes and made symmetric, not fitted",
+  "sanborn_area_sqft": 5733,
+  "model_ground_area_sqft": 5744
+ },
+ "stair_polygons_2913": [
+  [
+   [
+    7636727.7,
+    689401.9
+   ],
+   [
+    7636711.45,
+    689428.06
+   ],
+   [
+    7636750.95,
+    689452.6
+   ],
+   [
+    7636767.2,
+    689426.44
+   ]
+  ]
+ ],
+ "path_polygons_2913": [
+  [
+   [
+    7636727.7,
+    689401.9
+   ],
+   [
+    7636711.45,
+    689428.06
+   ],
+   [
+    7636750.95,
+    689452.6
+   ],
+   [
+    7636767.2,
+    689426.44
+   ]
+  ]
+ ],
+ "grade_ft": 105.3,
+ "grade_note": "the fair model ground on the Sanborn block (portland-base fair_model model_info.json)"
+}

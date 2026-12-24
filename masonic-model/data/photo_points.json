@@ -1,0 +1,471 @@
+{
+ "_note": "px in the 1600-px viewer copy; ft = [x, y, z] = plan (u, up from the ground, v); see scripts/plan.py. +u (north-east) is on the viewer's LEFT. EH/EO eave fascia bottom and overhang; SB string-course top; PF porch floor; PT column tops; PU0/PU1 porch ends; PD porch depth; CO outer column inset; CS column pair spacing. RH/RE: ridge height and its right end's u (the hips).",
+ "J108": {
+  "cam_uv": [
+   -4,
+   -55
+  ],
+  "points": [
+   {
+    "name": "eave, front-left corner",
+    "px": [
+     120,
+     533
+    ],
+    "ft": [
+     "W + EO",
+     "EH",
+     "-EO"
+    ]
+   },
+   {
+    "name": "eave, front-right corner",
+    "px": [
+     1356,
+     452
+    ],
+    "ft": [
+     "-EO",
+     "EH",
+     "-EO"
+    ]
+   },
+   {
+    "name": "eave, back-right corner",
+    "px": [
+     1449,
+     598
+    ],
+    "ft": [
+     "-EO",
+     "EH",
+     "D + EO"
+    ]
+   },
+   {
+    "name": "wall front-left corner, string course",
+    "px": [
+     222,
+     660
+    ],
+    "ft": [
+     "W",
+     "SB",
+     "0"
+    ]
+   },
+   {
+    "name": "wall front-right corner, string course",
+    "px": [
+     1290,
+     622
+    ],
+    "ft": [
+     "0",
+     "SB",
+     "0"
+    ]
+   },
+   {
+    "name": "wall back-right corner, string course",
+    "px": [
+     1388,
+     693
+    ],
+    "ft": [
+     "0",
+     "SB",
+     "D"
+    ]
+   },
+   {
+    "name": "wall front-right corner, ground",
+    "px": [
+     1290,
+     1008
+    ],
+    "ft": [
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "wall back-right corner, ground",
+    "px": [
+     1390,
+     958
+    ],
+    "ft": [
+     "0",
+     "0",
+     "D"
+    ]
+   },
+   {
+    "name": "column left outer, top",
+    "px": [
+     356,
+     748
+    ],
+    "ft": [
+     "PU1 - CO",
+     "PT",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column left outer, base",
+    "px": [
+     356,
+     1002
+    ],
+    "ft": [
+     "PU1 - CO",
+     "PF",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column left inner, top",
+    "px": [
+     394,
+     748
+    ],
+    "ft": [
+     "PU1 - CO - CS",
+     "PT",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column left inner, base",
+    "px": [
+     394,
+     1002
+    ],
+    "ft": [
+     "PU1 - CO - CS",
+     "PF",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column right inner, top",
+    "px": [
+     758,
+     748
+    ],
+    "ft": [
+     "PU0 + CO + CS",
+     "PT",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column right inner, base",
+    "px": [
+     758,
+     1002
+    ],
+    "ft": [
+     "PU0 + CO + CS",
+     "PF",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column right outer, top",
+    "px": [
+     800,
+     748
+    ],
+    "ft": [
+     "PU0 + CO",
+     "PT",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "column right outer, base",
+    "px": [
+     800,
+     1002
+    ],
+    "ft": [
+     "PU0 + CO",
+     "PF",
+     "-PD + 0.8"
+    ]
+   },
+   {
+    "name": "roof ridge, right end",
+    "px": [
+     1028,
+     328
+    ],
+    "ft": [
+     "RE",
+     "RH",
+     "D / 2"
+    ]
+   },
+   {
+    "name": "roof ridge, left end",
+    "px": [
+     692,
+     351
+    ],
+    "ft": [
+     "W - RE",
+     "RH",
+     "D / 2"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "up1 TL",
+    "px": [
+     318,
+     528
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up1 BR",
+    "px": [
+     398,
+     631
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up2 TL",
+    "px": [
+     575,
+     499
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up2 BR",
+    "px": [
+     637,
+     594
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up3 door TL",
+    "px": [
+     751,
+     484
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up3 door BR",
+    "px": [
+     825,
+     587
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up4 TL",
+    "px": [
+     1031,
+     477
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "up4 BR",
+    "px": [
+     1149,
+     602
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "lo1 TL",
+    "px": [
+     310,
+     756
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "lo1 BR",
+    "px": [
+     347,
+     881
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "lo door TL",
+    "px": [
+     626,
+     756
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "lo door BR",
+    "px": [
+     722,
+     991
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "lo4 TL",
+    "px": [
+     1028,
+     752
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "lo4 BR",
+    "px": [
+     1146,
+     933
+    ],
+    "plane": [
+     "z",
+     0
+    ]
+   },
+   {
+    "name": "side up a TL",
+    "px": [
+     1318,
+     499
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side up a BR",
+    "px": [
+     1340,
+     616
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side up b TL",
+    "px": [
+     1369,
+     499
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side up b BR",
+    "px": [
+     1391,
+     616
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side lo a TL",
+    "px": [
+     1310,
+     756
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side lo a BR",
+    "px": [
+     1332,
+     925
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side lo b TL",
+    "px": [
+     1362,
+     756
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   },
+   {
+    "name": "side lo b BR",
+    "px": [
+     1384,
+     925
+    ],
+    "plane": [
+     "x",
+     0
+    ]
+   }
+  ]
+ }
+}

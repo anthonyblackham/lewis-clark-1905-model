@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Statues of the 1905 fair</title>
+<meta name="claude:search" content="An illustrated catalog of the outdoor statues at the 1905 Lewis and Clark Exposition in Portland, Oregon. A numbered plan of the fairgrounds leads to photos of the workshop and a photo and record for each: sculptor, where it stood, what became of it, and the sources.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14191c);--ink:light-dark(#1b1f22,#eceae4);--soft:light-dark(#5a6166,#a9b0b4);--land:light-dark(#e9e2d0,#2b2d2a);--lake:light-dark(#2f6f8f,#1d4b63);--bld:light-dark(#b9ad93,#57564d);--walk:light-dark(#ffffff,#44463f);--line:light-dark(#d9d4c7,#343a3d);
+--k0:light-dark(#8a4b14,#e39a55);--k1:light-dark(#a3202c,#f0808a);--k2:light-dark(#40494f,#c3cacd);--on:light-dark(#ffffff,#14191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+header{background:var(--lake);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+header>*,main,footer>*{max-width:1240px;margin-inline:auto}
+h1{font:400 clamp(32px,5vw,52px)/1.05 Gloock,Georgia,serif;margin-block:0 14px;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;margin-bottom:22px}nav span{opacity:.75}header p{margin-block:0;font-size:17px}header p span{display:block;max-width:66ch}
+#map{display:block;width:100%;background:var(--land)}
+#map a{cursor:pointer}#map text{font:700 12px 'Hanken Grotesk',system-ui,sans-serif;text-anchor:middle;fill:var(--on)}#map .lab{font-weight:600;font-size:13px;fill:#fff}
+#map a:focus-visible circle{stroke:var(--ink);stroke-width:4}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);font-weight:600;justify-content:center}
+main{padding:0 max(5vw,16px)}
+#making{background:var(--land);padding:clamp(28px,4vw,52px) max(5vw,16px)}#making>*{max-width:1240px;margin-inline:auto}#making h2{margin-bottom:18px}
+#making div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(20px,3vw,40px);align-items:start}#making .wide{grid-column:1/-1}#making img{max-height:none}
+#making figcaption{font-size:16px;color:var(--ink);padding-top:10px;max-width:75ch}#making small{display:block;font-size:13px;color:var(--soft);padding-top:4px}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);padding-block:clamp(28px,4vw,52px);border-bottom:1px solid var(--line);align-items:start;scroll-margin-top:8px}
+figure{margin:0}img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:var(--land)}
+figcaption{font-size:13px;color:var(--soft);padding-top:6px}
+h2{font:400 clamp(25px,3vw,34px)/1.12 Gloock,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+@media(max-width:480px){#making div{grid-template-columns:minmax(0,1fr)}}
+h2 b{font:700 15px/1 'Hanken Grotesk',system-ui,sans-serif;color:var(--on);border-radius:20px;padding:5px 9px;vertical-align:.32em}
+b.k0,.key .k0{background:var(--k0)}b.k1,.key .k1{background:var(--k1)}b.k2,b.k3,.key .k2{background:var(--k2)}
+.key i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.who{margin:0;font-size:18px}.aka{margin:2px 0 0;color:var(--soft)}
+.see{margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px 18px}.st{font-weight:700;margin:14px 0 6px}.st.k0{color:var(--k0)}.st.k1{color:var(--k1)}
+dl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px 14px;margin:0;max-width:70ch}dt{font-weight:600;color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--k0)}
+footer{padding:32px max(5vw,16px) 48px}footer p{margin-block:0 10px}footer span{display:block;max-width:75ch}
+@media(max-width:640px){article{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:10px}}
+</style></head><body>
+<header><h1>One statue from the 1905 fair still stands in Portland</h1>
+<p><span>Sacajawea was cast in bronze and moved to Washington Park. At least nine of the others came second-hand from the 1904 St. Louis fair. Four of those were being cut into sections for the trip back in December 1905. The rest have not been traced.</span></p></header>
+<svg id="map" role="img" aria-label="Plan of the fairgrounds with a numbered point for each statue"></svg>
+<div class="key"><span><i class="k0"></i>Still standing</span><span><i class="k1"></i>Packed for return to St. Louis</span><span><i class="k2"></i>Not traced</span></div>
+<section id="making"><h2>From St. Louis to Portland</h2><div>
+<!--MAKING-->
+</div></section>
+<main>
+<!--ENTRIES-->
+</main>
+<footer><p><span>Plan: June 1905 Sanborn footprints, the 1902 lakebed survey and walks traced from period plans and photos. North is up.</span></p>
+<p><span>Not covered: sculpture shown inside the Fine Arts Building and the exhibit halls, figures on the Trail, and the totem poles.</span></p></footer>
+<script>{
+const D=/*PLAN*/null,S=document.getElementById('map'),N='http://www.w3.org/2000/svg',el=(t,a,p)=>{const e=document.createElementNS(N,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const path=(R,k,z)=>R.map(r=>'M'+r.map(p=>(p[0]*k).toFixed(1)+' '+(p[1]*k).toFixed(1)).join('L')+z).join('');
+const draw=()=>{const w=S.clientWidth;if(!w)return;const k=w/D.w,h=D.h*k,r=w<520?9:13;S.replaceChildren();S.setAttribute('viewBox',`0 0 ${w} ${h}`);S.style.height=h+'px';
+el('path',{d:path(D.lake,k,'Z'),fill:'var(--lake)','fill-rule':'evenodd'},S);el('path',{d:path(D.walk,k,''),fill:'none',stroke:'var(--walk)','stroke-width':Math.max(1.2,16*k)},S);el('path',{d:path(D.pier,k,'Z'),fill:'var(--bld)','fill-rule':'evenodd'},S);el('path',{d:path(D.bld,k,'Z'),fill:'var(--bld)','fill-rule':'evenodd'},S);
+el('text',{x:D.w*k*.42,y:h*.13,class:'lab'},S).textContent="Guild's Lake";
+const P=D.pts.map(p=>({...p,X:p.x*k,Y:p.y*k,x0:p.x*k,y0:p.y*k}));
+for(let i=0;i<80;i++)for(const a of P)for(const b of P)if(a.n<b.n){const dx=b.X-a.X||.01,dy=b.Y-a.Y||.01,d=Math.hypot(dx,dy),m=2*r+3-d;if(m>0){a.X-=dx/d*m/2;a.Y-=dy/d*m/2;b.X+=dx/d*m/2;b.Y+=dy/d*m/2}}
+for(const p of P){const a=el('a',{href:'#'+p.a,'aria-label':p.n+' '+p.t},S);if(Math.hypot(p.X-p.x0,p.Y-p.y0)>2){el('path',{d:`M${p.x0} ${p.y0}L${p.X} ${p.Y}`,stroke:'var(--ink)','stroke-width':1.5},a);el('circle',{cx:p.x0,cy:p.y0,r:2.5,fill:'var(--ink)'},a)}
+el('circle',{cx:p.X,cy:p.Y,r,fill:`var(--k${p.s})`,stroke:'var(--on)','stroke-width':1.5},a);const t=el('text',{x:p.X,y:p.Y+(r>10?4.3:3.4)},a);if(r<10)t.style.fontSize='10px';t.textContent=p.n;el('title',{},a).textContent=p.t}};
+const ro=new ResizeObserver(draw);ro.observe(S)
+}</script></body></html>

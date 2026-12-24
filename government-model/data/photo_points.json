@@ -1,0 +1,699 @@
+{
+ "_note": "pixels in viewer/photos (1600 px); ft = [X, Y, Z] with X = u - UC (plan.py), F = front w, L = main length",
+ "PA8159": {
+  "points": [
+   {
+    "name": "SW tower front-left edge, ledge",
+    "px": [
+     631.7,
+     296.7
+    ],
+    "ft": [
+     "72-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "SW tower front-right edge, ledge",
+    "px": [
+     688,
+     296.7
+    ],
+    "ft": [
+     "116-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "NE tower front-left edge, ledge",
+    "px": [
+     1000,
+     300
+    ],
+    "ft": [
+     "L-116-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "NE tower front-right edge, ledge",
+    "px": [
+     1055,
+     300
+    ],
+    "ft": [
+     "L-72-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "SW tower lantern top",
+    "px": [
+     660,
+     197
+    ],
+    "ft": [
+     "94-UC",
+     "TT",
+     "F-22"
+    ]
+   },
+   {
+    "name": "NE tower lantern top",
+    "px": [
+     1027,
+     199
+    ],
+    "ft": [
+     "L-94-UC",
+     "TT",
+     "F-22"
+    ]
+   },
+   {
+    "name": "front cornice at SW tower",
+    "px": [
+     689,
+     443
+    ],
+    "ft": [
+     "116-UC",
+     "CORN",
+     "F"
+    ]
+   },
+   {
+    "name": "front cornice at NE tower",
+    "px": [
+     999,
+     445
+    ],
+    "ft": [
+     "L-116-UC",
+     "CORN",
+     "F"
+    ]
+   },
+   {
+    "name": "ground at SW tower",
+    "px": [
+     690,
+     528
+    ],
+    "ft": [
+     "116-UC",
+     "0",
+     "F"
+    ]
+   },
+   {
+    "name": "Fisheries S corner, eave",
+    "px": [
+     163,
+     460
+    ],
+    "ft": [
+     "-243-UC",
+     "PE",
+     "463.7"
+    ]
+   },
+   {
+    "name": "Fisheries block NE gable top",
+    "px": [
+     375,
+     421
+    ],
+    "ft": [
+     "-75.5-UC",
+     "PFG",
+     "426.5"
+    ],
+    "off": true
+   }
+  ],
+  "probe": [
+   {
+    "name": "roof top mid (z 124)",
+    "px": [
+     820,
+     351
+    ],
+    "plane": [
+     "z",
+     "124"
+    ]
+   },
+   {
+    "name": "roof top mid (z 200)",
+    "px": [
+     820,
+     351
+    ],
+    "plane": [
+     "z",
+     "200"
+    ]
+   },
+   {
+    "name": "roof eave mid (z F)",
+    "px": [
+     820,
+     411
+    ],
+    "plane": [
+     "z",
+     "F"
+    ]
+   },
+   {
+    "name": "attic top mid (z F)",
+    "px": [
+     820,
+     438
+    ],
+    "plane": [
+     "z",
+     "F"
+    ]
+   },
+   {
+    "name": "dormer top (z F)",
+    "px": [
+     820,
+     398
+    ],
+    "plane": [
+     "z",
+     "F"
+    ]
+   },
+   {
+    "name": "SW dome top (z 121.8)",
+    "px": [
+     558,
+     398
+    ],
+    "plane": [
+     "z",
+     "121.8"
+    ]
+   },
+   {
+    "name": "SW dome L edge",
+    "px": [
+     529,
+     430
+    ],
+    "plane": [
+     "z",
+     "121.8"
+    ]
+   },
+   {
+    "name": "tower upper cornice",
+    "px": [
+     660,
+     255
+    ],
+    "plane": [
+     "z",
+     "F"
+    ]
+   }
+  ]
+ },
+ "OSU3": {
+  "points": [
+   {
+    "name": "SW tower N edge, ledge",
+    "px": [
+     720,
+     500
+    ],
+    "ft": [
+     "72-UC",
+     "TB",
+     "F-44"
+    ]
+   },
+   {
+    "name": "SW tower S edge, ledge",
+    "px": [
+     771,
+     500
+    ],
+    "ft": [
+     "72-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "SW tower E edge, ledge",
+    "px": [
+     799,
+     500
+    ],
+    "ft": [
+     "116-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "SW tower lantern top",
+    "px": [
+     757,
+     392
+    ],
+    "ft": [
+     "94-UC",
+     "TT",
+     "F-22"
+    ]
+   },
+   {
+    "name": "NE tower W edge, ledge",
+    "px": [
+     931,
+     500
+    ],
+    "ft": [
+     "L-116-UC",
+     "TB",
+     "F-44"
+    ]
+   },
+   {
+    "name": "NE tower lantern top",
+    "px": [
+     963,
+     393
+    ],
+    "ft": [
+     "L-94-UC",
+     "TT",
+     "F-22"
+    ]
+   },
+   {
+    "name": "SW end gable apex",
+    "px": [
+     589,
+     553
+    ],
+    "ft": [
+     "45.8-UC",
+     "GE",
+     "124"
+    ]
+   },
+   {
+    "name": "SW dome top",
+    "px": [
+     585,
+     604
+    ],
+    "ft": [
+     "45.8-UC",
+     "DT",
+     "121.8"
+    ]
+   },
+   {
+    "name": "Fisheries S corner, eave",
+    "px": [
+     770,
+     752
+    ],
+    "ft": [
+     "-243-UC",
+     "PE",
+     "463.7"
+    ]
+   },
+   {
+    "name": "Fisheries W corner, eave",
+    "px": [
+     682,
+     745
+    ],
+    "ft": [
+     "-243-UC",
+     "PE",
+     "389.8"
+    ]
+   },
+   {
+    "name": "Fisheries end gable top",
+    "px": [
+     725,
+     698
+    ],
+    "ft": [
+     "-243-UC",
+     "PEG",
+     "426.75"
+    ]
+   },
+   {
+    "name": "Fisheries W corner, ground",
+    "px": [
+     684,
+     795
+    ],
+    "ft": [
+     "-243-UC",
+     "0",
+     "389.8"
+    ]
+   },
+   {
+    "name": "Fisheries block SE gable top",
+    "px": [
+     905,
+     668
+    ],
+    "ft": [
+     "-103.25-UC",
+     "PFG",
+     "467.6"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "end gable L eave",
+    "px": [
+     490,
+     600
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   },
+   {
+    "name": "end gable R eave",
+    "px": [
+     700,
+     600
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   },
+   {
+    "name": "end wall L corner top",
+    "px": [
+     468,
+     628
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   },
+   {
+    "name": "end cornice mid",
+    "px": [
+     589,
+     628
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   },
+   {
+    "name": "dome base L",
+    "px": [
+     527,
+     660
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   },
+   {
+    "name": "drum base",
+    "px": [
+     589,
+     700
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   },
+   {
+    "name": "end wall ground",
+    "px": [
+     520,
+     768
+    ],
+    "plane": [
+     "x",
+     "45.8-UC"
+    ]
+   }
+  ]
+ },
+ "B127": {
+  "points": [
+   {
+    "name": "SW tower W edge, ledge",
+    "px": [
+     636,
+     382
+    ],
+    "ft": [
+     "72-UC",
+     "TB",
+     "F-44"
+    ]
+   },
+   {
+    "name": "SW tower S edge, ledge",
+    "px": [
+     688,
+     382
+    ],
+    "ft": [
+     "72-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "SW tower E edge, ledge",
+    "px": [
+     748,
+     382
+    ],
+    "ft": [
+     "116-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "SW tower lantern top",
+    "px": [
+     686,
+     220
+    ],
+    "ft": [
+     "94-UC",
+     "TT",
+     "F-22"
+    ]
+   },
+   {
+    "name": "NE tower W edge, ledge",
+    "px": [
+     998,
+     455
+    ],
+    "ft": [
+     "L-116-UC",
+     "TB",
+     "F-44"
+    ]
+   },
+   {
+    "name": "NE tower S edge, ledge",
+    "px": [
+     1049,
+     455
+    ],
+    "ft": [
+     "L-116-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "NE tower E edge, ledge",
+    "px": [
+     1082,
+     455
+    ],
+    "ft": [
+     "L-72-UC",
+     "TB",
+     "F"
+    ]
+   },
+   {
+    "name": "NE tower lantern top",
+    "px": [
+     1035,
+     341
+    ],
+    "ft": [
+     "L-94-UC",
+     "TT",
+     "F-22"
+    ]
+   },
+   {
+    "name": "Fisheries S corner, eave",
+    "px": [
+     160,
+     597
+    ],
+    "ft": [
+     "-243-UC",
+     "PE",
+     "463.7"
+    ]
+   },
+   {
+    "name": "Fisheries end gable top",
+    "px": [
+     98,
+     478
+    ],
+    "ft": [
+     "-243-UC",
+     "PEG",
+     "426.75"
+    ]
+   },
+   {
+    "name": "ground at SW tower E edge",
+    "px": [
+     770,
+     746
+    ],
+    "ft": [
+     "116-UC",
+     "0",
+     "F"
+    ]
+   },
+   {
+    "name": "ground at NE tower S edge",
+    "px": [
+     1049,
+     744
+    ],
+    "ft": [
+     "L-116-UC",
+     "0",
+     "F"
+    ]
+   },
+   {
+    "name": "Fisheries S corner, ground",
+    "px": [
+     160,
+     760
+    ],
+    "ft": [
+     "-243-UC",
+     "0",
+     "463.7"
+    ]
+   },
+   {
+    "name": "Fisheries block SE gable top",
+    "px": [
+     690,
+     468
+    ],
+    "ft": [
+     "-103.25-UC",
+     "PFG",
+     "467.6"
+    ]
+   },
+   {
+    "name": "Fisheries block S corner, eave",
+    "px": [
+     640,
+     598
+    ],
+    "ft": [
+     "-131-UC",
+     "BE",
+     "467.6"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "N peristyle top at Alaska",
+    "px": [
+     1425,
+     689
+    ],
+    "plane": [
+     "z",
+     "384"
+    ]
+   },
+   {
+    "name": "N peristyle base at Alaska",
+    "px": [
+     1425,
+     735
+    ],
+    "plane": [
+     "z",
+     "384"
+    ]
+   },
+   {
+    "name": "Alaska roof top",
+    "px": [
+     1490,
+     622
+    ],
+    "plane": [
+     "z",
+     "426"
+    ]
+   },
+   {
+    "name": "Fisheries ridge",
+    "px": [
+     300,
+     515
+    ],
+    "plane": [
+     "z",
+     "426"
+    ]
+   }
+  ]
+ }
+}

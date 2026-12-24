@@ -1,0 +1,3 @@
+== galv cost 37.0 {'GT': 72.7, 'PK': 78.7, 'CO': 60.0, 'SC': 49.2, 'M0': 57.6, 'PH': 43.5}
+galv pos [278.   37.4 -56.4] f/w 2.08 c [-0.042  0.05 ] roll -0.6
+    S foot -17,1  N foot 15,1  S top -4,3  N top -4,-4  peak 14,-0  S mid -3,0  N mid 7,0  mirth S top -12,1  mirth S foot -6,-2  sidecorner 45,-0

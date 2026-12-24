@@ -1,0 +1,570 @@
+{
+ "_note": "Ground plan (data/clips/groundplan, warped into the lakefront frame by scripts/plan_frame.py) -> true positions. The plan is pictorial on this slope, so it is rubber-sheeted (thin-plate spline) onto control points: the stair's features (camera-matched), the bandstand, Gray Boulevard's edges (Sanborn sheet 1), the gardens' end and the Agricultural / Foreign Exhibits front corners (their models). Walk centrelines traced on the warped plan in plan (x, z). Read 2026-12-15.",
+ "control": [
+  [
+   [
+    0,
+    -5
+   ],
+   [
+    -1.2,
+    0
+   ],
+   "bandstand centre"
+  ],
+  [
+   [
+    0,
+    46
+   ],
+   [
+    0,
+    79.5
+   ],
+   "lower flight foot"
+  ],
+  [
+   [
+    0,
+    59
+   ],
+   [
+    0,
+    105.5
+   ],
+   "lower flight head"
+  ],
+  [
+   [
+    0,
+    146
+   ],
+   [
+    0,
+    202.5
+   ],
+   "viewpoint front"
+  ],
+  [
+   [
+    0,
+    181
+   ],
+   [
+    0,
+    216.5
+   ],
+   "viewpoint back"
+  ],
+  [
+   [
+    0,
+    200
+   ],
+   [
+    0,
+    226.5
+   ],
+   "cross road front (flights' heads)"
+  ],
+  [
+   [
+    0,
+    252
+   ],
+   [
+    0,
+    262
+   ],
+   "upper stair foot"
+  ],
+  [
+   [
+    0,
+    281
+   ],
+   [
+    0,
+    282
+   ],
+   "platform front"
+  ],
+  [
+   [
+    0,
+    342
+   ],
+   [
+    0,
+    300
+   ],
+   "platform back"
+  ],
+  [
+   [
+    0,
+    377
+   ],
+   [
+    0,
+    318
+   ],
+   "round landing front"
+  ],
+  [
+   [
+    0,
+    411
+   ],
+   [
+    0,
+    348
+   ],
+   "round landing back"
+  ],
+  [
+   [
+    0,
+    437
+   ],
+   [
+    0,
+    385
+   ],
+   "stair head"
+  ],
+  [
+   [
+    0,
+    476
+   ],
+   [
+    0,
+    410
+   ],
+   "top landing end"
+  ],
+  [
+   [
+    45,
+    598
+   ],
+   [
+    64,
+    576
+   ],
+   "gardens' near rim NE"
+  ],
+  [
+   [
+    -42,
+    598
+   ],
+   [
+    -64,
+    576
+   ],
+   "gardens' near rim SW"
+  ],
+  [
+   [
+    180,
+    603
+   ],
+   [
+    60,
+    523
+   ],
+   "Agricultural front, near corner"
+  ],
+  [
+   [
+    355,
+    603
+   ],
+   [
+    407,
+    523
+   ],
+   "Agricultural front, far corner"
+  ],
+  [
+   [
+    -110,
+    603
+   ],
+   [
+    -62,
+    524
+   ],
+   "Foreign Exhibits front, near corner"
+  ],
+  [
+   [
+    -215,
+    603
+   ],
+   [
+    -308,
+    524
+   ],
+   "Foreign Exhibits front, far corner"
+  ],
+  [
+   [
+    250,
+    204
+   ],
+   [
+    250,
+    226.5
+   ],
+   "Gray Blvd upper edge"
+  ],
+  [
+   [
+    250,
+    143
+   ],
+   [
+    250,
+    186.9
+   ],
+   "Gray Blvd lower edge"
+  ],
+  [
+   [
+    -250,
+    110
+   ],
+   [
+    -250,
+    129.7
+   ],
+   "Gray Blvd upper edge"
+  ],
+  [
+   [
+    -250,
+    59
+   ],
+   [
+    -250,
+    93.1
+   ],
+   "Gray Blvd lower edge"
+  ]
+ ],
+ "walks": {
+  "cross road NE ('ROAD')": {
+   "kind": "road",
+   "width": 20,
+   "joins": "the cross road behind the viewpoint (48)",
+   "plan": [
+    [
+     13,
+     240
+    ],
+    [
+     120,
+     280
+    ],
+    [
+     220,
+     320
+    ],
+    [
+     320,
+     357
+    ]
+   ],
+   "elev_from": 48,
+   "elev_to": null,
+   "confidence": "medium",
+   "check": "plan topology; lands on the long band at rows 460-480 of 00922"
+  },
+  "cross road SW (to the roundabout)": {
+   "kind": "road",
+   "width": 18,
+   "joins": "the cross road (48)",
+   "plan": [
+    [
+     -30,
+     238
+    ],
+    [
+     -100,
+     235
+    ],
+    [
+     -180,
+     233
+    ],
+    [
+     -260,
+     232
+    ],
+    [
+     -285,
+     232
+    ]
+   ],
+   "elev_from": 48,
+   "elev_to": null,
+   "confidence": "medium",
+   "check": "plan topology; follows the carriage road descending right in 00922 (drawn slightly low)"
+  },
+  "Tonquin (to Gray Blvd)": {
+   "kind": "road",
+   "width": 18,
+   "joins": "the cross road at the viewpoint, down to Gray Boulevard",
+   "plan": [
+    [
+     -31,
+     200
+    ],
+    [
+     -90,
+     180
+    ],
+    [
+     -150,
+     160
+    ],
+    [
+     -210,
+     141
+    ],
+    [
+     -257,
+     127
+    ]
+   ],
+   "elev_from": 48,
+   "elev_to": 40,
+   "confidence": "low",
+   "check": "plan only (00922 shows the road dividing to the right, not clearly)"
+  },
+  "NE walk from the platform": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the platform (58) up to the NE junction",
+   "plan": [
+    [
+     20,
+     333
+    ],
+    [
+     60,
+     360
+    ],
+    [
+     100,
+     395
+    ],
+    [
+     135,
+     430
+    ],
+    [
+     157,
+     453
+    ]
+   ],
+   "elev_from": 58,
+   "elev_to": null,
+   "confidence": "medium",
+   "check": "plan topology; lands on the band at row ~440 of 00922"
+  },
+  "NE walk from the round landing": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the round landing (67) up along the terrace's foot",
+   "plan": [
+    [
+     18,
+     410
+    ],
+    [
+     60,
+     440
+    ],
+    [
+     100,
+     453
+    ],
+    [
+     160,
+     457
+    ],
+    [
+     220,
+     458
+    ],
+    [
+     320,
+     477
+    ]
+   ],
+   "elev_from": 67,
+   "elev_to": null,
+   "confidence": "medium",
+   "check": "plan topology; along the band under the terrace edge (rows 405-420 of 00922)"
+  },
+  "NE walk down to the road": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the NE junction down to the cross road",
+   "plan": [
+    [
+     200,
+     455
+    ],
+    [
+     217,
+     420
+    ],
+    [
+     217,
+     380
+    ],
+    [
+     217,
+     345
+    ],
+    [
+     235,
+     330
+    ],
+    [
+     253,
+     325
+    ]
+   ],
+   "elev_from": null,
+   "elev_to": null,
+   "confidence": "low",
+   "check": "plan only; hidden behind the lamps in 00922"
+  },
+  "SW walk from the head": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the stair's head (85.5) along the terrace's foot to the SW junction",
+   "plan": [
+    [
+     -34,
+     462
+    ],
+    [
+     -80,
+     461
+    ],
+    [
+     -130,
+     458
+    ],
+    [
+     -160,
+     452
+    ]
+   ],
+   "elev_from": 85.5,
+   "elev_to": null,
+   "confidence": "low",
+   "check": "plan topology; near the band at rows 455-480 of 00922; joins the stair at its head (plan \"88\"), its level along the terrace unsure"
+  },
+  "SW walk from the platform": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the platform (58) up to the SW junction",
+   "plan": [
+    [
+     -34,
+     336
+    ],
+    [
+     -70,
+     355
+    ],
+    [
+     -110,
+     385
+    ],
+    [
+     -145,
+     415
+    ],
+    [
+     -162,
+     435
+    ]
+   ],
+   "elev_from": 58,
+   "elev_to": null,
+   "confidence": "low",
+   "check": "plan only"
+  },
+  "SW walk down to the roundabout": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the SW junction down the slope to the roundabout",
+   "plan": [
+    [
+     -165,
+     440
+    ],
+    [
+     -168,
+     410
+    ],
+    [
+     -160,
+     360
+    ],
+    [
+     -155,
+     310
+    ],
+    [
+     -175,
+     265
+    ],
+    [
+     -230,
+     240
+    ],
+    [
+     -285,
+     232
+    ]
+   ],
+   "elev_from": null,
+   "elev_to": null,
+   "confidence": "low",
+   "check": "plan only"
+  },
+  "SW walk up to the terrace": {
+   "kind": "walk",
+   "width": 10,
+   "joins": "the SW junction up between the statues to Lake View Terrace",
+   "plan": [
+    [
+     -165,
+     450
+    ],
+    [
+     -167,
+     480
+    ],
+    [
+     -168,
+     510
+    ]
+   ],
+   "elev_from": null,
+   "elev_to": 85.5,
+   "confidence": "low",
+   "check": "plan only; the curving walks to the Foreign Exhibits in 00922 sit 40-60 px higher than drafted (the pre-fair ground is lower than the 1905 fill near the terrace)"
+  }
+ }
+}

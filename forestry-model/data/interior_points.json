@@ -1,0 +1,492 @@
+{
+ "B00574": {
+  "note": "nave from the NW-end gallery corner; A,C,D = west... east-row bays at plan px 1500/1675/1856, caps at 2225..3095 (best of the bay hypotheses, rms ~17 px)",
+  "cam0": {
+   "pos": [
+    15,
+    23,
+    10
+   ],
+   "look": [
+    0,
+    12,
+    120
+   ],
+   "hfov": 70
+  },
+  "init": {
+   "v_zb": 45,
+   "v_hb": 40
+  },
+  "points": [
+   {
+    "name": "far screen W base",
+    "px": [
+     447,
+     692
+    ],
+    "ft": [
+     6.3,
+     "FLOOR",
+     198.0
+    ]
+   },
+   {
+    "name": "far screen E base",
+    "px": [
+     526,
+     690
+    ],
+    "ft": [
+     -6.8,
+     "FLOOR",
+     198.0
+    ]
+   },
+   {
+    "name": "far screen W cap",
+    "px": [
+     447,
+     429
+    ],
+    "ft": [
+     6.3,
+     "COLTOP",
+     198.0
+    ]
+   },
+   {
+    "name": "far screen E cap",
+    "px": [
+     526,
+     429
+    ],
+    "ft": [
+     -6.8,
+     "COLTOP",
+     198.0
+    ]
+   },
+   {
+    "name": "A top",
+    "px": [
+     1154,
+     127
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(1500)"
+    ]
+   },
+   {
+    "name": "A base",
+    "px": [
+     1154,
+     1080
+    ],
+    "ft": [
+     "-NC",
+     "FLOOR",
+     "fz(1500)"
+    ]
+   },
+   {
+    "name": "C top",
+    "px": [
+     1030,
+     200
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(1675)"
+    ]
+   },
+   {
+    "name": "C base",
+    "px": [
+     1030,
+     960
+    ],
+    "ft": [
+     "-NC",
+     "FLOOR",
+     "fz(1675)"
+    ]
+   },
+   {
+    "name": "D top",
+    "px": [
+     933,
+     247
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(1856)"
+    ]
+   },
+   {
+    "name": "D base",
+    "px": [
+     933,
+     867
+    ],
+    "ft": [
+     "-NC",
+     "FLOOR",
+     "fz(1856)"
+    ]
+   },
+   {
+    "name": "R cap 1",
+    "px": [
+     608,
+     433
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(3095)"
+    ]
+   },
+   {
+    "name": "R cap 2",
+    "px": [
+     648,
+     412
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(2913)"
+    ]
+   },
+   {
+    "name": "R cap 3",
+    "px": [
+     681,
+     400
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(2762)"
+    ]
+   },
+   {
+    "name": "R cap 4",
+    "px": [
+     717,
+     371
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(2584)"
+    ]
+   },
+   {
+    "name": "R cap 5",
+    "px": [
+     750,
+     362
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(2406)"
+    ]
+   },
+   {
+    "name": "R cap 6",
+    "px": [
+     790,
+     342
+    ],
+    "ft": [
+     "-NC",
+     "COLTOP",
+     "fz(2225)"
+    ]
+   },
+   {
+    "name": "B top (post x=-30)",
+    "px": [
+     1323,
+     262
+    ],
+    "ft": [
+     -30.0,
+     "v_hb",
+     "v_zb"
+    ]
+   },
+   {
+    "name": "B base",
+    "px": [
+     1323,
+     1053
+    ],
+    "ft": [
+     -30.0,
+     "FLOOR",
+     "v_zb"
+    ]
+   },
+   {
+    "name": "rail top at C",
+    "px": [
+     1030,
+     587
+    ],
+    "ft": [
+     "-NC",
+     "RAIL",
+     "fz(1675)"
+    ]
+   },
+   {
+    "name": "gallery floor at C",
+    "px": [
+     1030,
+     632
+    ],
+    "ft": [
+     "-NC",
+     "GZ",
+     "fz(1675)"
+    ]
+   },
+   {
+    "name": "rail top at D",
+    "px": [
+     933,
+     580
+    ],
+    "ft": [
+     "-NC",
+     "RAIL",
+     "fz(1856)"
+    ]
+   },
+   {
+    "name": "gallery floor at D",
+    "px": [
+     933,
+     622
+    ],
+    "ft": [
+     "-NC",
+     "GZ",
+     "fz(1856)"
+    ]
+   },
+   {
+    "name": "rail top at A",
+    "px": [
+     1154,
+     590
+    ],
+    "ft": [
+     "-NC",
+     "RAIL",
+     "fz(1500)"
+    ]
+   },
+   {
+    "name": "gallery floor at A",
+    "px": [
+     1154,
+     640
+    ],
+    "ft": [
+     "-NC",
+     "GZ",
+     "fz(1500)"
+    ]
+   }
+  ],
+  "level": true
+ },
+ "_00063": {
+  "note": "nave from the east... side gallery, looking along the opposite (L) row; L columns have free z; rails sit just behind the columns (x=NC+1.5)",
+  "level": true,
+  "cam0": {
+   "pos": [
+    -24,
+    23,
+    60
+   ],
+   "look": [
+    10,
+    15,
+    180
+   ],
+   "hfov": 60
+  },
+  "init": {
+   "v_z0": 72
+  },
+  "points": [
+   {
+    "name": "L1 cap",
+    "px": [
+     190,
+     390
+    ],
+    "ft": [
+     "NC",
+     "COLTOP",
+     "(v_z0+13.0*0)"
+    ]
+   },
+   {
+    "name": "L2 cap",
+    "px": [
+     360,
+     415
+    ],
+    "ft": [
+     "NC",
+     "COLTOP",
+     "(v_z0+13.0*1)"
+    ]
+   },
+   {
+    "name": "L2 base",
+    "px": [
+     360,
+     995
+    ],
+    "ft": [
+     "NC",
+     "FLOOR",
+     "(v_z0+13.0*1)"
+    ]
+   },
+   {
+    "name": "L3 cap",
+    "px": [
+     485,
+     450
+    ],
+    "ft": [
+     "NC",
+     "COLTOP",
+     "(v_z0+13.0*2)"
+    ]
+   },
+   {
+    "name": "L3 base",
+    "px": [
+     485,
+     940
+    ],
+    "ft": [
+     "NC",
+     "FLOOR",
+     "(v_z0+13.0*2)"
+    ]
+   },
+   {
+    "name": "L4 cap",
+    "px": [
+     530,
+     470
+    ],
+    "ft": [
+     "NC",
+     "COLTOP",
+     "(v_z0+13.0*3)"
+    ]
+   },
+   {
+    "name": "L4 base",
+    "px": [
+     530,
+     925
+    ],
+    "ft": [
+     "NC",
+     "FLOOR",
+     "(v_z0+13.0*3)"
+    ]
+   },
+   {
+    "name": "L5 cap",
+    "px": [
+     600,
+     485
+    ],
+    "ft": [
+     "NC",
+     "COLTOP",
+     "(v_z0+13.0*4)"
+    ]
+   },
+   {
+    "name": "L5 base",
+    "px": [
+     600,
+     860
+    ],
+    "ft": [
+     "NC",
+     "FLOOR",
+     "(v_z0+13.0*4)"
+    ]
+   },
+   {
+    "name": "L6 cap",
+    "px": [
+     650,
+     495
+    ],
+    "ft": [
+     "NC",
+     "COLTOP",
+     "(v_z0+13.0*5)"
+    ]
+   },
+   {
+    "name": "L6 base",
+    "px": [
+     650,
+     840
+    ],
+    "ft": [
+     "NC",
+     "FLOOR",
+     "(v_z0+13.0*5)"
+    ]
+   },
+   {
+    "name": "rail top L2-L3",
+    "px": [
+     440,
+     705
+    ],
+    "ft": [
+     "NC+1.5",
+     "RAIL",
+     "((v_z0+13.0*1)+(v_z0+13.0*2))/2"
+    ]
+   },
+   {
+    "name": "gallery floor L2-L3",
+    "px": [
+     440,
+     770
+    ],
+    "ft": [
+     "NC+1.5",
+     "GZ",
+     "((v_z0+13.0*1)+(v_z0+13.0*2))/2"
+    ]
+   }
+  ],
+  "off_reason": "solve degenerate (camera above roof); kept for reference, not used"
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "U671": {
+  "points": [
+   {
+    "name": "near ped front",
+    "px": [
+     640,
+     1103
+    ],
+    "ft": [
+     "-A-P",
+     "0",
+     "-A-P"
+    ]
+   },
+   {
+    "name": "near ped right",
+    "px": [
+     722,
+     1092
+    ],
+    "ft": [
+     "-A-P",
+     "0",
+     "-A+Q"
+    ]
+   },
+   {
+    "name": "near ped left",
+    "px": [
+     600,
+     1088
+    ],
+    "ft": [
+     "-A+Q",
+     "0",
+     "-A-P"
+    ]
+   },
+   {
+    "name": "left ped near",
+    "px": [
+     375,
+     980
+    ],
+    "ft": [
+     "A-Q",
+     "0",
+     "-A-P"
+    ]
+   },
+   {
+    "name": "left ped left",
+    "px": [
+     340,
+     972
+    ],
+    "ft": [
+     "A+P",
+     "0",
+     "-A-P"
+    ]
+   },
+   {
+    "name": "right ped right",
+    "px": [
+     1238,
+     1003
+    ],
+    "ft": [
+     "-A-P",
+     "0",
+     "A+P"
+    ]
+   },
+   {
+    "name": "eave near",
+    "px": [
+     518,
+     520
+    ],
+    "ft": [
+     "-E",
+     "EH",
+     "-E"
+    ]
+   },
+   {
+    "name": "eave left",
+    "px": [
+     80,
+     548
+    ],
+    "ft": [
+     "E",
+     "EH",
+     "-E"
+    ]
+   },
+   {
+    "name": "eave right",
+    "px": [
+     1590,
+     530
+    ],
+    "ft": [
+     "-E",
+     "EH",
+     "E"
+    ]
+   },
+   {
+    "name": "apex",
+    "px": [
+     783,
+     302
+    ],
+    "ft": [
+     "0",
+     "AH",
+     "0"
+    ]
+   },
+   {
+    "name": "fascia near",
+    "px": [
+     520,
+     573
+    ],
+    "ft": [
+     "-E+.15",
+     "FB",
+     "-E+.15"
+    ]
+   },
+   {
+    "name": "panel top near",
+    "px": [
+     692,
+     888
+    ],
+    "ft": [
+     "-A+IN",
+     "CH",
+     "-A+Q"
+    ]
+   },
+   {
+    "name": "panel top right",
+    "px": [
+     1180,
+     845
+    ],
+    "ft": [
+     "-A+IN",
+     "CH",
+     "A-Q"
+    ]
+   },
+   {
+    "name": "panel foot right",
+    "px": [
+     1180,
+     985
+    ],
+    "ft": [
+     "-A+IN",
+     "SK",
+     "A-Q"
+    ]
+   },
+   {
+    "name": "L panel top left",
+    "px": [
+     412,
+     828
+    ],
+    "ft": [
+     "A-Q",
+     "CH",
+     "-A+IN"
+    ]
+   },
+   {
+    "name": "L panel foot left",
+    "px": [
+     400,
+     962
+    ],
+    "ft": [
+     "A-Q",
+     "SK",
+     "-A+IN"
+    ]
+   }
+  ],
+  "probe": [
+   {
+    "name": "man1 head",
+    "px": [
+     570,
+     667
+    ],
+    "plane": [
+     "z",
+     "2"
+    ]
+   },
+   {
+    "name": "woman head",
+    "px": [
+     815,
+     707
+    ],
+    "plane": [
+     "x",
+     "-3"
+    ]
+   },
+   {
+    "name": "man2 head",
+    "px": [
+     1028,
+     684
+    ],
+    "plane": [
+     "x",
+     "-2"
+    ]
+   },
+   {
+    "name": "mast at top",
+    "px": [
+     773,
+     0
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "mast width L",
+    "px": [
+     769,
+     150
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "mast width R",
+    "px": [
+     778,
+     150
+    ],
+    "plane": [
+     "z",
+     "0"
+    ]
+   },
+   {
+    "name": "post top L",
+    "px": [
+     645,
+     590
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "post top R",
+    "px": [
+     686,
+     590
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "arch spring",
+    "px": [
+     690,
+     615
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "arch crown",
+    "px": [
+     930,
+     575
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "arch right",
+    "px": [
+     1190,
+     600
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "MORM L",
+    "px": [
+     724,
+     955
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "MORM L top",
+    "px": [
+     724,
+     910
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "MORM R top",
+    "px": [
+     1132,
+     866
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "MORM R bot",
+    "px": [
+     1132,
+     908
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "ITS L",
+    "px": [
+     782,
+     975
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "ITS R",
+    "px": [
+     1042,
+     930
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "ITS top",
+    "px": [
+     782,
+     958
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "10c",
+    "px": [
+     1090,
+     928
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "BY L",
+    "px": [
+     875,
+     982
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "BY R",
+    "px": [
+     973,
+     963
+    ],
+    "plane": [
+     "x",
+     "-A"
+    ]
+   },
+   {
+    "name": "ORIG L",
+    "px": [
+     453,
+     868
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "ORIG R",
+    "px": [
+     605,
+     916
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "BOOK L",
+    "px": [
+     444,
+     925
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "BOOK Ltop",
+    "px": [
+     444,
+     890
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "MORMON R",
+    "px": [
+     632,
+     988
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "MORMON Rtop",
+    "px": [
+     632,
+     938
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "READ L",
+    "px": [
+     418,
+     910
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "UTAH L bot",
+    "px": [
+     778,
+     448
+    ],
+    "plane": [
+     "x",
+     "-5"
+    ]
+   },
+   {
+    "name": "UTAH L top",
+    "px": [
+     745,
+     408
+    ],
+    "plane": [
+     "x",
+     "-4"
+    ]
+   },
+   {
+    "name": "UTAH R",
+    "px": [
+     1105,
+     458
+    ],
+    "plane": [
+     "x",
+     "-5"
+    ]
+   },
+   {
+    "name": "LIT L top",
+    "px": [
+     668,
+     464
+    ],
+    "plane": [
+     "x",
+     "-7"
+    ]
+   },
+   {
+    "name": "LIT L bot",
+    "px": [
+     706,
+     500
+    ],
+    "plane": [
+     "x",
+     "-8.5"
+    ]
+   },
+   {
+    "name": "LIT R",
+    "px": [
+     1332,
+     510
+    ],
+    "plane": [
+     "x",
+     "-8"
+    ]
+   },
+   {
+    "name": "door L",
+    "px": [
+     948,
+     840
+    ],
+    "plane": [
+     "z",
+     "A"
+    ]
+   },
+   {
+    "name": "door R",
+    "px": [
+     1040,
+     700
+    ],
+    "plane": [
+     "z",
+     "A"
+    ]
+   },
+   {
+    "name": "door top",
+    "px": [
+     1000,
+     625
+    ],
+    "plane": [
+     "z",
+     "A"
+    ]
+   },
+   {
+    "name": "wall L edge",
+    "px": [
+     735,
+     700
+    ],
+    "plane": [
+     "z",
+     "A"
+    ]
+   },
+   {
+    "name": "wall L edge x",
+    "px": [
+     735,
+     700
+    ],
+    "plane": [
+     "x",
+     "A"
+    ]
+   },
+   {
+    "name": "shelf wall corner",
+    "px": [
+     850,
+     700
+    ],
+    "plane": [
+     "z",
+     "A"
+    ]
+   },
+   {
+    "name": "bollard base",
+    "px": [
+     243,
+     937
+    ],
+    "plane": [
+     "y",
+     "0"
+    ]
+   },
+   {
+    "name": "bollard top",
+    "px": [
+     243,
+     768
+    ],
+    "plane": [
+     "z",
+     "-8"
+    ]
+   },
+   {
+    "name": "bench foot",
+    "px": [
+     1240,
+     1140
+    ],
+    "plane": [
+     "y",
+     "0"
+    ]
+   },
+   {
+    "name": "bench foot2",
+    "px": [
+     1335,
+     1130
+    ],
+    "plane": [
+     "y",
+     "0"
+    ]
+   },
+   {
+    "name": "bank foot",
+    "px": [
+     1400,
+     1200
+    ],
+    "plane": [
+     "y",
+     "0"
+    ]
+   },
+   {
+    "name": "rail sign",
+    "px": [
+     172,
+     600
+    ],
+    "plane": [
+     "z",
+     "-E"
+    ]
+   },
+   {
+    "name": "glass top L",
+    "px": [
+     425,
+     775
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   },
+   {
+    "name": "glass right",
+    "px": [
+     620,
+     890
+    ],
+    "plane": [
+     "z",
+     "-A"
+    ]
+   }
+  ]
+ }
+}

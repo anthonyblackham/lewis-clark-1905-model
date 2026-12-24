@@ -1,0 +1,332 @@
+[
+{
+"gp": 55,
+"name": "Bismarck Cafe",
+"p": [
+-133.3,
+19.39,
+-35.06
+],
+"src": "siding"
+},
+{
+"gp": 56,
+"name": "Gay Paree",
+"p": [
+-99.74,
+22.4,
+-23.26
+],
+"src": "stucco"
+},
+{
+"gp": 58,
+"name": "Jabour's",
+"p": [
+-64.0,
+22.22,
+-33.93
+],
+"src": "stucco"
+},
+{
+"gp": 62,
+"name": "Darkness and Dawn",
+"p": [
+38.03,
+18.88,
+-35.39
+],
+"src": "stucco2"
+},
+{
+"gp": 78,
+"name": "Haunted Castle",
+"p": [
+-40.29,
+20.73,
+19.92
+],
+"src": "rock3"
+},
+{
+"gp": 57,
+"name": "Cafe de la Paix",
+"p": [
+-83.88,
+19.57,
+-29.67
+],
+"src": "stucco"
+},
+{
+"gp": 59,
+"name": "California Radium",
+"p": [
+-47.9,
+14.94,
+-27.68
+],
+"src": "storey"
+},
+{
+"gp": 60,
+"name": "Cairo",
+"p": [
+-28.5,
+18.59,
+-31.19
+],
+"src": "stucco"
+},
+{
+"gp": 61,
+"name": "The Cascades",
+"p": [
+13.92,
+17.68,
+-27.43
+],
+"src": "stucco2"
+},
+{
+"gp": 63,
+"name": "Diving Elk",
+"p": [
+55.18,
+20.12,
+-42.41
+],
+"src": "board"
+},
+{
+"gp": 64,
+"name": "Trip to Niagara Falls",
+"p": [
+74.19,
+19.69,
+-30.69
+],
+"src": "board"
+},
+{
+"gp": 48,
+"name": "Old Plantation",
+"p": [
+91.49,
+16.3,
+-29.59
+],
+"src": "guess"
+},
+{
+"gp": 65,
+"name": "Televue",
+"p": [
+90.93,
+19.65,
+-56.36
+],
+"src": "guess"
+},
+{
+"gp": 155,
+"name": "Shooting Gallery",
+"p": [
+92.97,
+16.33,
+-69.0
+],
+"src": "guess"
+},
+{
+"gp": 156,
+"name": "Glimpse of the Harem",
+"p": [
+93.34,
+16.34,
+-79.3
+],
+"src": "guess"
+},
+{
+"gp": 171,
+"name": "Tozier's Indian Collection",
+"p": [
+85.34,
+16.46,
+-91.07
+],
+"src": "siding"
+},
+{
+"gp": 72,
+"name": "Deutsches Haus",
+"p": [
+-125.55,
+18.17,
+22.2
+],
+"src": "siding"
+},
+{
+"gp": 73,
+"name": "Haunted Swing",
+"p": [
+-111.77,
+20.91,
+8.78
+],
+"src": "stucco"
+},
+{
+"gp": 74,
+"name": "Trip to Siberia",
+"p": [
+-96.05,
+23.13,
+33.38
+],
+"src": "siding"
+},
+{
+"gp": 75,
+"name": "Fair Japan",
+"p": [
+-62.09,
+22.67,
+13.4
+],
+"src": "stucco2"
+},
+{
+"gp": 79,
+"name": "Infant Incubators",
+"p": [
+-27.87,
+14.94,
+5.36
+],
+"src": "stucco"
+},
+{
+"gp": 113,
+"name": "Mirror Maze",
+"p": [
+-12.52,
+19.35,
+5.36
+],
+"src": "stucco"
+},
+{
+"gp": 66,
+"name": "Venice entrance",
+"p": [
+-4.01,
+21.34,
+13.22
+],
+"src": "photo"
+},
+{
+"gp": 67,
+"name": "Roast Beef Sandwiches",
+"p": [
+7.63,
+16.73,
+5.64
+],
+"src": "stucco"
+},
+{
+"gp": 68,
+"name": "Land of the Midnight Sun",
+"p": [
+21.86,
+24.32,
+7.33
+],
+"src": "stucco"
+},
+{
+"gp": 69,
+"name": "Temple of Mirth",
+"p": [
+35.92,
+18.04,
+7.96
+],
+"src": "stucco"
+},
+{
+"gp": 70,
+"name": "Galveston Flood",
+"p": [
+55.3,
+24.87,
+18.54
+],
+"src": "stucco2"
+},
+{
+"gp": 71,
+"name": "Alaska-Klondike Mine",
+"p": [
+81.87,
+27.66,
+26.62
+],
+"src": "stucco"
+},
+{
+"gp": 66,
+"name": "Carnival of Venice",
+"p": [
+45.72,
+28.04,
+91.44
+],
+"src": "photo"
+},
+{
+"gp": 0,
+"name": "Blue Grotto",
+"p": [
+91.44,
+23.16,
+-105.46
+],
+"src": "photo"
+},
+{
+"gp": 0,
+"name": "Pumping Station",
+"p": [
+95.1,
+18.9,
+-118.87
+],
+"src": "photo"
+},
+{
+"gp": 158,
+"name": "Roofing Exhibit",
+"p": [
+89.92,
+18.29,
+-137.46
+],
+"src": "photo"
+},
+{
+"gp": 54,
+"name": "Shooting the Chutes",
+"p": [
+29.57,
+34.75,
+-91.74
+],
+"src": "photo"
+}
+]
