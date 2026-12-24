@@ -6,7 +6,7 @@ python scripts/build_all.py [--jobs 6] [--only NAME ...] [--from STEP] [--viewer
 2 ground   the walks, lawns and terraces, and the plain block model with the 1902-03 terrain: they need every placement
 3 placed   what stands on the finished ground: fence, trees, lamps, small buildings
 4 lights   night mode's lamps: read from the finished models
-5 viewer   the web page and its files, into dist/viewer (or --viewer)
+5 viewer   the web page and its files, into dist/viewer (or --viewer); gis, the map data and flat map in gis/
 Every script runs through scripts/guarded.py. Logs: logs/build/.
 """
 import argparse, os, shutil, subprocess, sys, time
@@ -50,7 +50,7 @@ def main():
              (3, [('tree-list', ROOT / 'trees-model/scripts/plant.py')]),       # data/trees_1905.csv from the author's tree layer, the photos and the drawn turf
              (3, [m(ROOT / 'trees-model'), ('fence', S / 'build_fence.py'), m(ROOT / 'lamps-model'), m(ROOT / 'small-buildings-model'), m(ROOT / 'igorrote-village-model')]),
              (4, [('lights', ROOT / 'night-lights/scripts/build_lights.py')]),
-             (5, [('viewer', S / 'build_viewer.py', [[a.viewer]])])]
+             (5, [('viewer', S / 'build_viewer.py', [[a.viewer]]), ('gis', S / 'export_gis.py')])]
     Path(a.viewer).mkdir(parents=True, exist_ok=True)
     for d in [*models, *(ROOT / n for n in PLACED), ROOT / 'night-lights']:
         for sub in ('out', 'viewer', 'review'):

@@ -1,4 +1,4 @@
-# The 1905 Lewis and Clark Exposition, in 3D
+# Lewis & Clark Fair 1905: A GIS Reconstruction
 
 **[Open the model in your browser](https://anthonyblackham.com/lewis-clark-1905-model/)**: turn it, tap a building, switch on the night lights. About 18 MB to load; works on a phone.
 
@@ -10,8 +10,18 @@
 
 *Top: the 1905 photograph, cropped ([Multnomah County Library, JWpic-000168](https://multco.access.preservica.com/portal/en-US/asset/sdb%3AIO%7Cbce37449-ee8f-4249-bb9b-a6fc6e16def7)). Below: the model rendered in Blender from the same spot, by day and by night. The far trees, foreground brush and sky are added for the picture; [how they were made](render/README.md).*
 
-A measured model of the fair at Guild's Lake, Portland, Oregon, as it stood in June 1905: the buildings, walks, lawns, lamps, trees, terrain and the full lakebed.
+A to-scale reconstruction of the Lewis and Clark Centennial Exposition at Guild's Lake, Portland, Oregon, as it stood in June 1905, in 3D and as map data: the buildings, walks, lawns, lamps, trees, terrain and the full lakebed.
 Most buildings were matched to period photographs through solved cameras and set on the outlines of the June 1905 Sanborn fire insurance map.
+
+## The fair as a map
+
+[![Map of the fairgrounds: buildings coloured by group and numbered as on the 1905 ground plan, with the lake, walks, lawns, fence, trees, lamps and statues](gis/fair-map.png)](gis/README.md)
+
+**[Download the GeoPackage](https://github.com/anthonyblackham/lewis-clark-1905-model/raw/main/gis/lewis_clark_fair_1905.gpkg)** (1 MB, opens in QGIS or ArcGIS): 13 layers in real coordinates, each saying what it rests on. [What is in it, and how sure it is](gis/README.md).
+
+The building outlines come from the June 1905 Sanborn map and are the firmest part. Walks and lawns come from period plans, trees and lamps from an earlier survey and photographs. The open grass is assumed, and the roads on the Government peninsula were tidied by choice.
+
+## What it rests on
 
 What is assumed, plain or missing is listed in `notes/KNOWN_GAPS.md`. The sources behind it are indexed in the [Guild's Lake Archive](https://anthonyblackham.com/guilds-lake-archive/), which also has a page for each building.
 
@@ -32,7 +42,7 @@ Needs Python 3 (built with 3.14) with numpy, scipy, opencv-python, shapely, pyog
 | 2 | walks, lawns, terraces, terrain | cut around every building |
 | 3 | fence, trees, lamps, small buildings | stand on the finished ground |
 | 4 | night lights | read from the finished models |
-| 5 | viewer | packs it all |
+| 5 | viewer, map data (`gis/`) | packs it all |
 
 After moving a building, run the whole build twice if a neighbour reads its placement.
 After changing a building's walls, build it with `--only`, then run `--from 2`: the ground step carries its walls down to the soil.
@@ -56,6 +66,7 @@ Close the project before committing, so the last edits are inside the `.gpkg` fi
 
 - `*-model/`: one folder per building or area: `scripts/`, `data/` (measurements from photos), `README.md` (what each part rests on: photo, plan or assumption)
 - `building-kit/`: shared shapes, lamps, statues and camera fitting
+- `gis/`: the finished map data, its map and field guide (generated; edit `qgis/` instead)
 - `qgis/`: hand-traced layers (walks, trees, lamps, fence) and `terrain/`
 - `layers/`: finished copies of other projects' work, dated 2026-12-23; do not edit them here
 - `scripts/`: the ground, the walks, the viewer and `build_all.py`
@@ -67,6 +78,7 @@ Close the project before committing, so the last edits are inside the `.gpkg` fi
 | `layers/base.gpkg` | Portland base map, fair rows only: Sanborn footprints with heights and dates, the fence line |
 | `qgis/expo-model.gpkg` | the fair's Sanborn and ground plan layers and the 1902 lakebed outline; the topography project keeps the contour tracings |
 | `layers/c1902_05_navd88.tif`, `qgis/terrain/combined_dem.tif`, `p6_trial_dem.tif` | the 1902-05 ground, from period surveys |
+| `layers/lake_1905.gpkg`, `archive_pages.json` | Guild's Lake Archive: the lake at fair level, and which buildings have a page there |
 | `layers/river_1905.gpkg` | Portland base map: the Willamette in 1902-05, from the 1885 chart round Swan Island, today's banks beyond |
 | `qgis/terrain/viewer_footprint_dem.tif` | today's ground: DOGAMI lidar, 2019 OLC Metro 3DEP |
 | `layers/photos/jwpic-000146.jpg` | Totem poles, Multnomah County Library JWpic-000146 (public domain in the catalog): the texture of the carved poles |

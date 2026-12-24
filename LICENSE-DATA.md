@@ -5,7 +5,7 @@ The 3D models, hand-traced map layers, measurements, tables and notes in this re
 
 You may copy, change and share them for any purpose, including commercially, if you give credit, link the licence and say what you changed. A suitable credit:
 
-> 1905 Lewis and Clark Exposition model by Anthony Blackham, CC BY 4.0, https://github.com/anthonyblackham/lewis-clark-1905-model
+> Lewis & Clark Fair 1905: A GIS Reconstruction, by Anthony Blackham, CC BY 4.0, https://github.com/anthonyblackham/lewis-clark-1905-model
 
 Not covered, each under its own terms:
 

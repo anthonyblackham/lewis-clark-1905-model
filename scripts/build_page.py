@@ -6,8 +6,8 @@ from pathlib import Path
 import cv2
 ROOT = Path(__file__).resolve().parents[1]; SRC, OUT = ROOT / 'dist/fair', ROOT / 'dist/page'
 URL = 'https://anthonyblackham.com/lewis-clark-1905-model/'; REPO = 'https://github.com/anthonyblackham/lewis-clark-1905-model'
-TITLE = 'The 1905 Lewis and Clark Exposition in 3D'
-DESC = "Explore Portland's 1905 world's fair: a measured 3D model of the buildings, lake, gardens and lights at Guild's Lake, built from period photographs, surveys and maps."
+TITLE = 'Lewis &amp; Clark Fair 1905: A GIS Reconstruction'
+DESC = "Explore Portland's 1905 world's fair: a to-scale GIS reconstruction in 3D of the buildings, lake, gardens and lights at Guild's Lake, from period photographs, surveys and maps."
 ALT = "The model by day: an airship over Guild's Lake, the Government Building across the water"
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231d3557'/%3E"
         "%3Cellipse cx='16' cy='13' rx='12' ry='6' fill='%23e8eef5'/%3E%3Cpath d='M9 22h14l-2 3H11zM11 18v4M21 18v4' fill='%23e8eef5' stroke='%23e8eef5'/%3E%3C/svg%3E")
@@ -31,6 +31,7 @@ swap(" (artifacts don't serve .glb)", '')
 k = s.index('<div class="north"'); e = s.rindex('</div>', 0, s.rindex('</section>', 0, k))      # the end of the About sheet
 s = s[:e] + f'''  <p class="credit">Model by Anthony Blackham, free to use with credit (<a class="golink" style="display:inline" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).
       <a class="golink" href="{REPO}" target="_blank" rel="noopener">Files, sources and known gaps on GitHub</a>
+      <a class="golink" href="{REPO}/tree/main/gis" target="_blank" rel="noopener">The fair as map data (GeoPackage)</a>
       <a class="golink" href="https://anthonyblackham.com/guilds-lake-archive/" target="_blank" rel="noopener">The Guild's Lake Archive</a></p>
   ''' + s[e:]
 if OUT.exists(): shutil.rmtree(OUT)
