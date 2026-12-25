@@ -376,6 +376,51 @@ function rigLift(s, v) {         // a minute and a quarter up, a wait, a minute 
     s.rotation.y = .25 * Math.sin(q * .06) * h; P.setXYZ(1, s.position.x, s.position.y + .15, s.position.z); P.needsUpdate = true; rope.visible = s.visible;
   };
 }
+// streetcars on the Fair loop (streetcar-model/): four share one timetable, a quarter of it apart, and stop at the gate
+const lerp = (a, b, k) => a + (b - a) * k;
+function rigTram(s, v) {
+  const T = info.tram, P = T.path, at = [0]; for (let i = 1; i < P.length; i++) at.push(at[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][2] - P[i - 1][2]));
+  const end = at.at(-1), truck = [new THREE.Group(), new THREE.Group()], all = [], skins = [], a = new THREE.Vector3(), b = new THREE.Vector3();
+  s.updateMatrixWorld(true); s.traverse(o => { if (o.isMesh) all.push(o); });
+  truck.forEach((g, i) => { g.position.x = i ? -T.truck : T.truck; s.add(g); }); s.updateMatrixWorld(true);
+  for (const o of all) { const k = /^t([01])_/.exec(o.material.name); if (k) { truck[+k[1]].add(o); } skins.push(o.material); }
+  const spot = (d, out) => {
+    d = Math.min(end, Math.max(0, d)); let lo = 0, hi = at.length - 1;
+    while (hi - lo > 1) { const m = (lo + hi) >> 1; if (at[m] <= d) lo = m; else hi = m; }
+    const k = (d - at[lo]) / (at[hi] - at[lo]); return out.set(lerp(P[lo][0], P[hi][0], k), lerp(P[lo][1], P[hi][1], k), lerp(P[lo][2], P[hi][2], k));
+  };
+  const yaw = d => { spot(d + .6, a); spot(d - .6, b); return Math.atan2(b.z - a.z, a.x - b.x); };
+  s.rotation.order = "YZX"; let faint = 1;
+  return t => {
+    const c = ((still.matches ? T.arrive + 8 : t) + v.phase * T.period) % T.period, i = Math.floor(c), d = lerp(T.when[i], T.when[i + 1] ?? end, c - i);
+    const y0 = yaw(d + T.truck), y1 = yaw(d - T.truck); spot(d + T.truck, a); spot(d - T.truck, b);
+    const run = Math.hypot(a.x - b.x, a.z - b.z) || 1; s.position.set((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2);
+    s.rotation.y = Math.atan2(b.z - a.z, a.x - b.x); s.rotation.z = Math.atan2(a.y - b.y, run); truck[0].rotation.y = y0 - s.rotation.y; truck[1].rotation.y = y1 - s.rotation.y;
+    const f = Math.min(1, Math.max(0, (Math.min(d, end - d) - 6) / T.fade));              // out of the haze in the east, and back into it
+    if (f !== faint) { faint = f; for (const m of skins) { if (m.transparent !== f < 1) { m.transparent = f < 1; m.needsUpdate = true; } m.opacity = f; } }
+    s.scale.setScalar(f > 0 ? 1 : 1e-6);
+  };
+}
+function rigCrowd(s) {           // the same few people for every car: off at the gate and in, or out and on
+  const T = info.tram, who = T.walks.map(() => ({ g: s.add(new THREE.Group()).children.at(-1), a: null, b: null })), all = [], every = T.period / T.cars, from = Math.min(...T.walks.map(w => w[0][0]));
+  s.traverse(o => { if (o.isMesh) all.push(o); });
+  for (const o of all) { const [, k, i] = /^([pab])(\d+)_/.exec(o.material.name), w = who[+i]; if (k === "p") w.g.add(o); else { w[k] ||= w.g.add(new THREE.Group()).children.at(-1); w[k].position.y = T.hip; w[k].add(o); } }
+  return t => {
+    const c = still.matches ? T.arrive + 12 : from + ((((t - from) % every) + every) % every);
+    T.walks.forEach((w, i) => {
+      const m = who[i], n = w.length - 1; let on = false;
+      for (const now of [c, c + every]) {
+        if (now < w[0][0] || now >= w[n][0]) continue;
+        let j = 0; while (w[j + 1][0] <= now) j++;
+        const p = w[j], q = w[j + 1], k = (now - p[0]) / (q[0] - p[0]), far = Math.hypot(q[1] - p[1], q[3] - p[3]), step = still.matches ? 0 : Math.sin(now * 5.6 + i);
+        m.g.position.set(lerp(p[1], q[1], k), lerp(p[2], q[2], k) + .025 * Math.abs(step), lerp(p[3], q[3], k)); if (far > .01) m.g.rotation.y = Math.atan2(p[3] - q[3], q[1] - p[1]);
+        m.g.scale.setScalar(Math.min(1, (now - w[0][0]) / .5 + .01, (w[n][0] - now) / .8 + .01)); if (m.a) { m.a.rotation.z = .5 * step; m.b.rotation.z = -.5 * step; } on = true; break;
+      }
+      m.g.visible = on;
+    });
+  };
+}
+const RIGS = { walk: rigWalk, lift: rigLift, tram: rigTram, crowd: rigCrowd };
 const moveThings = t => { for (const f of movers) f(t); };
 async function addDetail(d, order) {
   const s = await loadParts(d.parts);
@@ -399,7 +444,7 @@ async function addDetail(d, order) {
   s.traverse(o => { if (o.isMesh) o.raycast = raycastRuns; });
   s.userData.order = order; s.visible = isOn("bldg", true);
   showHover(-1); ptrMoved = !!ptr;                             // the block under the pointer may just have become a model
-  if (d.move) movers.push((d.move.kind === "walk" ? rigWalk : rigLift)(s, d.move));
+  if (d.move) movers.push(RIGS[d.move.kind](s, d.move));
   model.add(s); details.push(s); details.sort((a, b) => a.userData.order - b.userData.order); night.dirty = true;
 }
 // the 1906-07 spoil flume ran over the Trail and the bridge after the fair: hidden unless asked for
@@ -796,7 +841,7 @@ async function setNight(on) {
   scene.background = on ? nightSky : daySky; dayLights.forEach(l => { l.visible = !on; }); nightHemi.visible = moon.visible = on;
   if (on) nightSync();
   scene.traverse(o => { if (o.isMesh && /_day$/.test(o.material.name)) o.visible = !on; });           // awnings rolled up at night
-  if (night.pts) { night.u.nOn.value = on ? 1 : 0; night.pts.visible = on; for (const m of night.globes) { m.emissive.setRGB(1, .72, .38); m.emissiveIntensity = on ? 1 : 0; } }
+  if (night.pts) { night.u.nOn.value = on ? 1 : 0; night.pts.visible = on; for (const m of night.globes) { m.emissive.setRGB(1, .72, .38); m.emissiveIntensity = on ? (/pane/.test(m.name) ? .5 : 1) : 0; } }
   showWater();
 }
 for (const b of document.querySelectorAll("[data-time]")) b.addEventListener("click", () => setNight(b.dataset.time === "night" && (!!document.querySelector("[data-time=day]") || b.getAttribute("aria-pressed") !== "true")).catch(err => { status.hidden = false; status.textContent = "The lights could not be loaded: " + err.message; }));
