@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LOGS = ROOT / 'logs' / 'build'
-PLACED = {'fence-model', 'igorrote-village-model', 'lamps-model', 'small-buildings-model', 'trees-model', 'walks-model'}
+PLACED = {'fence-model', 'igorrote-village-model', 'lamps-model', 'small-buildings-model', 'streetcar-model', 'trees-model', 'walks-model'}
 AGAIN = {'airship-model': [[], ['--fair']], 'roast-beef-model': [[], ['--f48']], 'trail-model': [[], ['--fair']]}   # runs one after the other
 FIRST = {'roast-beef-model', 'police-row-model', 'terraces-model', 'american-inn-model'}     # the Trail sets the first two in as they are; Massachusetts reads the terraces' lawn levels, the lake front the inn's floor
 
@@ -48,7 +48,7 @@ def main():
     steps = [(1, [m(d) for d in models if d.name in FIRST]), (1, [m(d) for d in models if d.name not in FIRST]),
              (2, [('walks', S / 'build_walks.py'), ('blocks', S / 'build_block_model.py', [['--dem', 'qgis/terrain/combined_dem.tif', '--step', '4', '--base']])]),
              (3, [('tree-list', ROOT / 'trees-model/scripts/plant.py')]),       # data/trees_1905.csv from the author's tree layer, the photos and the drawn turf
-             (3, [m(ROOT / 'trees-model'), ('fence', S / 'build_fence.py'), m(ROOT / 'lamps-model'), m(ROOT / 'small-buildings-model'), m(ROOT / 'igorrote-village-model')]),
+             (3, [m(ROOT / 'trees-model'), ('fence', S / 'build_fence.py'), m(ROOT / 'lamps-model'), m(ROOT / 'small-buildings-model'), m(ROOT / 'igorrote-village-model'), m(ROOT / 'streetcar-model')]),
              (4, [('lights', ROOT / 'night-lights/scripts/build_lights.py')]),
              (5, [('viewer', S / 'build_viewer.py', [[a.viewer]]), ('gis', S / 'export_gis.py')])]
     Path(a.viewer).mkdir(parents=True, exist_ok=True)

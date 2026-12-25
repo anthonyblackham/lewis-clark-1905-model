@@ -151,6 +151,10 @@ def grounds(built):
     for q, r in layer(M / "qgis" / "fence_draft.gpkg", "fence_segments"):
         s, k = txt(r["source"]), txt(r["kind"])
         off = s.startswith("off the Sanborn")
+        if r["seg"] is not None and int(r["seg"]) == 44:        # open ground before the turnstiles (scripts/build_fence.py, forecourt)
+            F.append((q, {"kind": "gate", "material": "", "height_ft": None, "over_water": "no", "length_ft": round(q.length, 1), "date": "1905", "method": "traced", "confidence": "high",
+                          "source": "Photograph of the gate (UO PH037 b228 00001); Street Railway Journal, 19 August 1905", "note": "Main Entrance: open from the street to the turnstiles"}))
+            continue
         F.append((q, {"kind": "building wall" if k == "building" else k, "material": txt(r["material"]), "height_ft": 10.0 if "10'" in s else None, "over_water": "yes" if r["over_water"] else "no",
                       "length_ft": round(q.length, 1), "date": "1905", "method": "traced",
                       "confidence": "probable" if off else "high",

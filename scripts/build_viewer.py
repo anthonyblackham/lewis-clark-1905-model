@@ -374,6 +374,19 @@ if pre != "p6":
         name = Path(glb).name + ".b64.0.txt"; data = packed(pack((root / glb).read_bytes())); assert len(data) <= CH
         (out / name).write_bytes(data)
         info["detail"].append({"name": bname, "parts": [name], "pos": [0, 0, 0], "rot_y": 0, "note": note, "pieces": [{"n": bname, "note": note}], "move": move})
+tram = root / "streetcar-model/out/placement.json"          # streetcars to the Main Entrance (author, 2026-12-24)
+if pre != "p6" and tram.exists():
+    tr = json.loads(tram.read_text()); ox, oz = xz((tr["origin_e"], tr["origin_n"])); info["tram"] = tr["tram"]
+    CAR = ("Streetcars ran from downtown to the Main Entrance on a loop by 27th, Upshur and 25th streets (Street Railway Journal, 19 August 1905). Built from two period "
+           "blueprints of an open and a closed car and a photograph of the gate; which company's cars the drawings show, the width and the colors are guesses.")
+    for glb, bname, note, pos, move in (
+            ("line.glb", "Streetcar line", "The Fair loop on Thurman, 27th, Upshur and 25th streets, from the 1905 diagram and OpenHistoricalMap. Poles and wire are placed by guess.", [ox, 0, oz], None),
+            ("car_open.glb", "Open streetcar", CAR, [0, 0, 0], {"kind": "tram", "phase": 0}), ("car_closed.glb", "Closed streetcar", CAR, [0, 0, 0], {"kind": "tram", "phase": .25}),
+            ("car_open.glb", "Open streetcar", CAR, [0, 0, 0], {"kind": "tram", "phase": .5}), ("car_closed.glb", "Closed streetcar", CAR, [0, 0, 0], {"kind": "tram", "phase": .75}),
+            ("passengers.glb", "Fair visitors", "Off the streetcar and in at the gate. Made up.", [0, 0, 0], {"kind": "crowd"})):
+        name = glb + ".b64.0.txt"; data = packed(pack((root / "streetcar-model/out" / glb).read_bytes())); assert len(data) <= CH
+        (out / name).write_bytes(data)
+        info["detail"].append({"name": bname, "parts": [name], "pos": pos, "rot_y": 0, "note": note, "pieces": [{"n": bname, "note": note}], **({"move": move} if move else {})})
 lit = root / "night-lights" / "out" / "lights.csv"      # night mode's lamps (night-lights/scripts/build_lights.py): x y z m, candlepower, globe m
 if lit.exists() and pre != "p6":
     L_ = [[(float(r["e"]) - E0) * 0.3048, float(r["elev_ft"]) * 0.3048, -(float(r["n"]) - N0) * 0.3048, float(r["cp"]), float(r["globe_ft"]) * 0.3048] for r in csv.DictReader(open(lit, encoding="utf-8"))]
@@ -397,7 +410,7 @@ if pre != "p6" and "backdrop" in info:
     fair.mkdir(exist_ok=True)
     shutil.rmtree(fair)
     (fair / "photos").mkdir(parents=True)
-    one = {k: info[k] for k in ("start", "lake", "glb_parts", "backdrop", "detail", "lights") if k in info}
+    one = {k: info[k] for k in ("start", "lake", "glb_parts", "backdrop", "detail", "lights", "tram") if k in info}
     one["basemaps"] = {"plain": info["basemaps"]["plain"]}
     one["context"] = {k: v for k, v in info["context"].items() if k not in ("parts", "graded")}      # only its grid: the backdrop's map is laid out on it
     names = list(csv.DictReader(open(root / "data" / "fair_list.csv", encoding="utf-8")))

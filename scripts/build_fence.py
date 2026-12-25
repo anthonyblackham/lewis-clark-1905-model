@@ -75,6 +75,15 @@ def lake_wall(F, G):
     return {k: list(np.array(v, object)[keep]) for k, v in F.items()}, [out[k] for k in keep]
 
 
+def forecourt(F, G):
+    """No fence across the front of the Main Entrance: UO PH037 b228 00001 shows the crowd filling the street right up to the
+    turnstiles, and the Street Railway Journal's diagram (19 Aug 1905) runs the boundary along them. The author's line follows the
+    curb there (segment 44); it and qgis/fence_draft.gpkg are left as they are."""
+    keep = [k for k in range(len(G)) if F['seg'][k] is None or int(F['seg'][k]) != 44]
+    assert len(keep) == len(G) - 1
+    return {k: list(np.array(v, object)[keep]) for k, v in F.items()}, [G[k] for k in keep]
+
+
 def turf(e, n):
     if not hasattr(turf, 'Z'):
         sys.path.insert(0, str(ROOT / 'trees-model' / 'scripts'))
@@ -88,7 +97,7 @@ def turf(e, n):
 def main():
     m_, _, g, d = read(ROOT / 'qgis' / 'fence_draft.gpkg', layer='fence_segments')
     F = dict(zip(m_['fields'], d)); G = from_wkb(g)
-    allg = G; F, G = lake_wall(*road_fence(F, G))
+    allg = G; F, G = forecourt(*lake_wall(*road_fence(F, G)))
     gy = ground()
     allc = np.vstack([np.array(q.coords) for q in allg])
     e0, n0 = allc[:, 0].mean(), allc[:, 1].mean()
