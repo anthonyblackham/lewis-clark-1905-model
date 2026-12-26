@@ -59,7 +59,7 @@ def manufactures():      # 00126, JWpic-000129: a wire of bulbs under the canopy
     return S
 
 
-def machinery():      # 00107, JWpic-000125: the curved gable's whole outline, its star window, the hood, the main eave, the wings' court corners
+def machinery():      # 00107, JWpic-000125: the curved gable's whole outline, its star window, the hood, the main eave, the wings' court corners and cornices
     B, p = load('machinery'); S = Day('machinery', ('JW125',), B.WING_Z / 2 if hasattr(B, 'WING_Z') else p.WING_Z / 2); D, CX, E, OV = B.D, B.CX, B.EAVE, B.OV
     y = E - (B.RT - E) / (D / 2 - B.FW) * OV - .4; x0, x1 = p.MAIN_N, p.MAIN_S; (n0, n1), (s0, s1) = p.WING_N, p.WING_S; z = D + OV + .1
     for a, b in ((x0 - OV, n0 - 1.5), (n1 + 1.5, CX - 33.5), (CX + 33.5, s0 - 1.5), (s1 + 1.5, x1 + OV)):
@@ -71,6 +71,10 @@ def machinery():      # 00107, JWpic-000125: the curved gable's whole outline, i
     st = [(rr * math.cos(a), 50.5 + rr * math.sin(a)) for rr, a in ((1.32 * (5. if i % 2 == 0 else 3.4), math.pi / 2 + i * math.pi / 8) for i in range(17))]; S.line([(CX + x, y_, zf + .2) for x, y_ in st], 1.35, 'star window', last=False)
     for (a, b), sx in ((p.WING_N, 1), (p.WING_S, -1)):
         x = (b if sx > 0 else a) + .35 * sx; S.line([(x, 4, p.WING_Z + .35), (x, B.WH - 5, p.WING_Z + .35)], 1.5, "wings' court corners"); x = (a if sx > 0 else b) - .35 * sx; S.line([(x, 4, p.WING_Z + .35), (x, B.WH - 5, p.WING_Z + .35)], 1.5, "wings' outer corners", 'assumed')
+    # under the wings' cornice, west ends and court sides: 1.3 ft apart in JWpic-000125; the north wing's west end is lit in LoC 2022653978. The outer sides are on no photo and stay dark
+    y = B.WH - 4.8; o = 1.1; z0, z1 = D + OV + 1, p.WING_Z + o
+    for (a, b), sx in ((p.WING_N, 1), (p.WING_S, -1)):
+        S.line([(a - o, y, z1), (b + o, y, z1)], 1.3, "wings' cornice", 'night' if sx > 0 else 'day'); x = b + o if sx > 0 else a - o; S.line([(x, y, z1), (x, y, z0)], 1.3, "wings' cornice", first=False)
     # LoC 2022653978 (night): the main roof's hips and the edge of its flat top; that view shows only the end at x0
     k = (B.RT - E) / (D / 2 - B.FW); r = D / 2 - B.FW; T = lambda x, z, h: (x, h + .5, z); W_ = 1
     for x, s in ((x0, 1), (x1, -1)):

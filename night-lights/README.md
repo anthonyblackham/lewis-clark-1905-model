@@ -23,7 +23,7 @@ Bulbs that show unlit in day photos, placed by `scripts/day_sweep.py` (4,486 lig
 | Building | Photos | Bulbs | Spacing |
 |---|---|---|---|
 | Manufactures | UO b228 00126, JWpic-000129 | on a wire under the canopy's edge; two strings up each rounded corner | 1.3 ft (16-17 between bracket pairs) |
-| Machinery | b228 00107, JWpic-000125 | curved gable, star window, hood, main eave, the wings' court corners | eave 1.4 ft (11 a window bay); gable 1.7 by eye |
+| Machinery | b228 00107, JWpic-000125 | curved gable, star window, hood, main eave, the wings' court corners, the wings' cornice on the west ends and court sides | eave 1.4 ft (11 a window bay); cornice 1.3; gable 1.7 by eye |
 | Mining | b228 00106, JWpic-000124 | eave, hips, both edges of the corner strips | 1.7 ft (17 over 11.2 roof seams) |
 | Oriental | OHS bb000411 | small tower domes and the towers' corners only; the main cornice cannot be judged | 1.7 ft by eye |
 | Festival Hall | JWpic-000123, b225 Z01265 | among the cornice dentils; every corner, the re-entrant ones too | 2 ft / 1.9 ft |
@@ -96,6 +96,8 @@ Wrong, and fixed (basis `night`; sides on no view stay `assumed`):
 - New York: hips, corners, east wing.
 - Mining: the roof has a flat deck about 130 x 28 ft at 54 ft, not a ridge at 58; refitted from the day photos (`mining-model/scripts/deck_fit.py`). Deck edges and hips lit; the two cross hips over the entrance show their bulbs by day (JWpic-000124).
 - Machinery: roof hips and the flat top's edge (one end seen, the rest assumed).
+- Machinery's wings (found 2026-12-25, author): the cornice of the north wing's west end is lit in 1s46397u, from its north corner to where Festival Hall hides it. JWpic-000125 shows the unlit bulbs on both wings' west ends and court sides. The outer sides are on no photo and are left dark; the wings' outer corner strings stay assumed, and the north one does not show in 1s46397u.
+- Festival Hall: its stage end looks dark in 1s46397u; the model keeps the assumed cornice there (author).
 - The Chutes: the lift house's eave and platform. The Blue Grotto's front (rows and spacing by eye).
 
 Seen but not placed:
@@ -121,3 +123,5 @@ Seen but not placed:
 2026-12-23, later still: 32,827 lights, with the American Inn's outline bulbs (2,268: 917 `day`, 207 `night`, 1,144 `assumed`).
 
 2026-12-23, last: 32,833 lights, with the California Building's six doorway lamps.
+
+2026-12-25: 34,693 lights (34,382 before), with 311 bulbs under the Machinery wings' cornice.
