@@ -349,6 +349,7 @@ def main():
         C, D = globes(LC / folder / 'out' / f'{glb}.glb'); place(folder, [(c, 8 if d < .45 else 16 if d < .6 else 24, d, 'night' if folder in NIGHT_SEEN else 'model', 'bulb' if d < .45 else 'globe') for c, d in zip(C, D)])
     place('government-model', government()); place('lakefront-model', bandstand())
     place('foreign-model', foreign()); place('agricultural-model', agricultural()); place('forestry-model', forestry()); place('entrance-model', entrance()); place('sunken-gardens-model', fountain()); place('trail-model', bismarck())
+    place('lighthouse-model', [((0, 58.2 * FT, 1.6 * FT), 60, 2.6, 'night', 'searchlight')])
     import day_sweep
     for folder, items in day_sweep.sweep(): place(folder, items)
     with open(R0 / 'out/lights.csv', 'w', newline='', encoding='utf-8') as f: w = csv.writer(f); w.writerow('model part e n elev_ft cp globe_ft basis'.split()); w.writerows(rows)

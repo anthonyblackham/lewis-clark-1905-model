@@ -343,6 +343,9 @@ DETAIL = [("forestry-model", "forestry.glb", "Forestry Building", "Ion Lewis's p
           ("lake-wall-model", "lake_wall.glb", "Lake wall",
            "a tall white board wall in the lake, measured from two stereographs taken from Willamette Heights (LoC 2022653974 by day, "
            "2022653978 by night): line good to about 80 ft, about 27 ft above the water; posts, piles and braces assumed"),
+          ("lighthouse-model", "lighthouse.glb", "Model lighthouse",
+           "a 60 ft tower in the lake with a searchlight on top (Morning Oregonian, 13 April 1905, p. 9); outline from a rooftop photo (UO PH037 b228 00071), "
+           "place from it and a night stereograph (LoC 2022653978), good to about 30 ft across and 100 ft in depth; gallery rail, searchlight, piles and night colors assumed"),
           ("fence-model", "fence.glb", "Boundary fence",
            "the author's perimeter line split and typed from the Sanborn (board, wire, buildings as the wall, gates) and "
            "photos (00955, JWpic-000171); board on piles into the lake on the east as far as the tall lake wall, wire round the north and west; "

@@ -100,7 +100,7 @@ Parametric model of the lake front below Columbia Court, built in this order (au
 - **Esplanade checks:** the west ramp's place, boat landings 47 and 83 (not modelled), lamp spacing; camera-match AM00165 / Z01531 (bandstand, landing, Esplanade and bridge in one frame).
 - In the fair viewer the Esplanade replaces the model_structures.csv esplanade rows (fill and pier blocks).
 - **Left out:** the striped seating shelter, the landing sheds with their striped awnings, and the reviewing tent.
-- **The lake fountain's standpipe:** the flared white column in the lake east of the Government Building (author's photo). It is the base of the tall water jet seen spraying in Z01503; model it later.
+- **The flared white column** in the lake east of the Government Building, once read here as a fountain's standpipe, is the model lighthouse: see `lighthouse-model/`. The burst of spray or smoke in Z01503 is something else, probably an explosion on the lake.
 
 ## Run
 ```

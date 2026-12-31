@@ -1042,7 +1042,7 @@ async function setNight(on) {
   scene.background = on ? nightSky : daySky; dayLights.forEach(l => { l.visible = !on; }); nightHemi.visible = moon.visible = on;
   if (on) nightSync();
   scene.traverse(o => { if (o.isMesh && /_day$/.test(o.material.name)) o.visible = !on; });           // awnings rolled up at night
-  if (night.pts) { night.u.nOn.value = on ? 1 : 0; night.pts.visible = on; for (const m of night.globes) { m.emissive.setRGB(1, .72, .38); m.emissiveIntensity = on ? (/pane/.test(m.name) ? .5 : 1) : 0; } }
+  if (night.pts) { night.u.nOn.value = on ? 1 : 0; night.pts.visible = on; for (const m of night.globes) { m.emissive.setRGB(1, ...(/_red_/.test(m.name) ? [.16, .07] : /_rose_/.test(m.name) ? [.40, .19] : [.72, .38])); m.emissiveIntensity = on ? (/pane/.test(m.name) ? .5 : 1) : 0; } }
   showWater();
 }
 for (const b of document.querySelectorAll("[data-time]")) b.addEventListener("click", () => setNight(b.dataset.time === "night" && (!!document.querySelector("[data-time=day]") || b.getAttribute("aria-pressed") !== "true")).catch(err => { status.hidden = false; status.textContent = "The lights could not be loaded: " + err.message; }));
