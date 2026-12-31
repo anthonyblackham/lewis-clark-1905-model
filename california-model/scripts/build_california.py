@@ -1,8 +1,8 @@
 """Parametric model of the 1905 California State Building (expo feature 154, ground plan no. 10), fair-time state:
 a Mission Revival cross of two-storey plastered wings under red tile hip roofs, round a tall flat-topped centre
 block; the east front with a stepped campanario gable over three arched doors between two open belfry towers with
-bells; the big domed bell tower at the north arm's north-east corner and the taller domed octagonal tower at the south
-arm's south-east corner; a lesser belfry at the north arm's north-west corner; carved arched portals with curved
+bells; the big domed bell tower at the north arm's north-east corner and the taller tower at the south
+arm's south-east corner, two octagonal bell stages and a dome on a square base; a lesser belfry at the north arm's north-west corner; carved arched portals with curved
 Mission gables at the ends of the north and south arms; the west arm's gabled two-storey core with a porch and
 balcony on posts at its end, between one-storey side wings.
 
@@ -31,13 +31,13 @@ E1 = 14.0            # the west arm's one-storey side wings
 PITCH = 0.45         # tile roofs, about 24 degrees
 OV = 2.5             # roof overhang
 CT = 65.0            # top of the centre block's cornice (photo 65-66.5)
-FC = 30.0            # the front's main cornice (AWC2812: 30)
-FA = 42.0            # the front's attic band (AWC2812: 42)
-GT = 65.0            # top of the front's campanario gable (photo 65-67)
+FC = 33.1            # top of the front's lower cornice; this and the front's other heights from the Final Report's frontispiece
+FA = 44.7            # top of its upper cornice, at the foot of the gable
+GT = 65.7            # top of the gable's cap, under its pediment and ball
 TB = 31.0            # the big tower's band under its belfry (photo 31)
 TT = 48.0            # the big tower's belfry cornice (photo 47-48)
 TDB = 69.0           # the big tower's dome crown (photo 67.5-69.4)
-TDO = 74.0           # the octagonal tower's dome crown (photo 73.7)
+TDO = 73.8           # the south-east tower's dome crown (JW116 73.7, the state report's frontispiece 73.8)
 GRADE = 109.6        # fair model ground on the Sanborn block (portland-base fair_model model_info.json)
 
 MATS = {
@@ -329,8 +329,8 @@ FRONT_Z = -101.6
 # along the wall from its south corner, (middle, width) of each doorway; the arches spring from the string course
 ENTRY = (34.2, -31.2)
 DOORS = ((17.4, 8.1), (32.7, 12.1), (48.0, 8.1))
-DSILL, DHEAD, DSPRING, DEEP = FL + 4.0, 16.5, 17.6, 1.5      # landing, door head, spring, depth of the recess (depth by eye)
-LAMP = (18.3, 14.5, 13.5, 0.8)                               # bracket, top and foot of the shade, ft out from the wall
+DSILL, DHEAD, DSPRING, DEEP = 5.2, 20.5, 21.2, 1.5             # landing, door head, spring, depth of the recess (depth by eye)
+LAMP = (22.1, 18.5, 17.6, 0.8)                               # bracket, top and foot of the shade, ft out from the wall
 PORCH = (-19.3, 18.1, 97.6, 104.8)
 PORTALS = ((-95.1, -15.0, 9.0, -1), (97.1, -12.5, 12.5, 1))  # the north and south arm ends: wall x, z0, z1, side
 # lamps at the side doors, as LAMP: north by JWpic-000116, west by AWC2815, both by eye; the south assumed like the north (author)
@@ -346,22 +346,59 @@ def loggia(p):
     return p[1] > 44.0 and (p[0] < -19.0 or p[0] > 17.8)
 
 
+def lunette(m, w, s, r, spring=14.8):
+    """A half-round window with two mullions, standing on the string course."""
+    arched(m, w, s, spring - 0.1, spring, 2 * r + 0.7, 'trim', 0.05)
+    arched(m, w, s, spring, spring, 2 * r, 'glass', 0.1)
+    for k in (-1, 1):
+        h = math.sqrt(1 - 0.36 ** 2) * r
+        w.block(m, 'trim', s + k * 0.36 * r - 0.12, s + k * 0.36 * r + 0.12, spring, spring + h, 0.1, 0.16)
+    w.block(m, 'trim', s - r, s + r, spring, spring + 0.25, 0.1, 0.16)
+
+
+def sash(m, w, s, y0=27.0, y1=31.0, b=2.9):
+    """An upper window: a plain opening with a sill and glazing bars."""
+    rect(m, w, s, y0, y1, b, 'glass', 0.06)
+    w.block(m, 'trim', s - 0.08, s + 0.08, y0, y1, 0.06, 0.12)
+    w.block(m, 'trim', s - b / 2, s + b / 2, (y0 + y1) / 2 - 0.08, (y0 + y1) / 2 + 0.08, 0.06, 0.12)
+    w.block(m, 'trim', s - b / 2 - 0.3, s + b / 2 + 0.3, y0 - 0.45, y0, 0, 0.35)
+
+
+# the courtyard walls' windows, where photos show them: (middle of the wall in plan) -> distances from its end nearer the crossing's
+# middle (upper windows, half-round windows, their radius). East arm, crossing and north arm from JWpic-000116; south arm from the
+# frontispiece. The south side of the east arm and crossing mirror the north.
+EAST_ARM = ([10.4, 14.2, 18.0, 25.0, 28.8, 32.6], [14.2, 28.8], 4.1)
+NORTH_ARM = ([20.8], [8.0, 20.8], 4.4)                                      # and three doors, in balcony()
+SOUTH_ARM = ([4.8, 11.9, 19.1, 26.3], [8.3, 22.7], 4.5)
+
+
 def windows(m, w, top, lower=True, upper=True, bay=13.0):
-    n = max(1, round(w.len / bay))
-    b = w.len / n
-    for k in range(n):
-        s = (k + 0.5) * b
-        if b < 7.0:
-            continue
-        if lower:
-            sp = 11.5 if top > 20 else top - 5.5          # keep the one-storey wings' arches under their eaves
-            arched(m, w, s, 6.5 if top > 20 else 4.5, sp, min(7.5, b - 3.5), 'trim', 0.05)
-            arched(m, w, s, 7.0 if top > 20 else 5.0, sp, min(6.5, b - 4.5), 'glass', 0.1)
+    if top < 25:                                                            # the one-storey wings: arched windows under the eaves
+        n = max(1, round(w.len / bay))
+        b = w.len / n
+        for k in range(n if b >= 7.0 else 0):
+            s = (k + 0.5) * b
+            arched(m, w, s, 4.5, top - 5.5, min(7.5, b - 3.5), 'trim', 0.05)
+            arched(m, w, s, 5.0, top - 5.5, min(6.5, b - 4.5), 'glass', 0.1)
             w.block(m, 'trim', s - 4.0, s + 4.0, 5.8, 6.5, 0, 0.5)
-        if upper and top > 25:
-            for d in ((-1.9, 1.9) if b >= 10 else (0,)):
-                rect(m, w, s + d, 20.0, 25.5, 3.6, 'trim', 0.05)
-                rect(m, w, s + d, 20.5, 25.0, 2.8, 'glass', 0.1)
+        return
+    mid = (w.a + w.b) / 2
+    near = lambda x, z: abs(mid[0] - x) < 3 and abs(mid[1] - z) < 6
+    known = EAST_ARM if near(-29.9, -70) or near(32.0, -70) else NORTH_ARM if near(-61.4, -41.0) else SOUTH_ARM if near(62.6, -32.5) else None
+    if known:
+        axis = 1 if abs(w.n[0]) > 0.5 else 0
+        start = {id(EAST_ARM): -49.0, id(NORTH_ARM): -45.8, id(SOUTH_ARM): 45.9}[id(known)]
+        at = lambda d: abs(start + d * math.copysign(1, mid[axis] - start) - w.a[axis])
+        ups, lows, r = [at(d) for d in known[0]], [at(d) for d in known[1]], known[2]
+    else:                                                                   # elsewhere by the same rhythm (assumed)
+        n = max(2, round(w.len / 6.9)); ups = [(k + 0.5) * w.len / n for k in range(n)]
+        n = max(1, round(w.len / 14.5)); lows = [(k + 0.5) * w.len / n for k in range(n)]; r = min(4.4, w.len / n / 2 - 1.2)
+    if lower:
+        for s in lows:
+            lunette(m, w, s, r)
+    if upper:
+        for s in ups:
+            sash(m, w, s, b=2.9 if w.len > 10 else 2.4)
 
 
 def dress(m, w, y0, top, win=True, entry=False, plain=False):
@@ -371,8 +408,8 @@ def dress(m, w, y0, top, win=True, entry=False, plain=False):
         w.block(m, 'plinth', 0, w.len, 0, FL + 0.8, 0, 0.5)
     if not entry and not plain:                                             # the back towers have only their own cornice
         w.block(m, 'trim', -0.2, w.len + 0.2, top - 1.0, top, 0, 0.8)
-    if top > 25 and not plain:
-        w.block(m, 'trim', 0, w.len, 17.0, 17.6, 0, 0.3)                    # string course at the upper floor
+    if top > 25 and y0 < 1 and not plain and not entry:
+        w.block(m, 'trim', 0, w.len, 13.9, 14.7, 0, 0.3)                    # string course at the half-round windows' foot
     if win:
         windows(m, w, top, lower=y0 < 1)
 
@@ -394,7 +431,7 @@ def walls(m):
         tower = any(in_box(mid, tb) for tb in TOWER_BOXES)
         front = abs(mid[1] - FRONT_Z) < 0.5 and not tower
         dress(m, w, 0, top, win=not tower and not front and w.len >= 8, entry=front,
-              plain=any(in_box(mid, tb) for tb in TOWER_BOXES[2:4]) or abs(mid[0]) > 95 and abs(mid[1]) < 5)
+              plain=any(in_box(mid, tb) for tb in TOWER_BOXES) or abs(mid[0]) > 95 and abs(mid[1]) < 5)
     # the west core above its side wings, and its end wall behind the porch
     x0, x1, z0, z1 = plan.WEST_CORE
     for x, n in ((x0, -1), (x1, 1)):
@@ -412,13 +449,8 @@ def roofs(m):
     hip(m, -45.8, 45.9, -49.7, 43.4, EAVE, rise=9.0)        # the crossing, up to the centre block
     arm_roof(m, -95.1, -45.8 + OV, -41.0 - OV, 28.4 + OV, EAVE,             # north arm, to the back of its front
              [(-120, -77.1, -60, -20.6), (-120, -82.7, 12.6, 60)])
-    arm_roof(m, 45.6 - OV, 97.1, -32.5 - OV, 29.9 + OV, EAVE,                     # south arm, up to the octagon itself
-             [(79.3, 120, -60, plan.OCT_TOWER[1]), (plan.OCT_TOWER[0], 120, -60, -16.5)], shape=octagon(*plan.OCT_TOWER, 11.5))
-    x, z = plan.OCT_TOWER; e0, e1 = -32.5 - OV, 97.1                         # closes the roof's cut ends beside the octagon
-    face(m, 'stucco', [(79.3, EAVE, e0), (79.3, EAVE, z + 0.5), (79.3, EAVE + PITCH * (z + 0.5 - e0), z + 0.5)], (1, 0, 0), two=True)
-    face(m, 'stucco', [(e1, EAVE, -16.5), (x, EAVE, -16.5), (x, EAVE + PITCH * (e1 - x), -16.5)], (0, 0, -1), two=True)
-    b = TOWER_BOXES[4]                                                      # the flat top of the octagon's square base
-    face(m, 'leads', [(b[0], EAVE, b[2]), (b[1], EAVE, b[2]), (b[1], EAVE, b[3]), (b[0], EAVE, b[3])], (0, 1, 0))
+    arm_roof(m, 45.6 - OV, 97.1, -32.5 - OV, 29.9 + OV, EAVE,                     # south arm, up to the tower's square base
+             [(79.3, 120, -60, -16.5)])
     hip(m, 81.9, 99.8, 16.6, 34.7, EAVE, ov=0.6)                            # its south-west corner block
     gable_roof(m, plan.WEST_CORE[0], plan.WEST_CORE[1], 40.0, PORCH[3], EAVE, zw=PORCH[2])
     for xa, xb in plan.WEST_LOGGIA[:2]:                     # the side wings' shed roofs, against the core
@@ -509,56 +541,103 @@ def entrance_wall(m):
         lamp(m, w, c, LAMP, -DEEP)
 
 
+def big_bell(m, w, s, top, foot, r):
+    """A bell in the wall's opening: a crown, a waist widening to the lip, half of it standing out of the wall."""
+    h = top - foot
+    for a, b, k in ((0.0, 0.10, 0.35), (0.10, 0.30, 0.52), (0.30, 0.52, 0.60), (0.52, 0.72, 0.70), (0.72, 0.88, 0.84), (0.88, 1.0, 1.0)):
+        m.cyl('bronze', w.P(s, top - a * h, 0.0), w.P(s, top - b * h, 0.0), r * k, seg=14, cap='bronze')
+
+
+def bell_arch(m, w, s, b, sill, crown, beam, bell_at, corbels):
+    """An open bell arch in the front: the dark opening, a pale beam across it, the bell, and a ledge on corbels each side."""
+    arched(m, w, s, sill, crown - b / 2, b, 'dark', 0.08)
+    w.block(m, 'trim', s - b / 2, s + b / 2, beam, beam + 0.7, 0.08, 0.3)
+    big_bell(m, w, s, *bell_at)
+    y, inner, outer = corbels
+    for k, reach in ((-1, inner), (1, outer)):
+        a, c = sorted((s + k * b / 2, s + k * (b / 2 + reach)))
+        w.block(m, 'trim', a, c, y, y + 0.35, 0, 0.7)
+        q = (a + c) / 2
+        for yy in (y - 1.0, sill + 0.3):
+            w.block(m, 'trim', q - 0.6, q + 0.6, yy, yy + 0.4, 0, 0.5)
+
+
 def campanario(m):
-    """The east front between the belfries: cornice, attic band, the stepped and curved Mission gable with its bell
-    opening, the lettered frieze and the three arched doors with their stair."""
-    xa, xb = -17.2, 20.2
-    xc = (xa + xb) / 2
-    zf = FRONT_Z
-    hw = (xb - xa) / 2
+    """The east front, after San Antonio de Padua: cornices, the stepped and curved Mission gable with its bell, the frieze's name and
+    the three arched doors with their stair. Every height and the gable's outline are read off the frontispiece of the California
+    commission's Final Report, squared to the wall with the camera solved for octagon_tower()."""
+    xa, xb, xc, zf = -17.2, 20.2, 1.5, FRONT_Z
     m.box('stucco', xa, xb, 0, FC - 0.8, zf + DEEP, zf + 3.0)                     # behind the arches' recesses
     m.box('stucco', xa, xb, FC - 0.8, FA, zf, zf + 3.0)
-    m.box('trim', xa - 0.3, xb + 0.3, FC - 1.0, FC, zf - 0.8, zf + 3.0)
-    m.box('trim', xa, xb, FA - 0.8, FA, zf - 0.6, zf + 3.0)
-    # the gable: a profile in (x, y), stepped with concave curves, then the bell stage and its cap
-    prof = [(-hw, FA)]
-    for t in np.linspace(0, 1, 7):                          # first curve, from the attic up to the first step
-        prof.append((-hw + 5.0 * t, FA + 7.0 * math.sin(t * math.pi / 2)))
-    prof += [(-hw + 5.0, FA + 8.0), (-9.0, FA + 8.0)]
-    for t in np.linspace(0, 1, 6):
-        prof.append((-9.0 + 2.5 * t, FA + 8.0 + 6.0 * math.sin(t * math.pi / 2)))
-    prof += [(-6.5, FA + 15.0), (-5.5, FA + 15.0), (-5.5, GT - 2.0), (-6.5, GT - 2.0), (-6.5, GT - 1.0),
-             (-3.0, GT - 1.0), (-3.0, GT), (0, GT + 0.6)]
-    full = prof + [(-x, y) for x, y in reversed(prof[:-1])]
-    full = dedupe([(xc + x, y) for x, y in full])
+    # right half of the gable: (ft from the middle, height)
+    half = [(21.4, FA), (20.0, 45.6), (18.9, 46.7), (17.8, 48.3), (17.0, 49.8), (16.3, 51.2), (15.4, 51.4), (14.3, 52.0), (13.4, 53.0),
+            (12.9, 54.0), (12.7, 54.7), (9.7, 54.7), (9.7, 58.4), (9.0, 59.1), (8.0, 60.0), (6.9, 61.2), (6.1, 62.4), (5.9, 63.0),
+            (5.9, GT - 1.4), (6.3, GT), (3.4, GT), (2.6, GT + 0.6), (1.2, GT + 1.2), (0.0, GT + 1.4)]
+    full = [(xc + x, y) for x, y in half] + [(xc - x, y) for x, y in reversed(half[:-1])]
+    bk = zf + 2.5
     face(m, 'stucco', [(x, y, zf) for x, y in full], (0, 0, -1))
-    face(m, 'stucco', [(x, y, zf + 2.5) for x, y in full], (0, 0, 1))
+    face(m, 'stucco', [(x, y, bk) for x, y in full], (0, 0, 1))
     for (x0, y0), (x1, y1) in zip(full, full[1:]):
-        face(m, 'stucco', [(x0, y0, zf), (x1, y1, zf), (x1, y1, zf + 2.5), (x0, y0, zf + 2.5)],
-             (-(y1 - y0), x1 - x0, 0))
-        m.box('trim', min(x0, x1) - 0.2, max(x0, x1) + 0.2, min(y0, y1) - 0.2, max(y0, y1) + 0.4, zf - 0.4, zf + 0.4) \
-            if abs(y1 - y0) < 0.01 else None
-    w = Wall((xb, zf), (xa, zf), (0, -1))
-    arched(m, w, hw, FA + 9.5, GT - 9.0, 5.0, 'trim', 0.05)
-    arched(m, w, hw, FA + 10.0, GT - 9.0, 4.2, 'dark', 0.1)
-    bell(m, w, hw, GT - 8.0)
-    m.box('trim', xc - 8.0, xc + 8.0, FA + 3.5, FA + 4.1, zf - 0.6, zf)          # a moulding across the gable
-    lettering(m, w, hw, 34.2, 2.05)                                             # CALIFORNIA, 17.3 ft long (UO b228 00878)
+        face(m, 'stucco', [(x0, y0, zf), (x1, y1, zf), (x1, y1, bk), (x0, y0, bk)], (y1 - y0, x0 - x1, 0))
+    m.cyl('trim', (xc, GT + 1.2, zf + 0.7), (xc, GT + 1.8, zf + 0.7), 0.4, seg=8, cap='trim')
+    dome(m, 'trim', xc, zf + 0.7, 0.75, GT + 2.35, GT + 3.1, n=10, rings=3)       # the ball
+    m.cyl('trim', (xc, GT + 1.8, zf + 0.7), (xc, GT + 2.35, zf + 0.7), 0.7, seg=10, cap='trim')
+    w = Wall((34.2, zf), (-31.2, zf), (0, -1))
+    c = 34.2 - xc
+    w.block(m, 'trim', c - 6.4, c + 6.4, GT - 1.4, GT, 0, 0.6)                    # the cap's cornice and the line under it
+    w.block(m, 'trim', c - 5.3, c + 5.3, 62.6, 62.85, 0, 0.2)
+    w.block(m, 'trim', c - 6.0, c + 6.0, 58.1, 58.6, 0, 0.35)                     # the moulding over the bell
+    w.block(m, 'trim', c - 6.2, c + 6.2, 58.6, 59.8, 0, 0.7)
+    for k in (-1, 1):
+        a, b = sorted((c + k * 9.6, c + k * 12.8))
+        w.block(m, 'trim', a, b, 54.2, 54.7, 0, 0.25)                             # the step's edge
+        a, b = sorted((c + k * 2.9, c + k * 7.3))
+        w.block(m, 'trim', a, b, 53.1, 54.0, 0, 0.6)                              # imposts
+    bell_arch(m, w, c, 5.8, FA, 56.7, 52.0, (51.9, 46.2, 2.2), (48.5, 3.9, 3.9))
+    side = [34.2 - 28.35, 34.2 + 28.35 - 2 * xc]                                  # the side bells' middles along the wall
+    for k, q in zip((-1, 1), side):
+        bell_arch(m, w, q, 4.9, FC, 47.1, 43.2, (43.1, 38.0, 1.7), (38.2, 3.6 if k > 0 else 3.4, 3.4 if k > 0 else 3.6))
+    # the cornices run right across, the upper one stopping at the bell arches
+    w.block(m, 'trim', -0.6, w.len + 0.6, FC - 0.8, FC, 0, 0.6)
+    stops = [-0.6, side[0] - 2.45, side[0] + 2.45, side[1] - 2.45, side[1] + 2.45, w.len + 0.6]
+    for a, b in zip(stops[::2], stops[1::2]):
+        w.block(m, 'trim', a, b, FA - 0.8, FA, 0, 0.6)
+    edge = [-0.4] + [q for d, b in DOORS for q in (d - b / 2, d + b / 2)] + [w.len + 0.4]
+    for a, b in zip(edge[::2], edge[1::2]):                                       # the string course at the arches' spring
+        w.block(m, 'trim', a, b, DSPRING - 0.4, DSPRING + 0.3, 0, 0.3)
+    lettering(m, w, c, 37.0, 2.05)                                                # CALIFORNIA, 17.3 ft long
+    w.block(m, 'dark', 34.2 + 6.6, 34.2 + 8.2, 9.8, 11.7, 0, 0.12)                # a framed notice by the north door
     entrance_wall(m)
     # the landing in front of the arches, and the flight of steps down from it (the side photo)
-    top = FL + 4.0
+    top, n = DSILL, 8
     m.box('plinth', xa - 3.0, xb + 3.0, 0, top, zf - 7.0, zf)
-    n = 8
     for i in range(n):
-        m.box('plinth', xa - 3.0 - (n - i) * 0.4, xb + 3.0 + (n - i) * 0.4, 0, top * (i + 1) / (n + 1),
+        m.box('plinth', xa - 3.0 - (n - i) * 0.8, xb + 3.0 + (n - i) * 0.8, 0, top * (i + 1) / (n + 1),
               zf - 7.0 - (n - i) * 1.25, zf - 7.0)
 
 
-def belfry(m, x0, x1, z0, z1, top=46.0, band=TB, faces=((0, -1), (1, 0), (-1, 0), (0, 1)), entry=False):
+def front_belfry(m, x0, x1, z0, z1):
+    """A belfry at a front corner: plain up to the upper cornice, then a narrower stage, its cornice and a stepped cap (the frontispiece;
+    JWpic-000116 for the cap's steps and the plain side). campanario() makes its front's arch and mouldings."""
+    m.box('stucco', x0, x1, 0, FC, z0 + DEEP, z1)
+    m.box('stucco', x0, x1, FC - 0.8, FA, z0, z1)
+    m.box('plinth', x0 - 0.5, x1 + 0.5, 0, FL + 0.8, z0 - 0.5, z1 + 0.5)
+    for y0, y1, e in ((FC - 0.8, FC, 0.6), (FA - 0.8, FA, 0.6), (DSPRING - 0.4, DSPRING + 0.3, 0.3)):
+        m.box('trim', x0 - e, x1 + e, y0, y1, z0 + 0.05, z1 + e)                  # round the sides; the front has its own
+    a, b = (23.0, x1) if x0 > 0 else (x0, -20.0)
+    m.box('stucco', a, b, FA, 48.5, z0, z1)
+    m.box('trim', a - 0.5, b + 0.5, 48.4, 48.8, z0 - 0.5, z1 + 0.5)
+    m.box('trim', a - 1.2, b + 1.2, 48.8, 50.1, z0 - 1.2, z1 + 1.2)
+    xc, zc, hx, hz = (a + b) / 2, (z0 + z1) / 2, (b - a) / 2 - 1.8, (z1 - z0) / 2 - 1.8
+    m.box('stucco', xc - hx, xc + hx, 50.1, 52.9, zc - hz, zc + hz)
+    for i in range(4):
+        e = 0.9 * i - 0.2
+        m.box('trim', xc - hx + e, xc + hx - e, 52.9 + 0.5 * i, 53.4 + 0.5 * i, zc - hz + e, zc + hz - e)
+
+
+def belfry(m, x0, x1, z0, z1, top=46.0, band=TB, faces=((0, -1), (1, 0), (-1, 0), (0, 1))):
     """A square belfry tower: plain shaft, a band, an open arched bell stage, a cornice and a stepped cap."""
-    if entry:                                                                    # its front below the cornice is entrance_wall()'s
-        m.box('stucco', x0, x1, 0, band + 0.2, z0 + DEEP, z1)
-    m.box('stucco', x0, x1, band + 0.2 if entry else 0, top, z0, z1)
+    m.box('stucco', x0, x1, 0, top, z0, z1)
     m.box('plinth', x0 - 0.5, x1 + 0.5, 0, FL + 0.8, z0 - 0.5, z1 + 0.5)
     box_ring(m, 'trim', x0, x1, z0, z1, band, band + 0.8, 0.5)
     box_ring(m, 'trim', x0, x1, z0, z1, top, top + 1.2, 0.9)
@@ -578,7 +657,7 @@ def belfry(m, x0, x1, z0, z1, top=46.0, band=TB, faces=((0, -1), (1, 0), (-1, 0)
         arched(m, w, w.len / 2, band + 2.5, top - 5.0, min(5.0, w.len * 0.4), 'trim', 0.05)
         arched(m, w, w.len / 2, band + 3.0, top - 5.0, min(4.2, w.len * 0.34), 'dark', 0.1)
         bell(m, w, w.len / 2, top - 4.5)
-        if band > 20 and not entry:                                              # none on the front (00878)
+        if band > 20:
             rect(m, w, w.len / 2, band - 9.0, band - 3.5, 2.8, 'trim', 0.05)
             rect(m, w, w.len / 2, band - 8.6, band - 3.9, 2.2, 'glass', 0.1)
 
@@ -601,9 +680,10 @@ def big_tower(m):
         arched(m, w, w.len / 2, TB + 3.0, TT - 6.0, 6.0, 'trim', 0.05)
         arched(m, w, w.len / 2, TB + 3.5, TT - 6.0, 5.0, 'dark', 0.1)
         bell(m, w, w.len / 2, TT - 5.5)
-        for y0, y1 in ((7.0, 13.0), (19.5, 25.5)):
-            rect(m, w, w.len / 2, y0 - 0.5, y1 + 0.5, 4.6, 'trim', 0.05)
-            rect(m, w, w.len / 2, y0, y1, 3.8, 'glass', 0.1)
+        sash(m, w, w.len / 2, 23.0, 29.4, 3.9)                                     # AWC2813: the upper one close under the band
+        q = w.len / 2
+        w.panel(m, 'glass', [(q - 3.2, 9.7), (q + 3.2, 9.7), (q + 3.2, 14.6), (q + 1.6, 15.3), (q, 15.5), (q - 1.6, 15.3), (q - 3.2, 14.6)], 0.06)
+        w.block(m, 'trim', q - 3.5, q + 3.5, 9.3, 9.7, 0, 0.35)
     for c in ((x0, z0), (x0, z1), (x1, z0), (x1, z1)):                           # corner pinnacles
         m.cyl('trim', (c[0], TT + 1.4, c[1]), (c[0], TT + 4.5, c[1]), 0.8, seg=6, cap='trim')
         m.cyl('trim', (c[0], TT + 4.5, c[1]), (c[0], TT + 6.5, c[1]), 0.35, seg=6, cap='trim')
@@ -612,39 +692,56 @@ def big_tower(m):
     prism(m, 'trim', octagon(xc, zc, 8.8), 56.0, 57.2)
     for x, z in drum:
         m.cyl('trim', (x, 57.2, z), (x, 59.5, z), 0.45, seg=6, cap='trim')
-    dome(m, 'dome', xc, zc, 8.0, 57.2, TDB - 2.5, rib_mat='trim', ribs=8)
+    dome(m, 'dome', xc, zc, 8.0, 57.2, TDB - 2.5, n=24)
     m.cyl('trim', (xc, TDB - 2.8, zc), (xc, TDB - 0.6, zc), 1.0, seg=8, cap='trim')
     dome(m, 'dome', xc, zc, 1.3, TDB - 0.6, TDB + 0.6, n=8, rings=3)
     m.cyl('trim', (xc, TDB + 0.6, zc), (xc, TDB + 3.0, zc), 0.25, seg=6, cap='trim')
 
 
+def flats(cx, cz, w):
+    """An octagon w feet across its flats, a flat to each side of the building."""
+    return octagon(cx, cz, w / 2 / math.cos(math.pi / 8))
+
+
 def octagon_tower(m):
-    """The four-storey octagonal tower at the south arm's south-east corner (Sanborn), domed, the tallest."""
-    xc, zc = plan.OCT_TOWER
-    r = 11.5
-    sh = octagon(xc, zc, r)
-    prism(m, 'stucco', sh, 0, 52.0)
-    prism(m, 'plinth', octagon(xc, zc, r + 0.5), 0, FL + 0.8)
-    for y0, y1, e in ((TB + 6.0, TB + 7.0, 0.5), (52.0, 53.4, 1.1)):
-        prism(m, 'trim', octagon(xc, zc, r + e), y0, y1)
-    for k in range(8):
-        a, b = sh[k], sh[(k + 1) % 8]
-        mid = ((a[0] + b[0]) / 2 - xc, (a[1] + b[1]) / 2 - zc)
-        w = Wall(a, b, mid)
-        arched(m, w, w.len / 2, TB + 9.0, 47.0, 4.4, 'trim', 0.05)
-        arched(m, w, w.len / 2, TB + 9.5, 47.0, 3.6, 'dark', 0.1)
-        if k % 2 == 0:
-            bell(m, w, w.len / 2, 47.5)
-        for y0, y1 in ((7.0, 13.0), (19.5, 25.5)):
-            rect(m, w, w.len / 2, y0, y1, 2.8, 'glass', 0.1)
-    for x, z in octagon(xc, zc, r + 0.6):
-        m.cyl('trim', (x, 53.4, z), (x, 57.0, z), 0.6, seg=6, cap='trim')
-    prism(m, 'stucco', octagon(xc, zc, 8.5), 53.4, 60.5)
-    prism(m, 'trim', octagon(xc, zc, 9.3), 60.5, 61.6)
-    dome(m, 'dome', xc, zc, 8.5, 61.6, TDO - 2.5, rib_mat='trim', ribs=8)
-    m.cyl('trim', (xc, TDO - 2.8, zc), (xc, TDO - 0.6, zc), 1.0, seg=8, cap='trim')
-    dome(m, 'dome', xc, zc, 1.3, TDO - 0.6, TDO + 0.6, n=8, rings=3)
-    m.cyl('trim', (xc, TDO + 0.6, zc), (xc, TDO + 3.0, zc), 0.25, seg=6, cap='trim')
+    """The south arm's south-east tower, after Mission San Luis Rey: a plain square base, two octagonal bell stages, a
+    smooth dome and a small square lantern. Measured from the frontispiece of the California commission's Final Report
+    (1906), its camera solved on the front and the north-east tower. It shows arches on the east side and none on the north;
+    the south (the mission's front) is assumed like the east, and the west plain."""
+    x0, x1, z0, z1 = TOWER_BOXES[4]
+    xc, zc = (x0 + x1) / 2, (z0 + z1) / 2
+    m.box('stucco', x0, x1, 0, 40.4, z0, z1)
+    m.box('plinth', x0 - 0.5, x1 + 0.5, 0, FL + 0.8, z0 - 0.5, z1 + 0.5)
+    box_ring(m, 'trim', x0, x1, z0, z1, 40.4, 41.8, 1.1)
+    # each stage: across the flats, foot, top; its cornice; the arches' width, sill and crown
+    for w8, y0, y1, wc, yc, aw, sill, crown in ((20.3, 41.8, 52.8, 22.6, 53.9, 4.4, 42.2, 50.1),
+                                                (17.8, 53.9, 62.8, 20.2, 63.9, 3.5, 55.2, 61.6)):
+        sh = flats(xc, zc, w8)
+        prism(m, 'stucco', sh, y0, y1)
+        face(m, 'trim', [(x, y1, z) for x, z in flats(xc, zc, wc)], (0, -1, 0))
+        prism(m, 'trim', flats(xc, zc, wc), y1, yc)
+        for k in range(8):
+            a, b = sh[k], sh[(k + 1) % 8]
+            n = ((a[0] + b[0]) / 2 - xc, (a[1] + b[1]) / 2 - zc)
+            w = Wall(a, b, n)
+            if n[1] < -1 and abs(n[0]) < 0.1 or n[0] > 1 and abs(n[1]) < 0.1:    # an open arch, east and south, a beam across it
+                sp = crown - aw / 2
+                arched(m, w, w.len / 2, sill, sp, aw, 'dark', 0.08)
+                w.block(m, 'wood', w.len / 2 - aw / 2, w.len / 2 + aw / 2, sp - 0.7, sp - 0.1, 0.05, 0.2)
+                if y0 < 50:
+                    bell(m, w, w.len / 2, sp - 0.6)
+            elif y0 < 50 and n[0] < -1 and abs(n[1]) < 0.1:                      # north, a small square opening over the arm's roof
+                rect(m, w, w.len / 2, 42.2, 46.6, 3.4, 'dark', 0.08)
+    ring = [(xc + 8.8 * math.cos(t), zc + 8.8 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 24, endpoint=False)]
+    prism(m, 'dome', ring, 63.9, 65.2, cap=False)
+    dome(m, 'dome', xc, zc, 8.8, 65.2, TDO, n=24)
+    h = 1.7                                                                      # the lantern, an arched light a side
+    m.box('dome', xc - h, xc + h, TDO - 1.0, 77.1, zc - h, zc + h)
+    box_ring(m, 'trim', xc - h, xc + h, zc - h, zc + h, 77.1, 77.7, 0.5)
+    dome(m, 'dome', xc, zc, h, 77.7, 80.0, n=12, rings=4)
+    for ax, az in ((0, -1), (1, 0), (-1, 0), (0, 1)):
+        w = Wall((xc + ax * h + az * h, zc + az * h - ax * h), (xc + ax * h - az * h, zc + az * h + ax * h), (ax, az))
+        arched(m, w, h, 73.9, 76.0, 0.9, 'dark', 0.05)
 
 
 def portal(m, xf, z0, z1, sx):
@@ -717,17 +814,23 @@ def porch(m):
             w.block(m, 'trim', c + k * s - 1.1, c + k * s + 1.1, y, y + 0.8, 0, 1.4)
 
 
-def balcony(m, w, s0, s1, y=17.0):
-    """A bracketed balcony on the courtyard side of the north arm (JW116, AWC2813)."""
-    w.block(m, 'trim', s0, s1, y - 0.6, y, 0, 4.5)
-    w.block(m, 'trim', s0, s1, y + 3.2, y + 3.6, 4.0, 4.5)
-    for s in np.arange(s0 + 0.6, s1, 1.0):
-        w.block(m, 'trim', s - 0.12, s + 0.12, y, y + 3.2, 4.15, 4.35)
-    for s in (s0 + 1.0, (s0 + s1) / 2, s1 - 1.0):
-        w.block(m, 'wood', s - 0.3, s + 0.3, y - 4.5, y - 0.6, 0, 1.0)
-        w.block(m, 'wood', s - 0.3, s + 0.3, y - 1.6, y - 0.6, 0, 3.8)
-    for s in np.linspace(s0 + 2.5, s1 - 2.5, 3):
-        rect(m, w, s, y, y + 8.5, 3.2, 'door', 0.1)
+def balcony(m, w, y=22.9):
+    """The dark wooden balcony on the north arm's courtyard side, from the crossing to the tower, on slanting struts, with its three
+    doors (JWpic-000116; heights from the frontispiece). A photo from before the opening, AWC2813, has it still painted pale."""
+    L = w.len
+    w.block(m, 'door', 0, L, y - 1.1, y, 0, 4.5)
+    w.block(m, 'door', 0, L, y + 2.7, y + 3.0, 4.1, 4.5)
+    w.block(m, 'door', 0, L, y + 0.2, y + 0.4, 4.2, 4.4)
+    for s in np.arange(0.4, L, 0.8):
+        w.block(m, 'door', s - 0.14, s + 0.14, y, y + 2.7, 4.2, 4.4)
+    for d in (1.2, 14.4, 28.0):                                                # struts between the half-round windows
+        s = L - d
+        for k in range(8):
+            t0, t1 = k / 8, (k + 1) / 8
+            w.block(m, 'door', s - 0.35, s + 0.35, y - 6.6 + 5.5 * t0, y - 6.6 + 5.5 * t1 + 0.35, max(0, 3.9 * t0 - 0.35), 3.9 * t1 + 0.1)
+    for d in (3.0, 7.7, 14.3):                                                 # doors, from the crossing
+        rect(m, w, L - d, y, 31.0, 3.5, 'trim', 0.05)
+        rect(m, w, L - d, y, 30.8, 2.9, 'dark', 0.08)
 
 
 def ground(m):
@@ -742,7 +845,7 @@ def build():
     centre_block(m)
     campanario(m)
     for b in TOWER_BOXES[:2]:
-        belfry(m, *b, band=FC - 1.0, faces=((0, -1),), entry=True)
+        front_belfry(m, *b)
     belfry(m, *TOWER_BOXES[3], top=44.0, band=29.0)
     big_tower(m)
     octagon_tower(m)
@@ -751,7 +854,7 @@ def build():
     porch(m)
     for w, c, at in side_doors():
         lamp(m, w, c, at)
-    balcony(m, Wall((-77.1, -41.0), (-45.8, -41.0), (0, -1)), 5.0, 26.0)
+    balcony(m, Wall((-77.1, -41.0), (-45.8, -41.0), (0, -1)))
     return m
 
 
